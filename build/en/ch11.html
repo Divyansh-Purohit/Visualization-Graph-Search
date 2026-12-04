@@ -1,0 +1,158 @@
+<section class="chapter" id="ch11">
+<h2>Controls</h2>
+<p class="intro">How the pilot rotates the aircraft about its three axes: control surfaces, hinge moments, balancing and tabs, powered controls, ailerons and spoilers, rudder, and trimming.</p>
+
+<div class="topic" id="ch11-intro"><h3>Control surfaces</h3>
+<p>Control surfaces sit at the extremities of the aircraft so they have the longest arm about the CG.</p>
+<table>
+<tr><th>Surface</th><th>Motion</th><th>Axis</th></tr>
+<tr><td>Elevator (or all-moving tailplane)</td><td>Pitch</td><td>Lateral</td></tr>
+<tr><td>Ailerons (and/or roll spoilers)</td><td>Roll</td><td>Longitudinal</td></tr>
+<tr><td>Rudder</td><td>Yaw</td><td>Normal</td></tr>
+</table>
+<p>Combined surfaces: <b>elevons</b> (elevator + aileron), <b>ruddervators</b> (V-tail: rudder + elevator), <b>tailerons</b> (slab tails moving together for pitch, separately for roll).</p>
+<p>The force on a surface depends on <b>IAS²</b> and deflection. A surface changes the force by:</p>
+<ul>
+<li><b>changing camber</b> (a hinged surface shifts the whole lift curve),</li>
+<li><b>changing incidence</b> (all-moving / slab tailplane),</li>
+<li><b>spoiling</b> the flow (spoilers: less lift, more drag).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-hinge"><h3>Hinge moments and aerodynamic balance</h3>
+<p>The air pushes on a deflected surface and tries to rotate it back. <b>Hinge moment = force × distance from hinge to the surface's CP.</b> The pilot's stick force must balance it. On big, fast aircraft it gets too large, so we need either powered controls or <b>aerodynamic balance</b>.</p>
+<!--svg:balance_types|Three ways to put some area ahead of the hinge-->
+<ul>
+<li><b>Inset hinge:</b> move the hinge back, shortening the arm. Reduces stick force, <b>not</b> effectiveness. The CP must never get ahead of the hinge, or the force reverses (<b>overbalance</b>): dangerous.</li>
+<li><b>Horn balance:</b> part of the surface sticks out ahead of the hinge; its force opposes the main force.</li>
+<li><b>Internal balance:</b> a balance panel inside the wing feels the pressure difference and opposes the hinge moment.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-tabs"><h3>Tabs</h3>
+<div class="widget" data-w="tabs"></div>
+<table>
+<tr><th>Tab</th><th>Moved by</th><th>Moves vs surface</th><th>Stick force</th><th>Effectiveness</th></tr>
+<tr><td><b>Balance</b></td><td>Control surface</td><td>Opposite</td><td>Less</td><td>Reduced</td></tr>
+<tr><td><b>Anti-balance</b></td><td>Control surface</td><td>Same</td><td>More</td><td>Increased</td></tr>
+<tr><td><b>Servo</b></td><td>Pilot (tab only)</td><td>Opposite</td><td>Less</td><td>Reduced (weak at low IAS)</td></tr>
+<tr><td><b>Spring</b></td><td>Pilot, via a spring</td><td>Opposite at high speed</td><td>Less at high speed</td><td>Reduced at high speed only</td></tr>
+<tr><td><b>Trim</b></td><td>Trim control only</td><td>Opposite</td><td>Zero</td><td>Slightly reduced</td></tr>
+</table>
+<ul>
+<li><b>Servo tab:</b> the pilot moves only the tab; air on the tab moves the surface. Used on old jets (B707). A gust lock on the surface does <b>not</b> lock the cockpit control, so check locks are removed!</li>
+<li><b>Spring tab:</b> at high speed, the surface resists, the spring compresses, and the tab does the work (most help when forces are largest). At low speed the spring doesn't compress, so the surface and tab move together (good effectiveness).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-powered"><h3>Powered controls, artificial feel and mass balance</h3>
+<ul>
+<li><b>Power assisted:</b> hydraulics provide most of the force; the pilot provides a fixed share, so natural feel (∝ IAS²) remains.</li>
+<li><b>Fully powered:</b> the pilot only moves a servo valve; hydraulics do everything. Fluid trapped on both sides of the piston locks the surface. Air loads can't move the stick: <b>irreversible</b> controls.</li>
+<li><b>Artificial "Q" feel:</b> with fully powered controls the pilot feels nothing, so a unit fed by <b>pitot and static</b> pressure makes a resistance ∝ dynamic pressure (IAS²), and increasing with stick displacement, to prevent overstressing.</li>
+<li><b>Mass balance:</b> a weight ahead of the hinge, bringing the surface CG on or slightly ahead of the hinge. Prevents <b>flutter</b> (a divergent oscillation from structure bending/twisting with the surface CG behind the hinge).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-pitch"><h3>Longitudinal control (pitch)</h3>
+<ul>
+<li>Up elevator → tail down load → nose up. As α grows, the tail load reduces until a new balance. Each elevator position gives one pitch attitude (at a given CG).</li>
+<li>Normal cruise: elevator about neutral, tail giving a <b>down load</b> to balance the wing's nose-down moment.</li>
+<li>Higher speed: CP moves back (more nose-down) but the aircraft is at a smaller α, so some <b>down</b> elevator is needed.</li>
+<li>Low speed: CP moves forward, the tail may need an <b>up load</b>; the elevator has been moved up to reach the high α.</li>
+<li>In manoeuvres, pitch damping means more elevator is needed per g. Most demanding up-elevator case: <b>flare in ground effect with the most forward CG</b>.</li>
+</ul>
+<h4>Ice on the tailplane</h4>
+<p>The tailplane is usually symmetrical, set at a lower incidence than the wing (so it stalls after the wing), and works at a negative α because of downwash. Ice reduces its stall angle; lowering flaps (more downwash) can stall it → nose pitches down, possibly unrecoverable.</p>
+</div>
+
+<div class="topic" id="ch11-roll"><h3>Lateral control (roll)</h3>
+<p>On the ground ailerons <b>droop</b> slightly; in flight, suction lifts them into line with the trailing edge (less drag).</p>
+<div class="widget" data-w="aileron"></div>
+<h4>Roll damping</h4>
+<p>The down-going wing meets air coming from below → bigger effective α → more lift, opposing the roll (<b>aerodynamic damping</b>). Faster roll = more damping.</p>
+<ul>
+<li>Aileron force depends on <b>IAS</b>; damping depends on <b>TAS</b>. Higher TAS (altitude) → less damping → faster roll for the same aileron.</li>
+<li>Ailerons are a <b>rate</b> control: a given deflection gives a roll <b>rate</b>, not a bank angle.</li>
+<li>Longer span → faster tips → more damping → slower roll.</li>
+</ul>
+<h4>Adverse aileron yaw</h4>
+<p>The rising wing (aileron down) has more lift → more induced drag; the falling wing less. So a roll left yaws the nose <b>right</b>. Cures:</p>
+<ul>
+<li><b>Differential ailerons:</b> the up aileron moves further than the down one.</li>
+<li><b>Frise ailerons:</b> the up aileron's nose sticks out below the wing → extra drag on that side.</li>
+<li><b>Aileron-rudder interconnect.</b></li>
+<li><b>Roll spoilers</b> on the down-going wing add drag on that side.</li>
+</ul>
+<h4>Aileron reversal and inboard ailerons</h4>
+<p>At high IAS a down aileron twists the flexible wing tip nose-down. Eventually the loss of tip lift is bigger than the aileron's gain: the wing goes the <b>wrong way</b> (<b>aileron reversal</b>). Fix: <b>inboard ailerons</b> for high speed, outboard ones only for low speed (locked out when flaps retract).</p>
+<h4>Flaperons</h4>
+<p>Ailerons drooped together to act as extra flap, then moved differentially for roll.</p>
+<h4>Roll spoilers</h4>
+<p>Panels on top of the wing rise on the side with the up aileron (falling wing), always with a <b>net loss of lift</b>. Advantages:</p>
+<ul>
+<li>No adverse yaw (the yaw is in the roll direction).</li>
+<li>Less wing twist (force acts further forward).</li>
+<li>Still work at transonic speed (not hurt by shock separation).</li>
+<li>Can't flutter.</li>
+<li>Leave the trailing edge free for flaps.</li>
+</ul>
+<p>Usually they work with ailerons through a <b>mixer</b>; some only work at low speed (disabled when flaps are up).</p>
+</div>
+
+<div class="topic" id="ch11-speedbrakes"><h3>Speed brakes and lift dumpers</h3>
+<ul>
+<li>Used to slow down quickly (e.g. to turbulence speed) or descend fast (ATC, emergency descent).</li>
+<li>Ideal: drag with no lift loss or pitch change. <b>Fuselage</b> speed brakes are best; but wing spoilers are commonly used, worked together by a separate lever.</li>
+<li>No speed limit for use, but they may "blow back" at high speed. Spoilers still give roll control while used as speed brakes (one side rises more, the other stows).</li>
+<li>Speed brake drag is profile drag: total drag up, <b>V<sub>MD</sub> down</b> → better speed stability at low speed.</li>
+<li><b>Ground spoilers / lift dumpers:</b> on landing, kill lift so the weight goes onto the wheels (better braking) and add drag. Disabled in the air by a switch on the landing gear leg.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-yaw"><h3>Directional control (yaw)</h3>
+<p>The rudder is needed to: handle asymmetric thrust, correct crosswinds, correct adverse yaw, recover from spins, and correct propeller torque changes.</p>
+<ul>
+<li>Left rudder → yaw left → sideslip from the right → the fin pushes back. Yawing stops when they balance: a given rudder angle gives a given yaw angle.</li>
+<li><b>Fin stall:</b> sideslip is the fin's angle of attack. Rudder applied to correct the slip lowers the fin's stall angle. A <b>dorsal fin</b> lowers its aspect ratio and raises the stall angle.</li>
+<li><b>Engine failure on a twin:</b> the rudder must cancel the yaw. Rudder force ∝ IAS², so there is a minimum speed where it is just enough: <b>V<sub>MC</sub></b>.</li>
+<li><b>Rudder ratio changer:</b> full pedal gives less rudder deflection at high speed, to protect the structure.</li>
+</ul>
+<h4>Secondary effects</h4>
+<ul>
+<li><b>Yaw due to roll:</b> adverse aileron yaw, made worse because the falling wing's α rises and the rising wing's falls.</li>
+<li><b>Roll due to yaw:</b> yawing left speeds up the right wing → more lift → roll left. Also, left rudder pushes the fin right; the fin is above the CG, so a small roll <b>right</b> (adverse roll from a tall fin; can be cancelled by an interconnect).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-trim"><h3>Trimming</h3>
+<p>Trimmed = holds attitude and speed with <b>no force</b> on the controls.</p>
+<ul>
+<li>Pitch trim needed for: speed, power, CG and configuration changes.</li>
+<li>Yaw trim: asymmetric power, propeller torque changes.</li>
+<li>Roll trim: asymmetric configuration or lateral CG offset.</li>
+</ul>
+<h4>Methods</h4>
+<ul>
+<li><b>Trim tab:</b> moved opposite to the surface until tab moment (f × D) = surface hinge moment (F × d). Slightly reduces the surface's force. <b>Fixed tabs</b> (ground-adjustable) on ailerons/rudder fix permanent out-of-trim.</li>
+<li><b>Variable incidence tailplane:</b> a screw jack changes the whole tailplane's angle. Advantages: less trim drag, elevator stays near neutral (<b>full pitch authority kept</b>), very powerful (large CG and speed range). Disadvantages: heavier and more complex. Take-off <b>stabilizer setting</b> must be right: too nose-up → fast rotation, tail strike; too nose-down → heavy forces, longer take-off.</li>
+<li>With a conventional elevator + tab, a forward CG needs more nose-up trim, which <b>uses up up-elevator authority</b> (e.g. from 10° to 5°).</li>
+<li><b>Spring bias:</b> adjustable spring cancels stick force (no tab).</li>
+<li><b>CG adjustment:</b> moving fuel reduces the balancing load and its drag → better range.</li>
+<li><b>Artificial feel trim:</b> shift the feel unit's datum so it gives zero force.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Hinge moment = F × d; stick force balances it. Balance with inset hinge, horn, internal balance, tabs, or power.</li>
+<li>Balance tab: opposite, lighter, less effective. Anti-balance: same way, heavier, more effective. Servo: pilot moves tab only. Spring: helps at high speed. Trim: zero force.</li>
+<li>Fully powered controls are irreversible and need Q-feel. Mass balance prevents flutter.</li>
+<li>Ailerons are a rate control. Adverse yaw → differential, Frise, interconnect, spoilers.</li>
+<li>Aileron reversal at high IAS → inboard ailerons. Spoilers: no adverse yaw, no flutter, less twist.</li>
+<li>V<sub>MC</sub>: minimum speed where rudder can hold an engine failure. Rudder ratio changer limits rudder at high speed.</li>
+<li>Variable incidence tailplane keeps full elevator authority; set take-off trim correctly.</li>
+</ul></div>
+</div>
+</section>

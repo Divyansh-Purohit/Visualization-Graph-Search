@@ -1,0 +1,154 @@
+<section class="chapter" id="ch14">
+<h2>Limitations</h2>
+<p class="intro">Why aircraft have speed and "g" limits: structural strength, stiffness and control. This chapter covers the V-n diagram, design speeds, gust loads, rough-air speed, gear and flap limits, and aeroelastic problems such as flutter, divergence and aileron reversal.</p>
+
+<div class="topic" id="ch14-loads"><h3>Loads and the safety factor</h3>
+<p>Limits are set by <b>strength</b> (can it carry the load?), <b>stiffness</b> (does it resist bending and twisting?) and <b>control</b>.</p>
+<ul>
+<li><b>Limit load:</b> the biggest load expected in service.</li>
+<li><b>Ultimate load:</b> the load at which the structure breaks.</li>
+<li><b>Factor of safety</b> = ultimate ÷ limit = <b>1.5</b> for aircraft. That's low compared with other engineering, because weight matters so much. So never exceed the limits.</li>
+</ul>
+<div class="eq">Load factor n = Lift ÷ Weight &nbsp;&nbsp; (level flight: 1g)</div>
+<p>The structure fails at a certain <b>load</b>, not a certain g. If it breaks at 10 000 lb, a 4000 lb aircraft reaches that at 2.5g, but a 5000 lb one at only 2.0g. <b>A heavy aircraft is overstressed at a lower g.</b> Limit load factors are based on <b>maximum weight</b>.</p>
+</div>
+
+<div class="topic" id="ch14-vn"><h3>The manoeuvre envelope (V-n diagram)</h3>
+<p>A graph of load factor against <b>EAS</b>. You may fly anywhere inside it.</p>
+<table>
+<tr><th>Category</th><th>Positive limit</th><th>Negative limit</th></tr>
+<tr><td>Normal</td><td>at least 2.5 (need not exceed 3.8). <b>Jet transports: 2.5</b></td><td>−1.0</td></tr>
+<tr><td>Utility</td><td>4.4</td><td>−1.76</td></tr>
+<tr><td>Aerobatic</td><td>6.0</td><td>−3.0</td></tr>
+</table>
+<ul>
+<li><b>Line OA (C<sub>LMAX</sub> boundary):</b> the most lift the wing can make at each speed. It crosses 1g at <b>V<sub>S</sub></b>. To the left of it, the wing stalls before reaching the limit load.</li>
+<li>Above point A, a hard pull <b>can</b> exceed the limit load. That's not automatically damage, but it's possible.</li>
+<li>Between 2.5 and 3.75g (2.5 × 1.5): <b>permanent deformation</b> possible. Above 3.75g: failure.</li>
+<li><b>Negative side:</b> line OH is the negative stall (lower than positive for a cambered wing). For large aircraft, −1g up to V<sub>C</sub>, then rising linearly to 0 at V<sub>D</sub>.</li>
+</ul>
+<div class="widget" data-w="vn"></div>
+</div>
+
+<div class="topic" id="ch14-speeds"><h3>Design speeds V<sub>A</sub>, V<sub>C</sub>, V<sub>D</sub></h3>
+<h4>V<sub>A</sub>: design manoeuvring speed</h4>
+<p>The highest speed at which you can make a <b>sudden full nose-up elevator</b> input without exceeding the limit load factor. In practice it's set a bit below point A, to protect the tail (which takes a big load in a sharp pitch-up).</p>
+<div class="eq">V<sub>A</sub> = V<sub>S1g</sub> × √n &nbsp;&nbsp; e.g. 60 kt × √2.5 ≈ 95 kt</div>
+<ul>
+<li><b>Lower weight → lower V<sub>A</sub></b> (stall speed is lower): V<sub>A</sub> ∝ √weight. Weight −20% → V<sub>A</sub> about −10% (95 → 85 kt).</li>
+<li><b>High altitude:</b> stall speed (EAS) rises faster with g because of the Mach effect on C<sub>LMAX</sub>, and buffet may come before the structural limit. V<sub>A</sub> becomes more limiting.</li>
+</ul>
+<h4>V<sub>C</sub>: design cruising speed</h4>
+<p>Picked by the designer to assess cruise strength. Must be well clear of V<sub>B</sub> and V<sub>D</sub> (CS-25: at least V<sub>B</sub> + 43 kt and not more than 0.8 V<sub>D</sub>). It need not exceed V<sub>H</sub> (max level speed at max continuous power).</p>
+<h4>V<sub>D</sub>: design dive speed</h4>
+<p>The highest speed the structure is designed for: an upset at V<sub>C</sub> into a shallow dive, until recovery. If buffet etc. makes that unsuitable, a flight-demonstrated <b>V<sub>DF</sub></b> is used.</p>
+<p>V<sub>C</sub> and V<sub>D</sub> are <b>not</b> in the Flight Manual, but the operating limits are based on them.</p>
+</div>
+
+<div class="topic" id="ch14-oplimits"><h3>Operating speed limits</h3>
+<table>
+<tr><th>Speed</th><th>Who</th><th>Meaning</th></tr>
+<tr><td><b>V<sub>MO</sub>/M<sub>MO</sub></b></td><td>Large aircraft (&gt; 5700 kg MTOM)</td><td>Must not be deliberately exceeded in any phase. V<sub>MO</sub> ≤ V<sub>C</sub>, well below V<sub>D</sub>. V<sub>MO</sub> is an IAS, so its Mach rises with height: M<sub>MO</sub> takes over at about <b>24 000–29 000 ft</b>.</td></tr>
+<tr><td><b>V<sub>NE</sub></b></td><td>Small aircraft</td><td>Never exceed = 0.9 V<sub>D</sub>. <b>Red radial line</b> on the ASI.</td></tr>
+<tr><td><b>V<sub>NO</sub></b></td><td>Small aircraft</td><td>Max structural cruise speed, ≤ lesser of V<sub>C</sub> or 0.89 V<sub>NE</sub>. <b>Top of the green arc.</b> V<sub>NO</sub> to V<sub>NE</sub> = <b>yellow arc</b>: smooth air only, with caution.</td></tr>
+</table>
+<ul>
+<li>Climbing at constant IAS can exceed <b>M<sub>MO</sub></b>. Descending at constant Mach can exceed <b>V<sub>MO</sub></b>.</li>
+<li>Two independent overspeed warnings sound a <b>clacker</b>. It stops only when you slow below V<sub>MO</sub>/M<sub>MO</sub>.</li>
+</ul>
+<div class="widget" data-w="asidial"></div>
+</div>
+
+<div class="topic" id="ch14-gust"><h3>Gust loads</h3>
+<p>A vertical gust changes the angle of the relative airflow, so <b>α changes</b>, so lift and g change.</p>
+<div class="box tip"><b>Worked example</b>Level flight at C<sub>L</sub> 0.42 (1g). The lift curve slope is 0.1 per degree. A gust adds 3° → C<sub>L</sub> = 0.42 + 0.3 = 0.72 → n = 0.72/0.42 ≈ <b>1.7g</b>.</div>
+<div class="widget" data-w="gust"></div>
+<ul>
+<li><b>Steeper lift curve → more g.</b> Low aspect ratio or <b>sweepback</b> = flatter curve = less g per gust.</li>
+<li><b>High wing loading → less g.</b> The extra lift is a smaller fraction of the (larger) existing lift. The g increment is inversely proportional to wing loading.</li>
+<li>For a given aircraft, only <b>TAS</b> and <b>gust speed</b> vary.</li>
+<li><b>Stall in a gust:</b> for a given gust, Δα is bigger at <b>low TAS</b>, and α is already high. So there's a minimum safe speed in turbulence.</li>
+</ul>
+<h4>Design gusts</h4>
+<table>
+<tr><th>Speed</th><th>Vertical gust (EAS)</th></tr>
+<tr><td><b>V<sub>B</sub></b> (design speed for max gust intensity)</td><td><b>66 ft/s</b>. The aircraft stalls before exceeding the limit load: maximum protection.</td></tr>
+<tr><td>V<sub>C</sub></td><td>50 ft/s</td></tr>
+<tr><td>V<sub>D</sub></td><td>25 ft/s</td></tr>
+</table>
+<p>Higher speeds get smaller design gusts because the chance of meeting a big gust at those speeds is lower. These values date from the 1940s and are still confirmed by flight recorder data.</p>
+</div>
+
+<div class="topic" id="ch14-vra"><h3>Rough-air speed V<sub>RA</sub>/M<sub>RA</sub></h3>
+<p>In turbulence, the speed must be <b>high enough not to stall</b> and <b>low enough not to overstress</b> the structure, if the 66 ft/s gust is met.</p>
+<ul>
+<li>It's slightly above V<sub>B</sub>, halfway between the "stall in a 66 ft/s gust" line and the "max strength for a 66 ft/s gust" line. That gives equal protection against being pushed too slow or too fast.</li>
+<li>Usually one speed at all altitudes (until it becomes a Mach number).</li>
+<li><b>Weight</b> moves both limits about equally (lighter: stall line lower, strength line higher), so V<sub>RA</sub> isn't varied with weight.</li>
+<li>But the <b>maximum altitude</b> does vary a lot with weight. A 0.3g buffet margin isn't much in severe turbulence: for more protection, or at higher weight, fly lower.</li>
+<li>Large aircraft need extra allowance for flexibility, small margins between cruise and design speeds, gust build-up, frequent storms, and slow deceleration.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-gearflap"><h3>Landing gear and flap limits</h3>
+<ul>
+<li><b>V<sub>LO</sub></b> (landing gear operating): max speed to extend or retract. If different: V<sub>LO(EXT)</sub> and V<sub>LO(RET)</sub>. The <b>doors</b> open during the cycle and aren't built for high loads, so V<sub>LO</sub> is usually <b>lower</b> than V<sub>LE</sub>.</li>
+<li><b>V<sub>LE</sub></b> (landing gear extended): max speed with the gear locked down (doors closed), e.g. for a ferry flight.</li>
+<li><b>V<sub>FE</sub></b> (flaps extended): max speed for a given flap setting. <b>Top of the white arc.</b></li>
+<li>Flaps raise C<sub>LMAX</sub>, so at moderate speed a gust or pull can make <b>more</b> load. So the limit load factor with flaps is cut from <b>2.5 to 2.0</b>.</li>
+<li>Don't use flaps for turbulence in the cruise. The stall margin improves, but the structural margin shrinks by more.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-aeroelastic"><h3>Aeroelasticity: divergence and flutter</h3>
+<p>Air loads bend and twist the structure. The distortion changes the air loads, and so on, until it settles or breaks. Aerodynamic force ∝ V², but stiffness stays the same, so at some high speed the air wins.</p>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Elasticity</td><td>No structure is rigid; light structures are flexible (depends on aspect ratio, sweep, taper).</td></tr>
+<tr><td>Backlash</td><td>Control surface can move without the pilot's controls moving (free play).</td></tr>
+<tr><td>Mass distribution</td><td>Where a surface's CG is relative to its twisting axis.</td></tr>
+<tr><td>Mass balance</td><td>A weight added to move that CG.</td></tr>
+<tr><td><b>Divergence</b></td><td>The structure keeps distorting until it breaks.</td></tr>
+<tr><td><b>Flutter</b></td><td>Rapid, uncontrolled oscillation from imbalance, usually catastrophic.</td></tr>
+</table>
+<h4>Divergence</h4>
+<p>A gust adds lift at the <b>AC</b>, which is <b>ahead of the flexural axis</b>. That twists the tip nose-up, which adds α, which adds lift and twists more. Like winding a spring until it breaks. It depends on flexibility, the AC-to-flexural-axis distance, and dynamic pressure (IAS). It must happen above V<sub>D</sub>/M<sub>D</sub>.</p>
+<ul><li>Fixes: a stiffer structure (heavier), or better, move the flexural axis closer to the AC with mass ahead: <b>engines on pylons ahead of the leading edge</b>.</li></ul>
+<h4>Flutter</h4>
+<p>Flutter combines <b>aerodynamic</b>, <b>inertia</b> and <b>elastic</b> forces. Every structure has natural frequencies. If forcing (gusts, control inputs) comes near them, resonance can build up quickly. Natural frequencies and flutter speeds must be high, above V<sub>D</sub>/M<sub>D</sub>. Poor maintenance (play, backlash) can lower the flutter speed <b>below V<sub>MO</sub></b>. Podded engines ahead of the wing also delay wing flutter.</p>
+<h4>Control surface flutter</h4>
+<p>This happens when the surface's <b>CG is behind its hinge</b>, so its inertia lags the wing's motion.</p>
+<ol>
+<li><b>Torsional aileron flutter:</b> aileron down → wing twists, trailing edge up → aileron lags (CG aft) → wing stiffness stops the twist, aileron flicks up → load reverses → wing twists the other way. Repeat.</li>
+<li><b>Flexural aileron flutter:</b> the same, with the aileron lagging the wing tip's up-and-down bending.</li>
+</ol>
+<ul>
+<li>Fix: <b>mass balance</b> ahead of the hinge (CG on or just ahead of the hinge line), or <b>irreversible</b> (fully powered) controls. Mass nearer the tip needs less weight; often spread along the leading edge. Also used on elevators, rudders, even tabs.</li>
+<li>Each cycle is bigger than the last. In a second or two it can fail. Slowing down is the only theoretical cure, but it's usually too slow to help.</li>
+</ul>
+<div class="widget" data-w="flutter"></div>
+</div>
+
+<div class="topic" id="ch14-reversal"><h3>Aileron reversal</h3>
+<ul>
+<li><b>Low speed:</b> at high α, lowering an aileron can <b>stall</b> that wing, so it drops instead of rising.</li>
+<li><b>High speed:</b> a down aileron's lift acts <b>behind the flexural axis</b> and twists the wing nose-down. Less α → less lift. If the twist is big enough, the lift lost beats the lift gained, and the wing goes the wrong way.</li>
+<li>Fixes (push it above V<sub>D</sub>/M<sub>D</sub>): <b>inboard ailerons</b> (stiffer part of the wing, used at all speeds) plus <b>outboard ailerons</b> locked out at high speed (when flaps are up), and <b>roll spoilers</b> (further forward on a stiffer area, twist the wing less).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Safety factor 1.5 (ultimate ÷ limit). Heavy aircraft are overstressed at lower g.</li>
+<li>Limits: normal +2.5/−1 (to 3.8), utility +4.4/−1.76, aerobatic +6/−3. Flaps: +2.0.</li>
+<li>V<sub>A</sub> = V<sub>S</sub>√n; falls with weight (∝ √W).</li>
+<li>V<sub>MO</sub>/M<sub>MO</sub> changeover about 24–29 000 ft. V<sub>NE</sub> = 0.9 V<sub>D</sub> (red line). V<sub>NO</sub> = top of green. V<sub>FE</sub> = top of white.</li>
+<li>Gusts: 66/50/25 ft/s at V<sub>B</sub>/V<sub>C</sub>/V<sub>D</sub>. Less g with sweep, low AR, high wing loading.</li>
+<li>V<sub>RA</sub>: between the stall and strength limits, not varied with weight.</li>
+<li>V<sub>LO</sub> &lt; V<sub>LE</sub> (doors).</li>
+<li>Divergence and flutter: AC ahead of the flexural axis, CG behind the hinge. Fixes: stiffness, podded engines, mass balance, powered controls.</li>
+<li>High-speed aileron reversal: wing twist. Fix: inboard ailerons, spoilers.</li>
+</ul></div>
+</div>
+</section>

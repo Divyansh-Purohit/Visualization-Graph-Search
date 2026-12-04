@@ -1,0 +1,128 @@
+<section class="chapter" id="ch8">
+<h2>High Lift Devices</h2>
+<p class="intro">Flaps, slats aur slots: yeh C<sub>L MAX</sub> kaise badhate hain taaki aeroplane slow take-off aur landing kar sake, aur pilots inhe kaise use karein.</p>
+
+<div class="topic" id="ch8-why"><h3>Inki zaroorat kyun</h3>
+<p>High lift devices take-off aur landing distance chhoti karte hain. Matlab diye runway se zyada bhaari take-off, aur zyada payload.</p>
+<ul>
+<li>Take-off aur landing speeds stall se safe margin upar honi chahiye (jaise take-off 1.2 V<sub>S1</sub>, landing 1.3 V<sub>S0</sub>).</li>
+<li>Stall speed C<sub>L MAX</sub> pe depend karti hai. Zyada C<sub>L MAX</sub> → kam stall speed → kam take-off/landing speeds → chhoti distances.</li>
+<li>Camber C<sub>L MAX</sub> badhata hai, lekin zyada cambered wing cruise mein zyada drag deti hai aur bahut nose-down attitude chahiye.</li>
+</ul>
+<div class="box key"><b>Idea</b>Efficient cruise ke liye kam camber wali wing. Sirf take-off aur landing ke liye hinged parts se camber jodo: <b>flaps</b>.</div>
+<p>Flap trailing ya leading edge ka hinged hissa hai jo neeche mud ke camber badhata hai. Slow aeroplanes mein aksar sirf trailing edge flaps; tez wale mein dono.</p>
+</div>
+
+<div class="topic" id="ch8-te"><h3>Trailing edge flaps</h3>
+<!--svg:flap_types|Chaar common trailing edge flaps-->
+<table>
+<tr><th>Type</th><th>Kaise kaam karta hai</th><th>Lift</th><th>Drag</th></tr>
+<tr><td><b>Plain</b></td><td>Wing ka peeche wala hissa seedha neeche mudta hai.</td><td>Achha increase</td><td>Kaafi zyada. Slow aircraft pe.</td></tr>
+<tr><td><b>Split</b></td><td>Sirf neeche ki surface mudti hai; upar wali waisi hi.</td><td>Plain jaisa; high α pe thoda zyada (upar camber same, separation late)</td><td><b>Sabse zyada</b> (gehra wake)</td></tr>
+<tr><td><b>Slotted</b></td><td>Wing aur flap ke beech gap khulta hai. Neeche ki high-pressure hawa flap ke upar jaake boundary layer ko <b>energy</b> deti hai.</td><td>Plain/split se zyada</td><td>Bahut kam. Complex.</td></tr>
+<tr><td><b>Fowler</b></td><td>Pehle <b>peeche</b> khiskta hai (zyada wing area), phir neeche (zyada camber). Slotted, triple-slotted bhi ho sakta hai.</td><td><b>Sabse zyada</b></td><td><b>Sabse kam</b></td></tr>
+</table>
+<p>Fowler ka nuksaan: pitching moment mein sabse bada badlaav (chord peeche badhta hai).</p>
+<div class="widget" data-w="flaps"></div>
+<h4>Zyada flap = kam fayda, zyada drag</h4>
+<p>Har extra degree flap pichhle se <b>kam extra lift</b> aur <b>zyada extra drag</b> deta hai. <b>Koi bhi</b> flap drag badhata hai.</p>
+</div>
+
+<div class="topic" id="ch8-effects"><h3>Trailing edge flaps kya badalte hain</h3>
+<h4>C<sub>L MAX</sub> aur stall angle</h4>
+<p>Flap neeche: <b>C<sub>L MAX</sub> badhta</b> hai lekin <b>stall angle ghatta</b> hai. Kyun? Flap neeche karne se effective chord line jhukti hai, toh <b>effective</b> angle of attack us angle se bada hai jo hum plot karte hain (hum hamesha basic, flap-up section ka α plot karte hain).</p>
+<h4>Drag</h4>
+<p>Split flap sabse zyada drag, Fowler sabse kam. <b>Take-off</b> pe kam drag chahiye (better acceleration). <b>Landing</b> pe drag slow karne mein madad karta hai, aur approach pe speed stability bhi improve karta hai.</p>
+<h4>Lift / drag ratio</h4>
+<p>Flaps lift aur drag dono badhate hain, lekin drag bade <b>proportion</b> mein, toh <b>L/D<sub>MAX</sub> girta hai</b>. Flaps neeche: kam range, <b>chhota climb angle</b>, <b>steep glide</b>.</p>
+<h4>Pitching moment</h4>
+<p>Do effects aapas mein ladte hain:</p>
+<ul>
+<li><b>CP peeche jaata hai</b> (flap ke paas zyada lift) → <b>nose-down</b>. Fowler: aur zyada.</li>
+<li>Tailplane pe <b>zyada downwash</b> → tail ka angle of attack chhota → <b>nose-up</b>.</li>
+</ul>
+<p>Result flap type, wing position aur tail position pe depend karta hai: nose-up, nose-down ya lagbhag kuch nahi. <b>T-tail</b> downwash change kam feel karti hai, toh aksar <b>nose-down</b>.</p>
+<h4>Attitude</h4>
+<p>Same speed pe flap zyada lift deta hai, toh angle of attack kam karna padta hai: aeroplane <b>zyada nose-down</b> udta hai. Approach pe achha: runway ka better view.</p>
+</div>
+
+<div class="topic" id="ch8-le"><h3>Leading edge devices</h3>
+<!--svg:le_devices|Krueger flap aur leading edge slat-->
+<p>Tez wings ka leading edge patla, nukila, kam camber wala. Kaafi kam α pe bhi uske theek peeche flow separate ho sakta hai. Leading edge devices ise theek karte hain.</p>
+<h4>Leading edge flaps</h4>
+<ul>
+<li><b>Krueger flap:</b> neeche ki surface ka hissa jo aage-neeche hinge hota hai. Kam efficient, isliye swept wings pe <b>andar</b> lagate hain taaki <b>root pehle stall</b> ho.</li>
+<li><b>Variable camber flap:</b> nikalte hue shape badalta hai, better leading edge. Zyada efficient.</li>
+<li>Leading edge flaps aksar sirf <b>poore bahar ya poore andar</b>.</li>
+</ul>
+<p>Main effect: separation late → <b>zyada stall angle aur zyada C<sub>L MAX</sub></b>. Kam α pe bhi thodi zyada lift (zyada camber).</p>
+<h4>Slots aur slats</h4>
+<p><b>Slot</b> leading edge ke paas neeche se upar ki surface tak gap hai. <b>Slat</b> chhota extra aerofoil jo aage khisak ke slot banata hai.</p>
+<ul>
+<li>Neeche ki high-pressure hawa patle hote gap se tezi se nikal ke upar <b>boundary layer ko energy</b> deti hai.</li>
+<li>Separation ~<b>25°</b> tak late. Lift curve zyada stall angle aur zyada C<sub>L MAX</sub> tak <b>lamba</b> ho jaata hai.</li>
+<li>Slat nose pe tez low-pressure peak ko flat kar deta hai, toh boundary layer achanak moti nahi hoti. Total suction same ya zyada, aur peak aage nahi khiskta, toh <b>pitching moment lagbhag nahi badalta</b>.</li>
+<li>Fixed slot high speed pe drag badhata hai, toh zyaadatar slats khulte-band hote hain, aksar trailing edge flap lever ke saath.</li>
+</ul>
+<h4>Automatic slots</h4>
+<p>Kuch chhote aircraft pe slats khud hilte hain. Kam α pe stagnation point ka high pressure unhe band rakhta hai. Zyada α pe upar ka suction unhe aage kheenchta hai. Stall protection ke liye.</p>
+<h4>Slots ka nuksaan</h4>
+<p>Slot flap jitna C<sub>L MAX</sub> deta hai, lekin sirf <b>bahut zyada angle of attack</b> pe. Low speed pe aeroplane bahut <b>nose-high</b>, approach pe view block ho sakta hai.</p>
+<p>Leading edge devices drag aur pitching moment trailing edge flaps se bahut kam badalte hain.</p>
+</div>
+
+<div class="topic" id="ch8-combined"><h3>Dono saath, aur operate karna</h3>
+<p>Bade airliners <b>dono</b> use karte hain. Trailing edge flaps lift curve upar khiskaate hain (har α pe zyada C<sub>L</sub>); slats use zyada α tak lamba karte hain. Saath mein sabse zyada C<sub>L MAX</sub>.</p>
+<h4>Sequence</h4>
+<p>Trailing edge flap leading edge pe <b>upwash</b> bhi badhata hai. Patli high-speed wing jo pehle se kaafi α pe ho, woh stall ho sakti hai. Isliye:</p>
+<div class="box key"><b>Order</b>Nikaalte waqt: <b>leading edge pehle</b>, phir trailing edge.<br>Andar karte waqt: <b>trailing edge pehle</b>, phir leading edge.</div>
+<h4>Asymmetry</h4>
+<p>Ek side ke flaps hile aur doosri ke nahi, toh lift ka farak <b>roll</b> deta hai (aileron se roko) aur drag ka farak <b>yaw</b> (rudder se roko). Kai systems dono sides compare karte hain aur ek fail ho toh movement rok dete hain.</p>
+<h4>Flap load relief</h4>
+<p>Bade jets pe speed <b>V<sub>FE</sub></b> se upar ho toh flaps nahi nikalte. Speed kam hote hi apne aap nikal jaate hain.</p>
+</div>
+
+<div class="topic" id="ch8-choice"><h3>Flap setting chunna</h3>
+<table>
+<tr><th>Phase</th><th>Kya zaroori</th><th>Choice</th></tr>
+<tr><td><b>Take-off</b></td><td>Kam lift-off speed (zyada C<sub>L MAX</sub>) <b>aur</b> achha acceleration (kam drag)</td><td><b>Optimum medium</b> setting. Leading edge devices use hote hain (kam drag mein zyada C<sub>L MAX</sub>).</td></tr>
+<tr><td><b>Climb</b></td><td>Minimum climb gradient chahiye; flap ise kam karta hai</td><td>Climb limiting ho toh <b>kam flap</b>, chahe take-off run lamba ho.</td></tr>
+<tr><td><b>Landing</b></td><td>Kam touchdown speed aur achha deceleration</td><td><b>Zyada flap</b> (zyada C<sub>L MAX</sub> aur kaam ka drag) + leading edge devices.</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch8-manage"><h3>Flaps manage karna: retraction aur extension</h3>
+<div class="widget" data-w="flapseq"></div>
+<h4>Take-off ke baad retract</h4>
+<ol>
+<li>Pehle accelerate (flap-down curve pe A → B).</li>
+<li>Phir retract karte hue α badhao taaki C<sub>L</sub> same rahe (flap-up curve pe B → C).</li>
+</ol>
+<p>α ya speed badle bina retract kiya toh C<sub>L</sub> girta hai aur aircraft <b>neeche baithta</b> hai. IAS kaafi hone tak retract mat karo. Retraction ke dauran:</p>
+<ul>
+<li>Pitch change kaun jeetta hai us pe depend: wing pressure change (nose-up) ya tail pe kam downwash (nose-down).</li>
+<li>Drag ghatta hai, acceleration better.</li>
+<li>Flaps stages mein, kuch time mein retract hote hain. Acceleration kam ho (bhaari, garam, ooncha) toh neeche baithne se rokne ke liye α kaafi badhana padta hai. Modern jets achha accelerate karte hain, toh kam α change.</li>
+</ul>
+<h4>Landing se pehle extend</h4>
+<ol>
+<li>Extend karte hue α kam karo taaki C<sub>L</sub> same rahe (A → B).</li>
+<li>Phir slow karo (B → C).</li>
+</ol>
+<p>α kam kiye bina extend kiya toh C<sub>L</sub> uchhalta hai aur aircraft <b>balloon</b> karta hai (upar jaata hai).</p>
+</div>
+
+<div class="topic" id="ch8-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>High lift devices C<sub>L MAX</sub> badhate hain → kam stall speed → chhota take-off aur landing.</li>
+<li>Trailing edge flaps: har α pe zyada C<sub>L</sub>, zyada C<sub>L MAX</sub>, <b>kam stall angle</b>, zyada drag, kam L/D<sub>MAX</sub>, flat (nose-down) attitude.</li>
+<li>Lift: Fowler &gt; slotted &gt; split ≈ plain. Drag: split &gt; plain &gt; slotted &gt; Fowler.</li>
+<li>Slats/slots: boundary layer ko energy, <b>zyada stall angle</b> (~25°) aur C<sub>L MAX</sub>, nose-high attitude, kam pitch change.</li>
+<li>Andar Krueger flaps root ko pehle stall karwaate hain.</li>
+<li>Leading edge pehle bahar, aakhir mein andar.</li>
+<li>Take-off: medium flap. Climb-limited: kam flap. Landing: full flap.</li>
+<li>Retract: accelerate, phir α badhate hue retract. Extend: α kam karte hue extend, phir slow.</li>
+</ul></div>
+</div>
+</section>

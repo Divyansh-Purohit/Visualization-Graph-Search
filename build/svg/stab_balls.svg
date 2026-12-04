@@ -1,0 +1,8 @@
+<svg viewBox="0 0 560 140" width="560" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <path d="M20,40 Q90,140 160,40" class="nf sk thick"/><circle cx="90" cy="78" r="10" class="fr"/><circle cx="58" cy="66" r="10" class="nf sk dash"/><path d="M62,58 Q75,62 82,70" class="nf sk sg" marker-end="url(#aG)"/>
+  <text x="30" y="125" class="tg" font-weight="700">Positive (stable)</text><text x="30" y="138" class="tm" font-size="10">tends to come back</text>
+  <line x1="200" y1="90" x2="360" y2="90" class="sk thick"/><circle cx="280" cy="80" r="10" class="fr"/><circle cx="320" cy="80" r="10" class="nf sk dash"/>
+  <text x="225" y="125" class="t" font-weight="700">Neutral</text><text x="225" y="138" class="tm" font-size="10">stays where it is put</text>
+  <path d="M400,100 Q470,0 540,100" class="nf sk thick"/><circle cx="470" cy="40" r="10" class="fr"/><circle cx="500" cy="52" r="10" class="nf sk dash"/><path d="M482,46 Q500,50 512,64" class="nf sk sr" marker-end="url(#aR)"/>
+  <text x="410" y="125" class="tr" font-weight="700">Negative (unstable)</text><text x="410" y="138" class="tm" font-size="10">runs further away</text>
+</svg>

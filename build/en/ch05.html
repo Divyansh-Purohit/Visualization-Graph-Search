@@ -1,0 +1,167 @@
+<section class="chapter" id="ch5">
+<h2>Lift</h2>
+<p class="intro">The lift equation, the lift curve, lift-to-drag ratio, and what happens in real 3-D flow: wing tip vortices, wake turbulence and ground effect.</p>
+
+<div class="topic" id="ch5-factors"><h3>What decides an aerodynamic force</h3>
+<p>Lift and drag both depend on:</p>
+<ul>
+<li><b>Airspeed (V)</b> and <b>air density (ρ)</b> → together they make the <b>dynamic pressure</b> ½ρV².</li>
+<li><b>Shape of the surface</b> and <b>angle of attack</b> → together they decide the <b>pressure pattern</b>, given by the coefficient (C<sub>L</sub> or C<sub>D</sub>).</li>
+<li><b>Surface area (S)</b> → bigger area, bigger force.</li>
+<li>Also: the <b>condition of the surface</b> (smooth or rough), and compressibility at high speed.</li>
+</ul>
+<div class="eq">Force = Dynamic pressure × Coefficient × Area &nbsp; (F = Q·C<sub>F</sub>·S)</div>
+</div>
+
+<div class="topic" id="ch5-equation"><h3>The lift equation</h3>
+<div class="eq">L = ½ ρ V² C<sub>L</sub> S</div>
+<p>Lift acts at 90° to the relative airflow. Understanding this formula is the key to the whole subject. Here is how to think about it in normal flight:</p>
+<ul>
+<li>An aeroplane spends most of its time in <b>straight and level flight</b>, where <b>lift = weight</b>. At any moment the weight is fixed, so the lift needed is fixed.</li>
+<li>We want that lift with the <b>least drag</b>, because drag must be balanced by thrust, and thrust costs fuel and money.</li>
+<li><b>Lift ÷ drag</b> measures efficiency. It is best at one angle of attack: about <b>4°</b> for a modern wing. (Max C<sub>L</sub> and min C<sub>D</sub> are <b>not</b> at this angle.)</li>
+</ul>
+<h4>Climbing higher (density changes)</h4>
+<p>At 40 000 ft the density is only ¼ of sea level. To keep the same lift at the same angle of attack (same C<sub>L</sub>), ½ρV² must stay the same. With ρ four times smaller, V² must be four times bigger, so <b>TAS must double</b>.</p>
+<div class="box key"><b>Easy way</b>Flying at a constant <b>IAS</b> keeps dynamic pressure constant, so it automatically takes care of density changes.</div>
+<h4>Changing speed at one altitude</h4>
+<p>If you <b>double the speed</b>, dynamic pressure becomes <b>4 times</b> bigger. To keep lift the same, you must lower the angle of attack until C<sub>L</sub> is <b>¼</b> of what it was. Halve the speed → C<sub>L</sub> must be 4 times bigger.</p>
+<p>Example: flying 30% faster than the minimum level-flight speed (1.3 × V<sub>min</sub>): C<sub>L</sub> ∝ 1/V², so C<sub>L</sub> = 1 ÷ 1.3² = 1 ÷ 1.69 = <b>59% of C<sub>L MAX</sub></b>.</p>
+<div class="widget" data-w="lifteq"></div>
+</div>
+
+<div class="topic" id="ch5-curve"><h3>The lift curve</h3>
+<p>A lift curve is a graph of C<sub>L</sub> (up) against angle of attack (across). C<sub>L</sub> goes up as α goes up, until it reaches <b>C<sub>L MAX</sub></b> at the <b>critical angle</b> (about 16°). Beyond that the air cannot stay smoothly on the top surface, and lift drops: the <b>stall</b>.</p>
+<ul>
+<li>For a constant lift, <b>every speed needs its own angle of attack</b>.</li>
+<li>The <b>slowest possible speed</b> (minimum dynamic pressure) happens at C<sub>L MAX</sub>.</li>
+<li>The angle for C<sub>L MAX</sub> is <b>always the same</b> for a given configuration.</li>
+<li><b>Heavier aircraft</b> → more lift needed → more dynamic pressure needed at any angle → <b>higher minimum speed</b>.</li>
+</ul>
+<p>Example from the book: a 60 000 kg jet (588 600 N) with 105 m² wing and C<sub>L MAX</sub> = 1.532 has a minimum level-flight speed of about <b>150 kt</b>. At C<sub>L</sub> 0.863 it flies at 200 kt; at 0.552, 250 kt; at 0.384, 300 kt.</p>
+</div>
+
+<div class="topic" id="ch5-density-alt"><h3>Density altitude (take-off and landing)</h3>
+<p>Low density means a <b>longer take-off run</b>. Density depends on pressure, temperature and humidity.</p>
+<p>An altimeter set to 1013 hPa shows <b>pressure altitude</b>. This can fool you, because it ignores temperature. On a 25 °C day at a sea-level airfield (10 °C hotter than ISA), the air is as thin as air at a higher altitude: this is called <b>high density altitude</b>.</p>
+<p>Result: you need a higher TAS to reach the same IAS, so the take-off run is longer.</p>
+<div class="box tip"><b>Memory trick</b>Read it as "HIGH density ALTITUDE": the air behaves as if you were higher up.</div>
+</div>
+
+<div class="topic" id="ch5-sections"><h3>How thickness and camber change lift</h3>
+<ul>
+<li>A <b>thicker</b> symmetrical aerofoil has a higher C<sub>L MAX</sub> (12% thick gives about 70% more than 6% thick).</li>
+<li>Adding <b>camber</b> raises C<sub>L MAX</sub> further. The curved top lets the air speed up more smoothly, giving a bigger pressure difference.</li>
+<li>A cambered aerofoil makes a bit of lift even at small negative angles, because the top is still "narrowing" the streamtube.</li>
+<li>At the same α, a <b>symmetrical</b> section makes less lift than a cambered one.</li>
+</ul>
+<p>Higher C<sub>L MAX</sub> = <b>lower stall speed</b>. But thick, cambered wings make lots of drag and twisting at high speed. A <b>thin wing</b> is good for flying fast (shock waves form later), but it has a high minimum speed.</p>
+<div class="box key"><b>The clever solution</b>Use a thin, efficient wing for cruising, and <b>temporarily add camber</b> with hinged parts at the front and back (<b>flaps and slats</b>) when you need to fly slowly.</div>
+</div>
+
+<div class="topic" id="ch5-ld"><h3>Drag basics and the lift/drag ratio</h3>
+<div class="eq">D = ½ ρ V² C<sub>D</sub> S</div>
+<p>At small angles of attack, C<sub>D</sub> is small and grows slowly. At bigger angles it grows <b>faster and faster</b>. After the stall it jumps up a lot.</p>
+<!--svg:ld_curve|C<sub>L</sub>, C<sub>D</sub> and L/D against angle of attack-->
+<p><b>L/D</b> rises to a maximum at about <b>4°</b> (the "optimum" angle) and then falls until C<sub>L MAX</sub>. At L/D<sub>MAX</sub> the aeroplane makes the needed lift with the <b>least drag</b>.</p>
+<p>Example: weight 588 600 N, L/D<sub>MAX</sub> = 12.5 → drag = 588 600 ÷ 12.5 = <b>47 088 N</b>. Any other angle gives more drag.</p>
+<ul>
+<li>A lighter aeroplane can fly at the same best angle (same L/D<sub>MAX</sub>), just at a <b>lower IAS</b>. Heavier → higher IAS.</li>
+<li>Below M 0.4, <b>weight does not change L/D<sub>MAX</sub></b>. Only configuration (flaps, gear, spoilers, contamination) does.</li>
+</ul>
+<table><tr><th>Aircraft type</th><th>Typical L/D<sub>MAX</sub></th></tr>
+<tr><td>High-performance glider</td><td>25 to 60</td></tr><tr><td>Modern jet airliner</td><td>12 to 20</td></tr><tr><td>Propeller trainer</td><td>10 to 15</td></tr></table>
+</div>
+
+<div class="topic" id="ch5-weight-surface"><h3>Weight, surface condition and flaps</h3>
+<h4>Weight and minimum speed</h4>
+<p>A wing always stalls at the <b>same angle</b>, but the <b>IAS</b> at which it stalls depends on weight. Big jets may burn about half their take-off weight as fuel, so their stall speed changes a lot during a flight.</p>
+<h4>Surface condition</h4>
+<p>Roughness near the <b>leading edge</b> (front 20% of the chord) badly reduces C<sub>L MAX</sub>. Frost, snow, rain, dirt, slush, and especially <b>ice</b> all do this. Roughness further back has little effect.</p>
+<h4>High lift devices</h4>
+<p>Flaps, slots and slats <b>increase C<sub>L MAX</sub></b>, so the stall speed is lower and take-off/landing distances are shorter. Flaps also make the same C<sub>L</sub> at a <b>lower angle of attack</b> (Chapter 8).</p>
+</div>
+
+<div class="topic" id="ch5-wing-terms"><h3>Wing words (3-D)</h3>
+<!--svg:wing_planform|Wing planform terms-->
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Wing area (S)</td><td>Area of the wing seen from above (including the part hidden by the fuselage).</td></tr>
+<tr><td>Span (b)</td><td>Tip to tip.</td></tr>
+<tr><td>Average chord (c)</td><td>b × c = S.</td></tr>
+<tr><td><b>Aspect ratio (AR)</b></td><td>b ÷ c, or b² ÷ S. Long, thin wing = high AR. Gliders ≈ 35, jet fighters ≈ 3, airliners ≈ 12.</td></tr>
+<tr><td>Taper ratio</td><td>Tip chord ÷ root chord. Rectangle = 1.0, pointed delta = 0.</td></tr>
+<tr><td>Sweep angle</td><td>Angle between the 25% chord line and a line straight across. Changes high-speed, max-lift and stall behaviour.</td></tr>
+<tr><td>Mean aerodynamic chord (MAC)</td><td>The chord of an imaginary rectangular wing that behaves the same in pitch. Used for CG and stability.</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch5-vortices"><h3>3-D flow: wing tip vortices and induced drag</h3>
+<p>In real life, pressure under the wing is higher than on top. At the <b>tips</b>, air leaks around from the bottom to the top. This bends the flow: on top it moves <b>towards the root</b>, underneath <b>towards the tip</b>. Where they meet at the trailing edge and tips, the air rolls up into <b>vortices</b>.</p>
+<!--svg:tip_vortex|Wing tip vortices, seen from behind-->
+<ul>
+<li>Seen from behind: the <b>right</b> tip vortex turns <b>anticlockwise</b>, the <b>left</b> one <b>clockwise</b>.</li>
+<li>At <b>high angles of attack / low IAS</b> the vortices are <b>stronger</b>.</li>
+</ul>
+<p>The vortices push air <b>down</b> over and behind the wing (<b>induced downwash</b>). This bends the airflow the wing actually feels, so the <b>effective angle of attack is smaller</b>. The lift also tilts backwards.</p>
+<!--svg:induced_angle|Downwash tilts the lift backwards; the backward part is induced drag-->
+<p>To get back the lost lift, the aeroplane must fly at a <b>higher angle of attack</b>, which makes more drag. This extra drag, caused by making lift, is <b>induced drag</b>. Stronger vortices = more induced drag.</p>
+<div class="box key"><b>Big idea</b>Making lift creates the vortices that reduce lift. Induced drag is the "price" of making lift.</div>
+</div>
+
+<div class="topic" id="ch5-wake"><h3>Wake turbulence</h3>
+<p>Trailing vortices stretch far behind an aeroplane. Air in them can spin at up to <b>90 m/s</b> behind a large aircraft. You cannot see them, and they can flip a smaller aeroplane or damage it.</p>
+<ul>
+<li>They start when the <b>nose wheel lifts off</b> and stop when it <b>touches down</b>.</li>
+<li>Most dangerous during take-off, initial climb, final approach and landing (low, busy, little height to recover).</li>
+</ul>
+<table><tr><th>Generating aircraft</th><th>Vortex strength</th></tr>
+<tr><td>Heavier</td><td>Stronger</td></tr><tr><td>Slower</td><td>Stronger</td></tr><tr><td>Clean (flaps up)</td><td>Stronger</td></tr><tr><td>Higher angle of attack</td><td>Stronger</td></tr><tr><td>Wingspan</td><td>Decides how far apart the two vortices are</td></tr><tr><td>Helicopter (same weight and speed)</td><td>Even stronger than an aeroplane</td></tr></table>
+<div class="widget" data-w="wake"></div>
+<h4>Where they go</h4>
+<ul>
+<li>The two vortices stay about <b>¾ of a wingspan apart</b>, sink slowly, and level off about <b>500–1000 ft below</b> the flight path. They can last up to <b>9 NM</b> behind a large aircraft.</li>
+<li>Near the ground (generator below 1000 ft), they "land" and move <b>outwards at about 5 kt</b>, at a height of about half a wingspan.</li>
+<li>With a light crosswind, they drift with the wind. With a 5 kt crosswind, the upwind vortex can <b>stay still over the runway</b> (5 − 5 = 0), the downwind one moves at 10 kt. Parallel runways can be affected.</li>
+<li><b>Atmospheric turbulence</b> breaks them up fastest. Stronger wind = faster decay. Most serious low-level encounters happen in <b>light winds</b>.</li>
+</ul>
+<div class="box tip"><b>Avoiding it</b>Stay <b>above</b> and <b>upwind</b> of a heavier aircraft's path. ATC separation lowers the risk but does not remove it. Keeping proper separation is the best advice.</div>
+</div>
+
+<div class="topic" id="ch5-ground"><h3>Ground effect</h3>
+<p>Close to the ground, the ground stops the vortices from forming fully. Upwash and downwash get smaller, so the <b>effective angle of attack increases</b>. Result: <b>more lift</b> and <b>less induced drag</b>.</p>
+<p>It is only big when the wing is within about <b>half a wingspan</b> of the ground. For a 40 m span: at 40 m height induced drag drops 1.4%, at 10 m 23.5%, at 4 m 47.6%. <b>Low-wing</b> aeroplanes feel more ground effect than high-wing ones.</p>
+<div class="widget" data-w="ground"></div>
+<h4>Effect on the tail</h4>
+<p>Less downwash means the tailplane meets the air at a <b>higher effective angle</b>, so the tail's usual down-force gets smaller → <b>nose-down pitch</b>. This is true whatever the tail's camber. A <b>high T-tail</b> may sit outside the changing downwash and not feel this.</p>
+<div class="box key"><b>Rule for the tail</b>Less downwash → nose down. More downwash → nose up. Downwash also changes with flaps and with shock waves above M<sub>CRIT</sub>.</div>
+<p>The air behind the wing is not "relative airflow" (it has been disturbed), so for the tail we talk about <b>effective airflow</b> and <b>effective angle of attack</b>.</p>
+<h4>Entering ground effect (landing)</h4>
+<ul>
+<li>"Floating": more C<sub>L</sub>, less induced drag. Extra speed means a long float. The aircraft may "balloon" above the glide path unless thrust is reduced.</li>
+<li>If speed was allowed to drop and the sink was stopped with a high angle of attack, entering ground effect could <b>stall</b> the wing → heavy landing.</li>
+<li>Nose-down pitch → pilot needs <b>more back pressure</b>.</li>
+<li>Static pressure at the static port usually rises → ASI and altimeter <b>under-read</b>.</li>
+</ul>
+<h4>Leaving ground effect (take-off)</h4>
+<ul>
+<li>C<sub>L</sub> drops and induced drag rises; you need more angle of attack.</li>
+<li>More downwash → <b>nose-up</b> pitch; risk of over-rotation and <b>tail strike</b>.</li>
+<li>ASI and altimeter usually <b>over-read</b>.</li>
+<li>You can get airborne in ground effect at a speed that is too low to stay airborne outside it, and settle back onto the runway. Use the <b>correct take-off speeds</b>.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch5-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Lift depends on dynamic pressure (IAS), pressure pattern (shape + α), and wing area.</li>
+<li>For constant lift, each IAS has its own angle of attack. The angle for C<sub>L MAX</sub> is fixed.</li>
+<li>Heavier → more IAS needed at the same angle. Constant IAS gives the same lift at any altitude (same α).</li>
+<li>Thin wing: less lift at a given α, higher minimum speed, but can fly faster before shock waves; needs high lift devices.</li>
+<li>L/D measures efficiency. Contamination of the front 20% of the chord badly hurts performance.</li>
+<li>Tip vortices: reduce lift, add (induced) drag, change downwash at the tail, create dangerous wake, change the stall and the lift distribution.</li>
+<li>Expect sudden changes when vortices appear or disappear near the ground during take-off and landing.</li>
+</ul></div>
+</div>
+</section>

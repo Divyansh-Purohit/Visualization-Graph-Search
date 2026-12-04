@@ -1,0 +1,114 @@
+<section class="chapter" id="ch16">
+<h2>Propellers</h2>
+<p class="intro">A propeller turns engine shaft power into thrust by throwing a mass of air backwards. Thrust = mass of air × the acceleration given to it. This chapter covers how the blade's angle of attack is set, fixed vs constant-speed propellers, windmilling and feathering, and the yawing and rolling moments a propeller causes.</p>
+
+<div class="topic" id="ch16-defs"><h3>Definitions</h3>
+<p>A blade is a small rotating wing: chord, camber, t/c and aspect ratio mean the same as for a wing.</p>
+<ul>
+<li><b>Blade angle (pitch):</b> angle between the blade chord and the <b>plane of rotation</b>. Measured at <b>75%</b> of blade length from the root.</li>
+<li><b>Blade twist:</b> the tip travels further (faster) each turn, so the blade angle <b>decreases towards the tip</b>. That keeps the geometric pitch the same along the blade.</li>
+<li><b>Geometric pitch:</b> how far the propeller would move forward in one turn if it moved along its blade angle (like a screw thread). Small blade angle = <b>fine pitch</b>; large = <b>coarse pitch</b>.</li>
+<li><b>Effective pitch:</b> how far it <b>actually</b> moves forward per turn (depends on forward speed).</li>
+<li><b>Slip</b> = geometric pitch − effective pitch.</li>
+<li><b>Helix angle:</b> angle between the blade's actual path and the plane of rotation.</li>
+<li><b>Angle of attack (α):</b> between the blade chord and the relative airflow. Set by <b>RPM</b> and <b>TAS</b>: α = blade angle − helix angle.</li>
+</ul>
+<!--svg:prop_pitch|Geometric pitch, effective pitch and slip-->
+</div>
+
+<div class="topic" id="ch16-aoa"><h3>Angle of attack, thrust and torque</h3>
+<ul>
+<li><b>Fixed pitch, constant RPM:</b> more TAS → <b>less α</b>.</li>
+<li><b>Fixed pitch, constant TAS:</b> more RPM → <b>more α</b>.</li>
+</ul>
+<div class="widget" data-w="prop"></div>
+<p>The blade's total reaction splits into:</p>
+<ul>
+<li><b>Thrust:</b> at 90° to the plane of rotation. It's smaller near the tip (pressures equalise) and near the root (slow). It bends the blade tips <b>forward</b>.</li>
+<li><b>Propeller torque:</b> in the plane of rotation, resisting rotation. It bends the blades against the direction of rotation and rolls the aircraft the opposite way.</li>
+<li>The <b>thrust face</b> (higher pressure) is the flat rear face when giving forward thrust.</li>
+</ul>
+<h4>Twisting moments on the blade</h4>
+<ul>
+<li><b>Centrifugal twisting moment (CTM):</b> tries to turn the blade to <b>fine</b>. This is the dominant one.</li>
+<li><b>Aerodynamic twisting moment (ATM):</b> the blade CP is ahead of the pitch-change axis, so it tries to turn the blade to <b>coarse</b>, partly offsetting CTM. When <b>windmilling</b>, ATM acts the <b>same way as CTM</b> (towards fine).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-eff"><h3>Propeller efficiency</h3>
+<div class="eq">Efficiency = Thrust power (Thrust × TAS) ÷ Shaft power (Torque × RPM)</div>
+<ul>
+<li>At some high speed a fixed-pitch blade reaches zero-lift α: thrust 0, so efficiency 0.</li>
+<li>At very low TAS (e.g. full power on the brakes) thrust is big, but TAS ≈ 0, so efficiency ≈ 0.</li>
+<li>A <b>fixed-pitch</b> propeller has only <b>one</b> speed of maximum efficiency. Varying the blade angle keeps efficiency high over a <b>wide</b> range (fine at low speed, coarse at high speed).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-types"><h3>Variable pitch and the constant speed unit</h3>
+<table>
+<tr><th>Type</th><th>How it works</th></tr>
+<tr><td>Adjustable pitch</td><td>Set on the ground only; a fixed pitch in flight.</td></tr>
+<tr><td>Two pitch</td><td>Fine (take-off, climb, landing) or coarse (cruise) selectable in flight; usually also feather.</td></tr>
+<tr><td><b>Constant speed</b></td><td>Blade angle changes automatically to hold the <b>RPM selected</b> with the prop lever. Efficient over a wide TAS range: better take-off, climb and cruise fuel consumption.</td></tr>
+</table>
+<ul>
+<li>Controls (small piston aircraft): throttle, prop (RPM) lever, mixture. All forward for take-off. Prop lever <b>forward = more RPM</b> ("1st gear"), <b>back = less RPM</b> ("5th gear").</li>
+<li><b>Take-off roll:</b> max RPM, low TAS, fine pitch, α at its best. As TAS rises, α falls → less torque → RPM tries to rise → the CSU <b>coarsens</b> the pitch to keep α and RPM constant.</li>
+<li><b>Cruise:</b> settings from the Flight Manual. Reduce <b>throttle first, then RPM</b>. In climbs, descents and turns the CSU keeps adjusting pitch to hold RPM (within its range).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-windmill"><h3>Windmilling and feathering</h3>
+<ul>
+<li><b>Windmilling:</b> engine fails or the throttle is closed. The CSU <b>fines</b> the blades to try to hold RPM. The airflow now hits the <b>front</b> of the blade, giving <b>drag</b> and negative torque. The propeller drives the engine. <b>Windmilling drag is very high.</b></li>
+<li><b>Feathering</b> (twins): blades turned to their zero-lift α (edge-on). No torque, the propeller <b>stops</b>, drag is minimum. This means better single-engine climb (more excess thrust), less yawing moment, <b>lower V<sub>MC</sub></b>, and a damaged engine isn't kept turning (avoiding seizure or fire).</li>
+<li><b>Single engine with a CSU</b> (no feather): after engine failure, pull the prop lever to <b>fully coarse</b> to minimise drag. In a glide, coarser pitch → better L/D → <b>lower rate of descent</b> and lower RPM. Finer pitch does the opposite.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-power"><h3>Power absorption and solidity</h3>
+<p>A propeller must absorb all the engine's power efficiently. The limit is <b>tip speed</b>: near the speed of sound, compressibility cuts thrust, raises drag and makes a lot of noise. This limits diameter, RPM and TAS.</p>
+<ul>
+<li>A bigger diameter needs ground clearance and moves engines further out on a twin (bigger thrust arm → higher V<sub>MC</sub>). Not preferred.</li>
+<li><b>Solidity</b> = total blade frontal area ÷ disc area. Raise it by:
+<ul><li><b>Wider chord:</b> works, but lowers blade aspect ratio, so less efficient.</li>
+<li><b>More blades:</b> more absorption with no extra tip speed or lower AR. But beyond about 5–6 blades efficiency falls (too solid a disc, less air drawn through).</li></ul></li>
+<li><b>Contra-rotating propellers</b> (two on one shaft, opposite directions) add blades efficiently.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-moments"><h3>Moments from a propeller</h3>
+<p>Most propellers turn <b>clockwise seen from behind</b> ("right-hand"). Small twins often have the right engine turning anti-clockwise to remove the critical engine (Chapter 12).</p>
+<table>
+<tr><th>Effect</th><th>Cause</th><th>Result (clockwise prop)</th><th>Worst when / fix</th></tr>
+<tr><td><b>Torque reaction</b></td><td>Equal and opposite reaction to turning the propeller</td><td>Rolls <b>left</b>; on take-off more load on the left wheel → <b>yaw left</b></td><td>High power, low IAS. Fix: contra-rotating props. On a twin with co-rotating props, appears when one engine fails (left turn); counter-rotating props reduce it.</td></tr>
+<tr><td><b>Gyroscopic precession</b></td><td>A force on the spinning disc acts 90° later in the direction of rotation</td><td>Pitch up → yaw right; pitch down → yaw left; yaw left → pitch up; yaw right → pitch down</td><td>Only while pitching or yawing. Contra-rotating props cancel it.</td></tr>
+<tr><td><b>Spiral slipstream</b></td><td>The slipstream spirals round the fuselage and hits the fin from the left</td><td>Yaw <b>left</b></td><td>More with throttle and RPM. Fixes: contra or counter-rotating props, fixed rudder tab, thrust line angled slightly right, offset fin.</td></tr>
+<tr><td><b>Asymmetric blade effect</b> (P-factor)</td><td>At high α, the down-going (right) blade has more α and more thrust</td><td>Yaw <b>left</b></td><td>Full power, low speed (high α).</td></tr>
+</table>
+<div class="widget" data-w="gyro"></div>
+</div>
+
+<div class="topic" id="ch16-atmos"><h3>Effect of air density</h3>
+<p>Higher density raises <b>engine power</b> and <b>propeller drag</b>, but engine power changes more.</p>
+<ul>
+<li><b>Engine + fixed-pitch propeller:</b> density up → <b>RPM up</b>; density down → RPM down.</li>
+<li><b>Power needed to turn the propeller</b> at a fixed RPM: density up → <b>more power needed</b>; down → less.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Blade angle at 75% radius; it decreases to the tip (twist). Fine = small angle, coarse = large. Slip = geometric − effective pitch.</li>
+<li>α = blade angle − helix angle. Fixed pitch: TAS up → α down; RPM up → α up.</li>
+<li>CTM → fine (dominant); ATM → coarse (but towards fine when windmilling).</li>
+<li>Efficiency = thrust × TAS ÷ shaft power. Fixed pitch: one best speed. CSU: high over a wide range.</li>
+<li>CSU coarsens as TAS rises. Cruise: throttle back first, then RPM.</li>
+<li>Windmilling = high drag. Feather (twin) or fully coarse (single).</li>
+<li>Solidity: more blades rather than wider chord; contra-rotation.</li>
+<li>Clockwise prop: torque → roll left; slipstream and P-factor → yaw left; gyro: pitch up → yaw right.</li>
+<li>Fixed pitch: density up → RPM up.</li>
+</ul></div>
+</div>
+</section>

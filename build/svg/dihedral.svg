@@ -1,0 +1,10 @@
+<svg viewBox="0 0 520 170" width="520" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <g transform="rotate(-10 260 100)">
+    <line x1="260" y1="100" x2="80" y2="72" class="sk thick"/><line x1="260" y1="100" x2="440" y2="72" class="sk thick"/>
+    <circle cx="260" cy="100" r="14" class="fl sk"/>
+  </g>
+  <line x1="20" y1="150" x2="100" y2="120" class="sk so" marker-end="url(#aO)"/><text x="10" y="166" class="to">sideslip: air from the low side</text>
+  <line x1="420" y1="80" x2="420" y2="50" class="sk sr" marker-end="url(#aR)"/><text x="360" y="40" class="tr">less lift (smaller α)</text>
+  <line x1="110" y1="110" x2="110" y2="60" class="sk sg" marker-end="url(#aG)"/><text x="40" y="45" class="tg">more lift (bigger α)</text>
+  <text x="200" y="165" class="t">→ rolls back towards wings level</text>
+</svg>

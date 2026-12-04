@@ -1,0 +1,8 @@
+<svg viewBox="0 0 560 170" width="560" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <text x="20" y="20" class="t" font-weight="700">Phugoid (long period, 1–2 min)</text>
+  <path d="M20,70 C60,30 100,30 140,70 S220,110 260,70" class="nf sk sb thick"/>
+  <text x="20" y="120" class="tm" font-size="11">height, speed, pitch change; α nearly constant;</text><text x="20" y="134" class="tm" font-size="11">weakly damped but easy to control</text>
+  <text x="300" y="20" class="t" font-weight="700">Short period (1–2 s)</text>
+  <path d="M300,70 l12,-30 l12,50 l12,-38 l12,28 l12,-18 l12,10 l12,-4 l12,2 l40,0" class="nf sk sr thick"/>
+  <text x="300" y="120" class="tm" font-size="11">α (g-load) changes fast; speed nearly constant;</text><text x="300" y="134" class="tm" font-size="11">dangerous loads, PIO risk: release the controls</text>
+</svg>

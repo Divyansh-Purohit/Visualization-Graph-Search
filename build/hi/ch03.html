@@ -1,0 +1,52 @@
+<section class="chapter" id="ch3">
+<h2>Basic Aerodynamic Theory</h2>
+<p class="intro">Do simple rules batate hain ki wing lift kaise banata hai: <b>continuity</b> (flow ko dabao toh woh tez ho jaata hai) aur <b>Bernoulli</b> (tez hawa ka pressure kam).</p>
+
+<div class="topic" id="ch3-continuity"><h3>Principle of continuity</h3>
+<p>Mass aur energy na ban sakte hain na khatam ho sakte hain. Toh tube mein hawa beh rahi hai toh <b>har point se har second same mass ki hawa guzregi</b>.</p>
+<div class="eq">Area × Velocity × Density = constant</div>
+<p><b>M 0.4</b> se neeche hawa lagbhag dabti nahi, density same rehti hai. Toh simple ho jaata hai:</p>
+<div class="eq">Area × Velocity = constant → Velocity = constant ÷ Area</div>
+<p>Matlab tube patli hui toh hawa ko <b>tez hona hi padega</b>. Tube chaudi hui toh hawa slow.</p>
+<table>
+<tr><th></th><th>Inlet</th><th>Patla beech (½ area)</th><th>Outlet</th></tr>
+<tr><td>Speed</td><td>100 kt</td><td><b>200 kt</b></td><td>100 kt</td></tr>
+<tr><td>Har second guzarne wali hawa</td><td>same</td><td>same</td><td>same</td></tr>
+</table>
+<div class="analogy">Garden pipe ke muh pe angutha rakho: opening chhoti hui aur paani tez nikalne laga.</div>
+</div>
+
+<div class="topic" id="ch3-bernoulli"><h3>Bernoulli's theorem</h3>
+<p>"Ideal fluid ke steady flow mein <b>pressure energy + kinetic energy = constant</b>." ("Ideal" fluid na dabta hai na chipchipa hai.)</p>
+<div class="eq">p + ½ ρ V² = constant</div>
+<p>Matlab: <b>static pressure + dynamic pressure = constant</b>. Is constant ko <b>total pressure</b> kehte hain (stagnation ya pitot pressure bhi).</p>
+<p>Toh jab hawa tez hoti hai, dynamic pressure badhta hai aur <b>static pressure ko girna padta hai</b>. Slow hoti hai toh static pressure wapas badhta hai.</p>
+<p>Example: 101,325 N/m² (static) + 1656 N/m² (dynamic, 52 m/s pe) = 102,981 N/m² total. Patle hisse mein speed double, dynamic pressure 4 guna, toh static pressure utna hi gir jaata hai.</p>
+<div class="widget" data-w="venturi"></div>
+<div class="box key"><b>Ek line ka rule</b>Tez hawa = kam static pressure. Slow hawa = zyada static pressure.</div>
+</div>
+
+<div class="topic" id="ch3-aerofoil"><h3>Tube se wing tak</h3>
+<p>Tube se aeroplane nahi udta, lekin ek khaas shape ki body, <b>aerofoil</b>, se udta hai. Lift banate wing ke upar hawa neeche se <b>tez</b> chalti hai. Upar tez hawa = upar kam pressure. Pressure ka yeh farak wing ko <b>upar</b> dhakelta hai.</p>
+<p>Wing area jitna bada, force utna bada. Wing ke upar ka flow tube ke patle hisse jaisa hi behave karta hai, toh continuity aur Bernoulli yahan bhi lagte hain.</p>
+</div>
+
+<div class="topic" id="ch3-streamlines"><h3>Streamlines aur streamtubes</h3>
+<ul>
+<li><b>Streamline</b> = steady flow mein hawa ka ek particle jo raasta follow karta hai. Streamlines <b>kabhi cross nahi karti</b>.</li>
+<li>Streamlines <b>paas-paas</b> = hawa <b>tez</b> (kam pressure). <b>Converging</b> (paas aa rahi) = tez ho rahi.</li>
+<li>Streamlines <b>door ho rahi</b> (diverging) = hawa slow, pressure badh raha.</li>
+<li><b>Streamtube</b> = ek imaginary tube jiski deewarein streamlines se bani hain. Deewar se hawa andar-bahar nahi jaati, sirf tube ke along. Isse socho ki wing ke upar ki hawa ek tube mein hai jo upar patli ho jaati hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch3-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>M 0.4 se neeche density ka badlaav bahut chhota hai, ignore kar sakte ho.</li>
+<li><b>Continuity:</b> chhota area → hawa tez; bada area → hawa slow.</li>
+<li><b>Bernoulli:</b> hawa tez → kinetic energy upar, static pressure neeche. Hawa slow → static pressure upar.</li>
+<li>In dono ideas se wing aerodynamic force banata hai.</li>
+</ul></div>
+</div>
+</section>

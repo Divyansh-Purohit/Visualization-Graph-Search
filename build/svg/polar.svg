@@ -1,0 +1,7 @@
+<svg viewBox="0 0 400 240" width="400" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="210" x2="380" y2="210" class="sk thin" marker-end="url(#aK)"/><line x1="40" y1="210" x2="40" y2="15" class="sk thin" marker-end="url(#aK)"/>
+  <text x="350" y="230" class="t" font-size="12">C<tspan font-size="9">D</tspan></text><text x="10" y="25" class="t" font-size="12">C<tspan font-size="9">L</tspan></text>
+  <path d="M75,230 Q60,170 85,110 Q130,50 260,35 Q320,32 360,45" class="nf sk sb thick"/>
+  <line x1="40" y1="210" x2="200" y2="0" class="sk sr dash"/>
+  <circle cx="111" cy="117" r="6" class="fr"/><text x="122" y="125" class="tr" font-size="12">L/D MAX (tangent from origin)</text>
+</svg>

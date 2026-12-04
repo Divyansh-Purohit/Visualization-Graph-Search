@@ -1,0 +1,185 @@
+<section class="chapter" id="ch13">
+<h2>High Speed Flight</h2>
+<p class="intro">At low speed we pretend air can't be squashed. Near the speed of sound it can, and that changes lift, drag, stability and control. This chapter covers Mach number, shock waves, buffet and coffin corner, and the design tricks that push these problems to higher speeds.</p>
+
+<div class="topic" id="ch13-sound"><h3>Speed of sound and Mach number</h3>
+<p>An aircraft sends tiny pressure waves out in all directions. The ones ahead "warn" the air to move aside (upwash). These waves travel at the <b>speed of sound</b>.</p>
+<div class="eq">a = √(γ R T) &nbsp;&nbsp;→&nbsp;&nbsp; a ∝ √T &nbsp;&nbsp; (temperature ONLY)</div>
+<ul>
+<li>At 15 °C: <b>340 m/s ≈ 661 kt</b>. Colder → slower.</li>
+<li>In ISA it falls with height up to the tropopause (36 089 ft, −56.5 °C), then stays constant.</li>
+</ul>
+<div class="eq">Mach number M = TAS ÷ a (local speed of sound)</div>
+<p>Mach number tells you how "compressible" the flow around you is.</p>
+<ul>
+<li><b>Climb at constant IAS:</b> TAS goes up, a goes down → <b>Mach goes up</b>. So you can exceed M<sub>MO</sub> in a constant-IAS climb. At some <b>changeover altitude</b> you switch to flying constant Mach (colder air → lower changeover altitude).</li>
+<li><b>Constant Mach:</b> descending → TAS increases (warmer air) and IAS increases. Climbing → TAS decreases up to the tropopause.</li>
+<li><b>Constant TAS climb:</b> Mach increases up to the tropopause, then stays constant.</li>
+<li>At a <b>fixed flight level and IAS</b>, Mach does <b>not</b> depend on temperature (TAS and a both change with √T).</li>
+</ul>
+<div class="widget" data-w="machcalc"></div>
+</div>
+
+<div class="topic" id="ch13-regimes"><h3>Speed ranges</h3>
+<ul>
+<li><b>M<sub>FS</sub></b> (free stream Mach) = the aircraft's Mach number, shown on the Machmeter.</li>
+<li><b>M<sub>L</sub></b> (local Mach) = the speed of the flow at a spot on the aircraft. Air speeds up over the wing, so M<sub>L</sub> can be higher than M<sub>FS</sub>.</li>
+</ul>
+<table>
+<tr><th>Range</th><th>Rough Mach</th><th>Local flow</th></tr>
+<tr><td>Subsonic</td><td>below ~0.75 (below M<sub>CRIT</sub>)</td><td>all M<sub>L</sub> &lt; 1</td></tr>
+<tr><td>Transonic</td><td>~0.75 to ~1.2</td><td>some subsonic, some supersonic</td></tr>
+<tr><td>Supersonic</td><td>above ~1.2</td><td>all M<sub>L</sub> &gt; 1</td></tr>
+</table>
+<p>Compressibility starts to matter from about M 0.4.</p>
+</div>
+
+<div class="topic" id="ch13-waves"><h3>Pressure waves, shock waves, the Mach cone</h3>
+<p>The faster an object goes, the less warning the air gets. The upwash gets steeper and air piles up in front. At M 1.0 the object keeps pace with its own waves: no warning at all. The air ahead suddenly jumps in pressure, density and temperature across a thin line: a <b>shock wave</b>. At supersonic speed there is no upwash or downwash.</p>
+<div class="widget" data-w="machcone"></div>
+<h4>Mach angle and Mach cone</h4>
+<div class="eq">sin μ = a ÷ TAS = 1 ÷ M</div>
+<ul>
+<li>At M 1.0, μ = 90°. Higher Mach → <b>smaller</b> μ (narrower cone).</li>
+<li>In 3-D the waves form a <b>Mach cone</b>. Inside it is the <b>zone of influence</b>. Air outside it gets no warning.</li>
+<li>A real aircraft's front shock is an oblique shock with an angle a bit <b>greater</b> than μ.</li>
+<li><b>Sonic bang:</b> shock waves reach the ground and sweep along at the aircraft's ground speed.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-mcrit"><h3>Critical Mach number and shocks on a wing</h3>
+<p>A wing makes lift by speeding air up over its top. At M<sub>FS</sub> 0.84 the fastest local flow might already be M 1.05.</p>
+<div class="box key"><b>Critical Mach number (M<sub>CRIT</sub>)</b>The free stream Mach number at which the local flow <b>somewhere</b> first reaches M 1.0. It's the highest speed with no supersonic flow anywhere, so at M<sub>CRIT</sub> there is <b>no shock wave yet</b>. Thicker wing or higher α → <b>lower</b> M<sub>CRIT</sub>.</div>
+<ul>
+<li>Just above M<sub>CRIT</sub>: a small pocket of supersonic flow on top ends in a <b>normal shock wave</b> (the shock is at the back of the supersonic area).</li>
+<li>Faster: the pocket grows, the shock moves aft. A lower-surface shock forms later (less curvature) but reaches the trailing edge first.</li>
+<li>At M 1.0 both shocks reach the trailing edge. Just above M 1.0 a <b>bow wave</b> forms ahead. It starts detached, then moves closer. On a sharp leading edge it attaches (sooner for a smaller edge angle).</li>
+</ul>
+<div class="widget" data-w="transonic"></div>
+<h4>What happens to lift and drag through the transonic region (fixed α)</h4>
+<table>
+<tr><th>M</th><th>Picture</th><th>C<sub>L</sub></th><th>C<sub>D</sub></th></tr>
+<tr><td>0.75</td><td>subsonic, CP well forward</td><td>good, rising</td><td>starting to rise</td></tr>
+<tr><td>0.81</td><td>upper shock appears, CP moves back a little</td><td>good (peak)</td><td>rising fast</td></tr>
+<tr><td>0.89</td><td>shock spoils top suction, rear lift negative, CP forward again</td><td><b>drops</b> (shock stall)</td><td>still rising</td></tr>
+<tr><td>0.98</td><td>shocks at the trailing edge, flow nearly all supersonic, CP aft</td><td>recovers</td><td>about maximum</td></tr>
+<tr><td>1.4</td><td>bow wave, pressures similar top and bottom</td><td>falls</td><td>falls</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch13-shocktypes"><h3>Normal, oblique and expansion waves</h3>
+<p>A <b>normal</b> shock is at 90° to the flow. Air goes straight through it without turning. Normal shocks can form <b>before</b> the aircraft reaches M 1.0: whenever supersonic flow slows to subsonic without changing direction.</p>
+<!--svg:waves_table|Oblique shock (flow turned into itself) vs expansion fan (flow turned away)-->
+<table>
+<tr><th></th><th>Oblique shock</th><th>Normal shock</th><th>Expansion wave</th></tr>
+<tr><td>Flow direction</td><td>turned <b>into</b> the flow</td><td>no change</td><td>turned <b>away</b></td></tr>
+<tr><td>Speed behind</td><td>lower, <b>still supersonic</b></td><td><b>subsonic</b> (about 1/M ahead: 1.25 → 0.8)</td><td>higher supersonic</td></tr>
+<tr><td>Pressure, density</td><td>increase</td><td>great increase</td><td>decrease</td></tr>
+<tr><td>Temperature</td><td>increase</td><td>increase</td><td>decrease</td></tr>
+<tr><td>Energy (total pressure)</td><td>decrease</td><td>great decrease</td><td>no change (no shock)</td></tr>
+</table>
+<ul>
+<li>A normal shock wastes least energy when the flow ahead is only <b>just</b> supersonic.</li>
+<li>Far from the body a weak oblique shock fades into a <b>Mach line</b>.</li>
+<li>Subsonic air can't turn a sharp convex corner (it separates). Supersonic air <b>can</b>, by expanding through <b>expansion waves</b>.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-effects"><h3>Effects of shock waves</h3>
+<p>The pressure jump across a shock thickens the boundary layer and often <b>separates</b> it. Many of the bad effects come from this <b>shock-induced separation</b>.</p>
+<h4>Lift</h4>
+<ul>
+<li>From about M 0.4 to M<sub>CRIT</sub>, C<sub>L</sub> at a fixed α <b>rises</b>. Streamlines bend later and sharper near the nose, giving more suction. The lift curve gets steeper.</li>
+<li>But <b>C<sub>LMAX</sub> and the stalling angle fall</b> above M 0.4, because separation comes earlier. That's why stall speed (EAS) rises at high altitude.</li>
+<li><b>Shock stall:</b> separation behind the shock → loss of lift and buffet. It's worst on thick, cambered, straight wings and much milder on thin, swept wings. Airliners cruise at the low end of the transonic region with a small shock on top.</li>
+</ul>
+<h4>Drag</h4>
+<ul>
+<li>Above M<sub>CRIT</sub>, <b>wave drag</b> adds: <b>energy drag</b> (energy turned into heat across the shock) plus <b>separation</b>.</li>
+<li><b>Drag divergence Mach number:</b> where drag starts rising sharply. It's close to M<sub>CRIT</sub> and always <b>above</b> it.</li>
+<li>The drag "hump" from M 0.89 to 1.2 comes from trailing-edge shocks, separation and the bow wave. L/D<sub>MAX</sub> falls in the transonic region.</li>
+</ul>
+<h4>Centre of pressure and Mach tuck</h4>
+<ul>
+<li>Overall the CP moves <b>aft</b> (towards <b>50% chord</b> when supersonic), irregularly on the way.</li>
+<li>The root (thicker, lower M<sub>CRIT</sub>) shocks first, so root lift falls. The CP moves towards the tip, which on a swept wing is also <b>aft</b>.</li>
+<li>Less root lift → less downwash at the tail → tail lifts more.</li>
+<li>Result: a nose-down pitch called <b>Mach tuck / high-speed tuck / tuck under</b>. The stick force gradient becomes unstable: less push (even a pull) is needed as speed rises.</li>
+</ul>
+<h4>Controls</h4>
+<ul>
+<li>A deflected control lowers M<sub>CRIT</sub>. A shock ahead of it causes separation over it, and it can't change the pressures ahead of the shock. So <b>effectiveness falls</b>.</li>
+<li>Fixes: <b>all-moving (slab) tailplane</b>, <b>roll spoilers</b>, vortex generators, Mach-sensitive artificial feel, fully powered controls.</li>
+<li><b>Control buzz:</b> a shock near the hinge jumps back and forth → fast hinge-moment changes → oscillation. Fixes: trailing-edge strips, dampers, stiffer control circuit.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-buffet"><h3>Buffet, aerodynamic ceiling, coffin corner</h3>
+<p>Shock-induced separation shakes the aircraft (<b>high-speed buffet</b>). The dynamic pressure is high, so it can damage the structure. It must be avoided completely, with a safety margin.</p>
+<ul>
+<li><b>Low-speed side:</b> climbing at constant EAS raises Mach, C<sub>LMAX</sub> falls, so the <b>1g stall speed rises</b> with altitude (constant at first, then increasing).</li>
+<li><b>High-speed side:</b> there's a Mach where shock stall starts. As the EAS for that Mach falls with altitude, the C<sub>L</sub> (α) needed rises, which lowers the buffet Mach even more.</li>
+<li>The two boundaries close in. Where only one speed is possible at 1g, that's the <b>aerodynamic ceiling</b>, also called <b>coffin corner</b>. Above it, any speed change, bank or gust gives a stall or buffet.</li>
+<li><b>Buffet margin:</b> regulations require at least <b>0.3g</b> (operate below the "1.3g altitude"). 1.3g ≈ 40° bank.</li>
+<li>All boundaries get <b>worse</b> with more <b>weight</b>, more <b>load factor</b> (bank, gust), more <b>altitude</b> and a <b>forward CG</b>.</li>
+</ul>
+<div class="widget" data-w="buffet"></div>
+<div class="box tip"><b>Buffet onset chart</b>Enter with load factor (1.3g) → weight → CG → Mach to read the 1.3g altitude. Or enter at 1g with a flight level to read the low- and high-speed buffet Mach numbers. The book example: 110 t, CG 30%, M 0.8 → 1.3g altitude FL405; at FL350 the low-speed buffet is M 0.555, and there's no high-speed limit below M<sub>MO</sub> 0.84; buffet at M 0.8 at 54° bank (1.7g).</div>
+</div>
+
+<div class="topic" id="ch13-delay"><h3>Delaying compressibility: design methods</h3>
+<p>The goal is to <b>raise M<sub>CRIT</sub></b> (and soften what happens above it).</p>
+<h4>Thin wing</h4>
+<p>Less acceleration → higher M<sub>CRIT</sub> (for example, 15% t/c ≈ M 0.75 vs 5% t/c ≈ M 0.85). Downsides: less lift (higher take-off and landing speeds), heavier spars for the same strength, little room for fuel, flaps and landing gear.</p>
+<h4>Sweepback</h4>
+<!--svg:sweep|Only the speed component across the leading edge sets the pressure pattern-->
+<ul>
+<li>Only the component of velocity at 90° to the leading edge (<b>V cos Λ</b>) shapes the pressures. It's slower than the free stream → <b>higher M<sub>CRIT</sub></b>.</li>
+<li>Or think of it this way: the air travels a longer path over the same thickness, so the wing is <b>effectively thinner</b>.</li>
+<li>Like a thin wing, but without losing strength and fuel space. Bonus: a <b>flatter lift curve</b> → less sensitive to gusts (smaller g change).</li>
+<li>Downsides: lower C<sub>LMAX</sub> at a higher α (longer runs, tail strike risk, poor view), <b>tip stall → pitch-up → deep stall</b> (needs a stick pusher), swept hinge lines make controls and flaps less effective (needs complex high-lift devices), more Mach tuck.</li>
+</ul>
+<h4>Vortex generators</h4>
+<p>Small vanes that make tip vortices. These mix fast free-stream air into the boundary layer, re-energising it so it can push through the shock's pressure rise with less separation. Often placed ahead of control surfaces.</p>
+<h4>Area rule</h4>
+<p>Much transonic drag is interference drag. Keep the cross-sectional area along the length <b>smooth</b> with no humps: "waist" the fuselage where the wing and tail join.</p>
+<h4>Mach trim</h4>
+<p>Counters Mach tuck to keep a stable stick force gradient. Working only at high Mach, it automatically raises the elevator, reduces the trimming tailplane's incidence, or moves the CG aft (fuel to a tail tank), by <b>more</b> than just needed to cancel the trim change. A T-tail (out of the downwash) helps too, but brings the deep stall risk.</p>
+<h4>Supercritical aerofoil</h4>
+<!--svg:supercritical|Conventional vs supercritical section-->
+<p>Blunt nose, thick, flat top, S-shaped camber line, thick trailing edge. The flat top speeds air up less, so shocks form later and are <b>smaller and weaker</b>, giving a more even loading.</p>
+<ul>
+<li><b>Pros:</b> less sweep needed; thicker = stiffer, stronger and lighter, allowing a higher aspect ratio; more fuel space. Use it for more payload (same speed, less fuel) or more speed (same drag).</li>
+<li><b>Cons:</b> poor at low speed (lower C<sub>LMAX</sub>, needs complex leading-edge devices); big nose-down pitching moment from aft loading → trim drag; shock buffet can cause severe oscillation.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-heat"><h3>Aerodynamic heating</h3>
+<p>Air heats up when compressed (stagnation point, shock waves) or rubbed (boundary layer friction). The skin warms about <b>40 °C at M 1.0</b>. This only matters around <b>M 2.0</b>, the practical limit for aluminium alloys (heat treatment and fatigue life suffer). Faster needs titanium or stainless steel.</p>
+</div>
+
+<div class="topic" id="ch13-sweepfacts"><h3>Sweepback fact sheet</h3>
+<ul>
+<li><b>Sweep angle:</b> between the 25% chord line and a perpendicular to the root chord.</li>
+<li><b>Purpose:</b> to raise M<sub>CRIT</sub>. Almost everything else is a side effect, mostly bad.</li>
+<li>Tip stall (fix with wing fences, vortilons, saw-tooth leading edges) → pitch-up → super stall → stick pusher needed. Near the stall, keep wings level with aileron plus coordinated rudder (rudder alone gives too much roll).</li>
+<li>Less efficient: less C<sub>L</sub> at a given α; lower C<sub>LMAX</sub> at a higher α; flatter lift curve. So: complex high-lift devices (the least efficient leading-edge device inboard, to make the root stall first) and a swept fin (to delay fin stall).</li>
+<li>Must fly at a higher α (most noticeable at low speed). Less gust-sensitive.</li>
+<li>Small <b>+</b> to directional stability; significant <b>+</b> to lateral stability.</li>
+<li>Mach tuck above M<sub>CRIT</sub> → needs Mach trim. Hinge lines not at 90° to the flow → less effective controls.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Speed of sound ∝ √T only; 661 kt at 15 °C. M = TAS/a. Constant-IAS climb → Mach rises.</li>
+<li>M<sub>CRIT</sub>: first local M 1.0, no shock yet. Thick or high α → lower. Drag divergence just above M<sub>CRIT</sub>.</li>
+<li>Normal shock: subsonic behind, big pressure, temperature and density rise, big energy loss. Oblique: turns the flow, may stay supersonic. Expansion: speeds up, p/ρ/T down, no loss.</li>
+<li>sin μ = 1/M.</li>
+<li>Shock stall → buffet, lift loss. CP aft → Mach tuck → Mach trim.</li>
+<li>Coffin corner: low-speed and high-speed buffet meet. Keep a 0.3g margin. Weight, g, altitude and forward CG make it worse.</li>
+<li>Raise M<sub>CRIT</sub>: thin wing, sweepback, supercritical section. Also vortex generators, area rule.</li>
+</ul></div>
+</div>
+</section>

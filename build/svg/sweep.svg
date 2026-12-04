@@ -1,0 +1,9 @@
+<svg viewBox="0 0 520 200" width="520" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <path d="M120,30 L300,170 L360,170 L180,30 Z" class="fl sk"/>
+  <line x1="60" y1="100" x2="190" y2="100" class="sk sb thick" marker-end="url(#aB)"/><text x="20" y="92" class="tb">free stream V</text>
+  <line x1="190" y1="100" x2="268" y2="40" class="sk sg" marker-end="url(#aG)"/><text x="275" y="40" class="tg">V cos Λ: across the leading edge</text>
+  <text x="275" y="55" class="tg">(this part sets the pressures)</text>
+  <line x1="190" y1="100" x2="250" y2="146" class="sk so dash" marker-end="url(#aO)"/><text x="380" y="150" class="to">along the edge: no help, no harm</text>
+  <line x1="120" y1="30" x2="120" y2="190" class="sk thin dash"/><text x="128" y="190" class="tm">sweep angle Λ</text>
+  <text x="300" y="100" class="t">air "sees" a slower speed and a</text><text x="300" y="115" class="t">thinner wing → M_CRIT goes up</text>
+</svg>

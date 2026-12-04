@@ -1,0 +1,158 @@
+<section class="chapter" id="ch11">
+<h2>Controls</h2>
+<p class="intro">Pilot aircraft ko teen axes ke around kaise ghumaata hai: control surfaces, hinge moments, balancing aur tabs, powered controls, ailerons aur spoilers, rudder, aur trimming.</p>
+
+<div class="topic" id="ch11-intro"><h3>Control surfaces</h3>
+<p>Control surfaces aircraft ke kinaaron pe hote hain taaki CG ke around sabse lamba arm mile.</p>
+<table>
+<tr><th>Surface</th><th>Motion</th><th>Axis</th></tr>
+<tr><td>Elevator (ya all-moving tailplane)</td><td>Pitch</td><td>Lateral</td></tr>
+<tr><td>Ailerons (aur/ya roll spoilers)</td><td>Roll</td><td>Longitudinal</td></tr>
+<tr><td>Rudder</td><td>Yaw</td><td>Normal</td></tr>
+</table>
+<p>Combined surfaces: <b>elevons</b> (elevator + aileron), <b>ruddervators</b> (V-tail: rudder + elevator), <b>tailerons</b> (slab tails, pitch ke liye saath, roll ke liye alag).</p>
+<p>Surface pe force <b>IAS²</b> aur deflection pe depend karta hai. Surface force aise badalta hai:</p>
+<ul>
+<li><b>camber badal ke</b> (hinged surface poora lift curve khiskaata hai),</li>
+<li><b>incidence badal ke</b> (all-moving / slab tailplane),</li>
+<li>flow ko <b>spoil</b> karke (spoilers: kam lift, zyada drag).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-hinge"><h3>Hinge moments aur aerodynamic balance</h3>
+<p>Hawa mude hue surface ko wapas ghumaane ki koshish karti hai. <b>Hinge moment = force × hinge se surface ke CP ki doori.</b> Pilot ka stick force ise balance karta hai. Bade, tez aircraft pe yeh bahut bada ho jaata hai, toh powered controls ya <b>aerodynamic balance</b> chahiye.</p>
+<!--svg:balance_types|Hinge ke aage kuch area rakhne ke teen tareeke-->
+<ul>
+<li><b>Inset hinge:</b> hinge peeche, arm chhota. Stick force kam, effectiveness <b>nahi</b>. CP kabhi hinge ke aage nahi jaana chahiye, warna force ulta (<b>overbalance</b>): khatarnaak.</li>
+<li><b>Horn balance:</b> surface ka kuch hissa hinge ke aage nikla hua; uska force main force ka ulta.</li>
+<li><b>Internal balance:</b> wing ke andar balance panel pressure difference feel karke hinge moment ka ulta deta hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-tabs"><h3>Tabs</h3>
+<div class="widget" data-w="tabs"></div>
+<table>
+<tr><th>Tab</th><th>Kaun hilaata</th><th>Surface ke mukable</th><th>Stick force</th><th>Effectiveness</th></tr>
+<tr><td><b>Balance</b></td><td>Control surface</td><td>Ulta</td><td>Kam</td><td>Kam</td></tr>
+<tr><td><b>Anti-balance</b></td><td>Control surface</td><td>Same</td><td>Zyada</td><td>Zyada</td></tr>
+<tr><td><b>Servo</b></td><td>Pilot (sirf tab)</td><td>Ulta</td><td>Kam</td><td>Kam (low IAS pe kamzor)</td></tr>
+<tr><td><b>Spring</b></td><td>Pilot, spring ke through</td><td>High speed pe ulta</td><td>High speed pe kam</td><td>Sirf high speed pe kam</td></tr>
+<tr><td><b>Trim</b></td><td>Sirf trim control</td><td>Ulta</td><td>Zero</td><td>Thoda kam</td></tr>
+</table>
+<ul>
+<li><b>Servo tab:</b> pilot sirf tab hilaata hai; tab pe hawa surface ko hilaati hai. Purane jets (B707) mein. Surface pe gust lock cockpit control ko lock <b>nahi</b> karta, toh locks hate hain check karo!</li>
+<li><b>Spring tab:</b> high speed pe surface rukta hai, spring dabta hai, tab kaam karta hai (sabse zyada madad jab forces sabse bade). Low speed pe spring nahi dabta, surface aur tab saath hilte hain (achhi effectiveness).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-powered"><h3>Powered controls, artificial feel aur mass balance</h3>
+<ul>
+<li><b>Power assisted:</b> hydraulics zyaadatar force dete hain; pilot ek fixed hissa deta hai, toh natural feel (∝ IAS²) rehta hai.</li>
+<li><b>Fully powered:</b> pilot sirf servo valve hilaata hai; hydraulics sab karte hain. Piston ke dono taraf phansa fluid surface lock karta hai. Air loads stick nahi hila sakte: <b>irreversible</b> controls.</li>
+<li><b>Artificial "Q" feel:</b> fully powered controls mein pilot kuch feel nahi karta, toh <b>pitot aur static</b> pressure se chalne wala unit dynamic pressure (IAS²) ke proportional resistance deta hai, stick displacement ke saath badhta, overstress rokne ke liye.</li>
+<li><b>Mass balance:</b> hinge ke aage weight, surface ka CG hinge pe ya thoda aage. <b>Flutter</b> rokta hai (surface ka CG hinge ke peeche ho aur structure mude/ainthe toh divergent oscillation).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-pitch"><h3>Longitudinal control (pitch)</h3>
+<ul>
+<li>Up elevator → tail down load → nose upar. α badhne pe tail load kam, naya balance. Har elevator position = ek pitch attitude (diye CG pe).</li>
+<li>Normal cruise: elevator lagbhag neutral, tail <b>down load</b> deti hai wing ke nose-down moment ko balance karne ke liye.</li>
+<li>Zyada speed: CP peeche (zyada nose-down) lekin aircraft chhote α pe, toh thoda <b>down</b> elevator chahiye.</li>
+<li>Kam speed: CP aage, tail ko <b>up load</b> dena pad sakta hai; high α tak pahunchne ke liye elevator upar hai.</li>
+<li>Manoeuvres mein pitch damping ki wajah se per g zyada elevator. Sabse zyada up-elevator chahiye: <b>sabse aage CG ke saath ground effect mein flare</b>.</li>
+</ul>
+<h4>Tailplane pe ice</h4>
+<p>Tailplane aksar symmetrical, wing se kam incidence pe (wing ke baad stall ho), aur downwash ki wajah se negative α pe kaam karta hai. Ice stall angle kam karti hai; flaps neeche (zyada downwash) isse stall kar sakte hain → nose neeche, shayad recover na ho.</p>
+</div>
+
+<div class="topic" id="ch11-roll"><h3>Lateral control (roll)</h3>
+<p>Zameen pe ailerons thode <b>neeche latke</b> (droop) hote hain; flight mein suction unhe trailing edge ki line mein utha leta hai (kam drag).</p>
+<div class="widget" data-w="aileron"></div>
+<h4>Roll damping</h4>
+<p>Neeche jaati wing ko neeche se hawa milti hai → bada effective α → zyada lift, roll ke against (<b>aerodynamic damping</b>). Tez roll = zyada damping.</p>
+<ul>
+<li>Aileron force <b>IAS</b> pe; damping <b>TAS</b> pe. Zyada TAS (altitude) → kam damping → same aileron pe tez roll.</li>
+<li>Ailerons <b>rate</b> control hain: diya deflection roll <b>rate</b> deta hai, bank angle nahi.</li>
+<li>Lamba span → tez tips → zyada damping → slow roll.</li>
+</ul>
+<h4>Adverse aileron yaw</h4>
+<p>Uthti wing (aileron neeche) pe zyada lift → zyada induced drag; girti wing pe kam. Toh left roll nose ko <b>right</b> yaw karta hai. Ilaaj:</p>
+<ul>
+<li><b>Differential ailerons:</b> up aileron down wale se zyada hilta hai.</li>
+<li><b>Frise ailerons:</b> up aileron ki nose wing ke neeche nikalti hai → us taraf extra drag.</li>
+<li><b>Aileron-rudder interconnect.</b></li>
+<li>Girti wing pe <b>roll spoilers</b> us taraf drag jodte hain.</li>
+</ul>
+<h4>Aileron reversal aur inboard ailerons</h4>
+<p>High IAS pe neeche aileron flexible wing tip ko nose-down ainth deta hai. Aakhir mein tip ki lift ka nuksaan aileron ke fayde se bada: wing <b>ulti taraf</b> jaati hai (<b>aileron reversal</b>). Ilaaj: high speed ke liye <b>inboard ailerons</b>, outboard sirf low speed (flaps upar hone pe locked out).</p>
+<h4>Flaperons</h4>
+<p>Ailerons saath mein neeche karke extra flap, phir roll ke liye differentially.</p>
+<h4>Roll spoilers</h4>
+<p>Wing ke upar panels, up aileron wali (girti) side pe uthte hain, hamesha <b>net lift loss</b> ke saath. Fayde:</p>
+<ul>
+<li>Adverse yaw nahi (yaw roll ki direction mein).</li>
+<li>Kam wing twist (force aage lagta hai).</li>
+<li>Transonic speed pe bhi kaam (shock separation se nuksaan nahi).</li>
+<li>Flutter nahi.</li>
+<li>Trailing edge flaps ke liye free.</li>
+</ul>
+<p>Aksar ailerons ke saath <b>mixer</b> se kaam karte hain; kuch sirf low speed pe (flaps upar ho toh band).</p>
+</div>
+
+<div class="topic" id="ch11-speedbrakes"><h3>Speed brakes aur lift dumpers</h3>
+<ul>
+<li>Jaldi slow hone (jaise turbulence speed pe) ya tez descent (ATC, emergency descent) ke liye.</li>
+<li>Ideal: drag, bina lift loss ya pitch change. <b>Fuselage</b> speed brakes best; lekin aksar wing spoilers, alag lever se saath mein.</li>
+<li>Use ki speed limit nahi, lekin high speed pe "blow back" ho sakte hain. Speed brake ki tarah use hote hue bhi spoilers roll control dete hain (ek side zyada uthti, doosri neeche).</li>
+<li>Speed brake drag profile drag hai: total drag zyada, <b>V<sub>MD</sub> kam</b> → low speed pe better speed stability.</li>
+<li><b>Ground spoilers / lift dumpers:</b> landing pe lift khatam taaki weight wheels pe (better braking) aur drag bhi. Hawa mein landing gear leg ke switch se band.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-yaw"><h3>Directional control (yaw)</h3>
+<p>Rudder chahiye: asymmetric thrust, crosswind correction, adverse yaw correction, spin recovery, aur propeller torque changes ke liye.</p>
+<ul>
+<li>Left rudder → left yaw → right se sideslip → fin wapas dhakelta hai. Balance pe yaw rukta hai: diya rudder angle = diya yaw angle.</li>
+<li><b>Fin stall:</b> sideslip fin ka angle of attack hai. Slip theek karne ke liye rudder fin ka stall angle kam karta hai. <b>Dorsal fin</b> aspect ratio kam karke stall angle badhata hai.</li>
+<li><b>Twin pe engine failure:</b> rudder ko yaw cancel karna hai. Rudder force ∝ IAS², toh ek minimum speed jahan bas kaafi hai: <b>V<sub>MC</sub></b>.</li>
+<li><b>Rudder ratio changer:</b> high speed pe full pedal se kam rudder deflection, structure bachane ke liye.</li>
+</ul>
+<h4>Secondary effects</h4>
+<ul>
+<li><b>Roll se yaw:</b> adverse aileron yaw, aur bhi zyada kyunki girti wing ka α badhta hai aur uthti ka ghatta hai.</li>
+<li><b>Yaw se roll:</b> left yaw right wing ko tez karta hai → zyada lift → left roll. Aur left rudder fin ko right dhakelta hai; fin CG ke upar hai, toh thoda <b>right</b> roll (oonche fin se adverse roll; interconnect se cancel ho sakta hai).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-trim"><h3>Trimming</h3>
+<p>Trimmed = controls pe <b>bina force</b> ke attitude aur speed pakde.</p>
+<ul>
+<li>Pitch trim: speed, power, CG aur configuration changes ke liye.</li>
+<li>Yaw trim: asymmetric power, propeller torque changes.</li>
+<li>Roll trim: asymmetric configuration ya lateral CG offset.</li>
+</ul>
+<h4>Tareeke</h4>
+<ul>
+<li><b>Trim tab:</b> surface ke ulta hilaao jab tak tab moment (f × D) = surface hinge moment (F × d). Surface ka force thoda kam. <b>Fixed tabs</b> (zameen pe adjust) ailerons/rudder pe permanent out-of-trim theek karte hain.</li>
+<li><b>Variable incidence tailplane:</b> screw jack poore tailplane ka angle badalta hai. Fayde: kam trim drag, elevator neutral ke paas (<b>poori pitch authority bachi</b>), bahut powerful (bada CG aur speed range). Nuksaan: bhaari aur complex. Take-off <b>stabilizer setting</b> sahi ho: zyada nose-up → tez rotation, tail strike; zyada nose-down → bhaari forces, lamba take-off.</li>
+<li>Normal elevator + tab mein aage CG zyada nose-up trim maangta hai, jo <b>up-elevator authority kha jaata hai</b> (jaise 10° se 5°).</li>
+<li><b>Spring bias:</b> adjustable spring stick force cancel karta hai (tab nahi).</li>
+<li><b>CG adjustment:</b> fuel move karke balancing load aur uska drag kam → better range.</li>
+<li><b>Artificial feel trim:</b> feel unit ka datum khiskaao taaki zero force de.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch11-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Hinge moment = F × d; stick force ise balance karta hai. Balance: inset hinge, horn, internal balance, tabs, ya power.</li>
+<li>Balance tab: ulta, halka, kam effective. Anti-balance: same direction, bhaari, zyada effective. Servo: pilot sirf tab hilaata. Spring: high speed pe madad. Trim: zero force.</li>
+<li>Fully powered controls irreversible, Q-feel chahiye. Mass balance flutter rokta hai.</li>
+<li>Ailerons rate control. Adverse yaw → differential, Frise, interconnect, spoilers.</li>
+<li>High IAS pe aileron reversal → inboard ailerons. Spoilers: adverse yaw nahi, flutter nahi, kam twist.</li>
+<li>V<sub>MC</sub>: minimum speed jahan rudder engine failure sambhaal sake. Rudder ratio changer high speed pe rudder limit karta hai.</li>
+<li>Variable incidence tailplane poori elevator authority rakhta hai; take-off trim sahi set karo.</li>
+</ul></div>
+</div>
+</section>

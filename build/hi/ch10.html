@@ -1,0 +1,254 @@
+<section class="chapter" id="ch10">
+<h2>Stability and Control</h2>
+<p class="intro">Ek jhatke ke baad kya aeroplane khud steady flight mein wapas aayega? Is chapter mein pitch, yaw aur roll mein static aur dynamic stability, CG limits, stick forces, Dutch roll, spiral dive, PIO aur Mach tuck.</p>
+
+<div class="topic" id="ch10-intro"><h3>Stability ka matlab</h3>
+<p><b>Stability</b> = disturb hone ke baad, pilot ki madad ke bina, aircraft ka steady flight mein wapas aane ka tendency. Aircraft ko steady flight rakhne, disturbance se recover karne aur pilot ka kaam kam rakhne laayak stability chahiye, saath mein controls ka achha response.</p>
+<p>Aircraft <b>equilibrium (trim)</b> mein hai jab saare forces aur saare moments ka total zero ho.</p>
+<h4>Static stability: pehla tendency</h4>
+<!--svg:stab_balls|Static stability ki ball-in-a-bowl picture-->
+<ul>
+<li><b>Positive</b> static stability: <b>wapas aane</b> ka tendency.</li>
+<li><b>Neutral</b>: na wapas aata, na aur door jaata.</li>
+<li><b>Negative</b> (unstable): <b>aur door jaane</b> ka tendency.</li>
+</ul>
+<p>"Static" matlab hum sirf <b>pehla</b> tendency dekhte hain, baad ki motion nahi. Woh <b>dynamic</b> stability hai.</p>
+</div>
+
+<div class="topic" id="ch10-axes"><h3>Teen axes</h3>
+<!--svg:axes3|CG se guzarte reference axes-->
+<table>
+<tr><th>Axis</th><th>Kahan se kahan</th><th>Motion</th><th>Stability ka naam</th><th>Positive moment</th></tr>
+<tr><td>Longitudinal</td><td>nose se tail</td><td>Roll (L)</td><td><b>Lateral</b></td><td>right wing neeche</td></tr>
+<tr><td>Lateral</td><td>wing tip se wing tip</td><td>Pitch (M)</td><td><b>Longitudinal</b></td><td>nose upar</td></tr>
+<tr><td>Normal</td><td>"vertical", longitudinal se 90°</td><td>Yaw (N)</td><td><b>Directional</b></td><td>nose right</td></tr>
+</table>
+<div class="box tip"><b>Naam dhyaan se</b>Lateral stability <b>longitudinal</b> axis ke around; longitudinal stability <b>lateral</b> axis ke around. Stability ka naam <b>motion</b> se, axis se nahi.</div>
+<p>Pitch akele study ho sakta hai. Roll aur yaw jude hue (coupled) hain, baad mein saath study karenge.</p>
+</div>
+
+<div class="topic" id="ch10-long"><h3>Static longitudinal stability (pitch)</h3>
+<p>Gust ya control input se angle of attack badle, aur aircraft trimmed α pe wapas jaane ki koshish kare, toh pitch mein stable.</p>
+<ul>
+<li><b>Positive</b> zaroori: udaana aasaan, trim pakadta hai, stick forces logical.</li>
+<li><b>Neutral</b> lower limit: bahut sensitive, trim pe wapas nahi. Aam taur pe acceptable nahi.</li>
+<li><b>Negative</b>: door jaata hai, trim nahi hota, ulte control forces. Bilkul acceptable nahi.</li>
+</ul>
+<h4>Sirf wing vs wing + tail</h4>
+<p>Lift ke badlaav ko hum <b>aerodynamic centre (AC)</b> pe maante hain, 25% chord pe, jahan (nose-down) pitching moment α ke saath constant rehta hai.</p>
+<ul>
+<li><b>Sirf wing unstable</b>: AC CG ke <b>aage</b>. Gust α badhata hai, extra lift × arm x = <b>nose-up</b>, jo α aur badhata hai.</li>
+<li><b>Tailplane</b> theek karta hai: gust tail ka α bhi badhata hai, extra tail lift × arm y = <b>nose-down</b>.</li>
+<li>Tail moment wing moment se bada → aircraft <b>stable</b>.</li>
+</ul>
+<p>CG <b>aage</b> = tail arm lamba, wing arm chhota → <b>zyada stable</b>.</p>
+<h4>Neutral point aur static margin</h4>
+<ul>
+<li>CG peeche le jaao, ek jagah tail aur wing moments barabar: <b>neutral point (NP)</b>. CG NP pe = neutral stability. NP poore aeroplane ka AC jaisa hai.</li>
+<li><b>Static margin</b> = CG NP se kitna <b>aage</b>. Zyada margin = zyada stable.</li>
+<li><b>Aft CG limit</b> NP se kuch aage set hoti hai, minimum static margin ke liye.</li>
+</ul>
+<div class="widget" data-w="cgstab"></div>
+<div class="widget" data-w="pitchflick"></div>
+</div>
+
+<div class="topic" id="ch10-trim"><h3>Trim aur controllability</h3>
+<p>Trimmed = pitch, roll aur yaw mein saare moments zero. Trim aise: pilot effort, <b>trim tabs</b>, <b>variable incidence tailplane</b>, tail trim tank mein/se <b>fuel move</b> karna, ya powered control actuator ka bias.</p>
+<p><b>Controllability</b> = aircraft controls ko kitna achha respond karta hai.</p>
+<div class="box key"><b>Stability vs control</b>Zyada stability = kam controllability (bhaari stick forces). Ball in a bowl: steep bowl mein ball ko side pe rakhne ke liye zyada force.</div>
+<table>
+<tr><th>CG</th><th>Stability</th><th>Controllability</th><th>Stick force</th></tr>
+<tr><td>Aage</td><td>Zyada</td><td>Kam</td><td>Zyada</td></tr>
+<tr><td>Peeche</td><td>Kam</td><td>Zyada</td><td>Kam</td></tr>
+</table>
+<ul>
+<li><b>Aft CG limit</b> <b>minimum stability</b> se set.</li>
+<li><b>Forward CG limit</b> <b>minimum controllability</b> se set.</li>
+</ul>
+<p>CG NP ke peeche: nose aur upar jaane se rokne ke liye pilot ko push karna padega, matlab stability pilot de raha hai. Acceptable nahi.</p>
+</div>
+
+<div class="topic" id="ch10-graphs"><h3>C<sub>M</sub> vs C<sub>L</sub> graphs aur parts ka contribution</h3>
+<div class="eq">M = C<sub>M</sub> · Q · S · MAC</div>
+<p>Pitching moment coefficient (C<sub>M</sub>) vs C<sub>L</sub> plot:</p>
+<ul>
+<li>Trim wahan jahan C<sub>M</sub> = 0.</li>
+<li><b>Negative slope = stable</b>: zyada C<sub>L</sub> pe nose-down (trim pe wapas). Jitna steep, utna stable.</li>
+<li>Zero slope = neutral. Positive slope = unstable.</li>
+<li>Normally slope C<sub>L</sub> ke saath nahi badalti. Lekin <b>sweepback</b>, strong <b>power effects</b>, ya tail pe bade <b>downwash changes</b> ho toh high C<sub>L</sub> (low speed) pe stability ghat ke <b>pitch-up</b> ban sakti hai.</li>
+</ul>
+<h4>Har part ka contribution</h4>
+<table>
+<tr><th>Part</th><th>Asar</th><th>Kyun</th></tr>
+<tr><td>Wing</td><td>Destabilising (AC CG ke aage)</td><td>Sabse badi surface, toh CG movement zyaadatar ise badalta hai. Camber se stability pe <b>koi asar nahi</b>.</td></tr>
+<tr><td>Fuselage aur nacelles</td><td>Destabilising</td><td>Angle pe body bina lift ke nose-up moment banati hai.</td></tr>
+<tr><td><b>Horizontal tail</b></td><td><b>Sabse stabilising</b></td><td>Lamba arm; α ke saath extra tail lift = nose-down.</td></tr>
+</table>
+<p>Tail ki effectiveness depend karti hai:</p>
+<ul>
+<li><b>Longitudinal dihedral:</b> tail ki incidence wing se <b>kam</b> (jaise 2° vs 4°). 4° ka gust wing ko 4° se 8° (lift +100%) le jaata hai, tail ko 2° se 6° (lift +200%). Tail ki lift zyada percent badalti hai, toh destabilising parts pe jeet jaati hai.</li>
+<li><b>Downwash:</b> wing ka α badhe toh downwash bhi badhta hai, tail ko kam badlaav milta hai (jaise wing pe 10°, 4° zyada downwash → tail pe sirf 6°). Downwash stability <b>kam</b> karta hai. Flaps aur propeller slipstream ise badalte hain.</li>
+<li><b>Tail pe dynamic pressure:</b> aksar free stream se kam (wing wake, fuselage boundary layer).</li>
+</ul>
+<h4>Power aur flaps</h4>
+<ul>
+<li>Thrust line CG ke <b>neeche</b>: zyada thrust → nose-up → destabilising.</li>
+<li>CG ke aage propeller: ek normal force banata hai jo α ke saath badhta hai → destabilising. High power, low speed pe sabse zyada.</li>
+<li>Slipstream: wing kam α pe udti hai (tail ka contribution kam), tail downwash badalta hai (destabilising) lekin tail dynamic pressure badha sakta hai (stabilising). Jet exhaust ka asar similar par chhota.</li>
+<li><b>Overall:</b> stability <b>high power, high C<sub>L</sub>, low speed</b> pe sabse kam. Propeller aircraft jets se zyada affect.</li>
+<li><b>Flaps</b> aksar destabilise karte hain (tail pe zyada downwash, kam dynamic pressure). Isliye <b>power approach aur go-around</b> pe stability aksar sabse kamzor.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch10-stickforce"><h3>Elevator, stick position aur stick force stability</h3>
+<ul>
+<li>Elevator ko naye angle pe pakadne se stability (slope) nahi badalti, sirf <b>trim C<sub>L</sub></b> (trim speed) badalta hai. Elevator position tail ke stability contribution ko nahi badalti.</li>
+<li>Har elevator position = ek trim C<sub>L</sub>. Aft CG pe chhota elevator movement trim C<sub>L</sub> bahut badalta hai: <b>kam stability, zyada control</b>.</li>
+<li><b>Stick position stability:</b> slow trim ke liye stick peeche, tez ke liye aage. Bahut zaroori.</li>
+</ul>
+<h4>Stick force stability</h4>
+<p>Sahi trim ke baad <b>tez jaane ke liye push</b>, <b>slow ke liye pull</b>. Isse airspeed ka stable "feel" milta hai.</p>
+<ul>
+<li>Trim tab setting ek force jodti hai jo EAS² ke saath badhta hai. Zyada trim speeds pe kam nose-up tab.</li>
+<li>CG peeche → stick force gradient <b>flat</b>. NP pe zero; uske peeche ulta (slow jaane ke liye push!).</li>
+<li>Low speed, high power aur aft CG pe airspeed "feel" kamzor.</li>
+<li>Controls mein <b>friction</b> force line ko band bana deta hai. Chauda band kamzor stick force stability chhupa sakta hai, isliye achhi maintenance zaroori.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch10-manoeuvre"><h3>Manoeuvre stability aur stick force per g</h3>
+<p>Aircraft pitch up kare toh tail hawa mein neeche jaati hai. Tail ka angle of attack badhta hai, jo pitching ke against dhakelta hai: <b>aerodynamic damping</b>. Toh <b>manoeuvre mein</b> aircraft steady flight se thoda <b>zyada stable</b>.</p>
+<ul>
+<li>Manoeuvres ka "neutral point", <b>manoeuvre point</b>, normal NP se <b>zyada peeche</b>. 1g pe stable hai toh manoeuvres mein bhi stable.</li>
+<li>Zyada TAS (same pitch rate) = tail α ka chhota change → kam damping. <b>Constant IAS pe zyada altitude damping kam karti hai.</b></li>
+</ul>
+<h4>Stick force per g</h4>
+<p>Stick force <b>g ke saath steadily badhna</b> chahiye. Na bahut zyada (thakaane wala), na bahut kam (overstress aasaan). Aage CG → zyada gradient (forward CG limit isse rokne ke liye set ho sakti hai). Peeche CG → kam gradient. Altitude ke saath bhi gradient girta hai.</p>
+<div class="box tip"><b>Exam tip</b>Stick force per g nikaalte waqt yaad rakho tum 1g se shuru karte ho: pehle g value se 1 ghatao. Jaise 2.5g limit, 75 lb pull → 75 ÷ 1.5 = 50 lb/g.</div>
+<h4>Control forces ko tailor karna (manual controls)</h4>
+<table>
+<tr><th>Device</th><th>Kya karta hai</th><th>Airspeed feel</th><th>Manoeuvre (per g) feel</th></tr>
+<tr><td><b>Stick centring spring</b></td><td>Stick displacement ke saath force badhta hai</td><td>Better, zyaadatar low speed pe (Q-feel version: har speed pe)</td><td>Better</td></tr>
+<tr><td><b>Down spring</b></td><td>Pre-loaded spring elevator neeche kheenchta hai; constant pull force</td><td><b>Better</b></td><td>Koi badlaav nahi</td></tr>
+<tr><td><b>Bobweight</b></td><td>Control system mein weight; 1g pe down spring jaisa, g ke saath bhaari</td><td><b>Better</b></td><td><b>Better</b> (over-g rokta hai)</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch10-longcontrol"><h3>Longitudinal control: forward CG limit kya set karta hai</h3>
+<p>Controllability ke sabse mushkil cases high stability (aage CG) pe. Teen cases:</p>
+<ul>
+<li><b>Manoeuvring:</b> C<sub>L MAX</sub> ya limit g tak pahunchne laayak elevator. Jaise CG 18% MAC se aage ho toh elevator C<sub>L MAX</sub> tak na pahunche. Supersonic mein sabse mushkil (zyada stability, kamzor controls → all-moving tails).</li>
+<li><b>Take-off:</b> take-off speed se pehle rotate karne laayak elevator, main-wheel friction aur main wheels ke aage CG ke nose-down moments ke against. Propeller slipstream tail ki madad karta hai; jets ko kam madad.</li>
+<li><b>Landing:</b> aage CG, full flap, idle power pe sabse kharab. <b>Ground effect</b> downwash kam karta hai → zyada stability aur nose-down → 15° tak zyada up-elevator chahiye. Trim tabs zyada use karne se elevator effectiveness kam ho sakti hai.</li>
+</ul>
+<div class="box key"><b>CG limits</b><b>Forward</b> limit: minimum <b>controllability</b>. <b>Aft</b> limit: minimum <b>stability</b>.</div>
+</div>
+
+<div class="topic" id="ch10-dynamic"><h3>Dynamic stability</h3>
+<p>Dynamic stability = <b>time ke saath motion</b>. Positive dynamic stability = motion time ke saath chhoti hoti hai.</p>
+<div class="widget" data-w="dynstab"></div>
+<table>
+<tr><th>Mode</th><th>Static</th><th>Dynamic</th></tr>
+<tr><td>A Subsidence (dead-beat return)</td><td>+</td><td>+</td></tr>
+<tr><td>B Divergence</td><td>−</td><td>−</td></tr>
+<tr><td>C Neutral</td><td>0</td><td>0</td></tr>
+<tr><td>D Damped oscillation</td><td>+</td><td>+</td></tr>
+<tr><td>E Undamped oscillation</td><td>+</td><td>0</td></tr>
+<tr><td>F Divergent oscillation</td><td>+</td><td>−</td></tr>
+</table>
+<p>Damping energy nikaalta hai. Bina damping, oscillations chalte rehte hain (ghise shock absorbers wali car jaisa). Energy jodi jaaye, jaise pilot natural frequency ke time pe push kare, toh divergent oscillation: <b>PIO</b>. Natural damping kaafi na ho toh artificial damping lagani padti hai.</p>
+<div class="box key"><b>Key rule</b>Static stability dynamic stability ki <b>guarantee nahi</b>. Lekin dynamic stability ke liye static stability chahiye: <b>statically unstable aircraft dynamically stable nahi ho sakta</b>.</div>
+<p>Zaroori dynamic stability aksar <b>half amplitude tak damp hone ke time</b> se batayi jaati hai.</p>
+</div>
+
+<div class="topic" id="ch10-longdyn"><h3>Longitudinal dynamic modes: phugoid aur short period</h3>
+<!--svg:dyn_modes|Pitch ke do oscillations-->
+<table>
+<tr><th></th><th>Phugoid (long period)</th><th>Short period</th></tr>
+<tr><td>Period</td><td>1–2 minute</td><td>1–2 second ya kam</td></tr>
+<tr><td>Kya badalta hai</td><td>Pitch attitude, height, speed (potential aur kinetic energy ki adla-badli)</td><td><b>Angle of attack (g-load)</b></td></tr>
+<tr><td>Kya constant</td><td>Angle of attack (g kam badalta)</td><td>Speed, height, attitude lagbhag</td></tr>
+<tr><td>Damping</td><td>Kamzor, par farak nahi padta</td><td>Pitch damping se</td></tr>
+<tr><td>Pilot</td><td>Control aasaan</td><td>Mushkil: pilot lag ise badha sakta hai (<b>PIO</b>)</td></tr>
+</table>
+<p><b>Short period</b> zyada important: nuksaan karne wale g-loads de sakta hai. Ho toh <b>controls chhod do</b>; aircraft ise damp karne ke liye design hai. Controls ko stil pakadne ki koshish bhi ise badha sakti hai. Bade jets mein <b>pitch dampers</b>.</p>
+<p><b>Zyada altitude</b> (zyada TAS) pe damping kam, toh wahan dynamic stability kam.</p>
+</div>
+
+<div class="topic" id="ch10-directional"><h3>Directional stability (yaw)</h3>
+<p>"Weathercock" stability: yaw/sideslip ke baad aircraft nose ko wapas relative airflow mein ghumaaye.</p>
+<ul>
+<li><b>Sideslip angle β</b> = centre line aur relative airflow ka angle. Left yaw = right sideslip. Yeh "directional angle of attack" hai.</li>
+<li>Stable agar right se sideslip right yaw banaye (C<sub>n</sub> vs β ka slope <b>positive</b>). Chhote β pe strong, bade β pe kamzor, bahut bade β pe unstable ho sakti hai.</li>
+</ul>
+<h4>Contributions</h4>
+<table>
+<tr><th>Part</th><th>Asar</th></tr>
+<tr><td>Fuselage</td><td><b>Destabilising</b> (side-force centre CG ke aage)</td></tr>
+<tr><td><b>Fin</b></td><td><b>Stability ka main source</b>: side force × lamba arm. Zyada area = zyada stability (par zyada drag). Expected β pe stall nahi hona chahiye (sweep ya kam AR stall angle badhate hain). <b>T-tail</b> end plate ki tarah fin ko zyada effective banati hai.</td></tr>
+<tr><td>Dorsal / ventral fins</td><td>Bahut kam AR, toh chhote β pe kamzor par <b>stall nahi hote</b>; fin stall ho toh bade β pe kaam sambhaalte hain. Dorsal fin fin ka effective AR bhi kam karta hai aur bade β pe fuselage stability bahut badhata hai. Ventral fins ground clearance se limited ho sakte hain.</td></tr>
+<tr><td>Wing</td><td>Chhota. Straight wing: negligible. <b>Sweepback: stabilising</b> (aage wali wing pe zyada lift aur induced drag, nose wapas ghumaata hai), high C<sub>L</sub> pe zyada.</td></tr>
+<tr><td>Straight wing pe nacelles</td><td>Aksar destabilising</td></tr>
+<tr><td>Power</td><td>Destabilising (propeller normal force; clockwise propeller ka <b>spiral slipstream</b> fin pe left se lagta hai). Jets ke liye kam.</td></tr>
+<tr><td>CG position</td><td>Normal limits ke andar negligible</td></tr>
+</table>
+<p>Critical conditions: <b>zyada sideslip, low speed pe high power, high angle of attack</b> (fin fuselage ki moti boundary layer mein; swept wings ke liye sabse kharab) aur <b>high Mach number</b>.</p>
+</div>
+
+<div class="topic" id="ch10-lateral"><h3>Lateral stability (roll) aur dihedral effect</h3>
+<p>Lateral stability = <b>sideslip</b> se rolling moment. Wing gire toh aircraft neeche wali wing ki taraf slip karta hai; stable aircraft wapas wings level ki taraf roll karta hai. (C<sub>l</sub> vs β ka slope negative.)</p>
+<p>Positive lekin <b>halki</b> honi chahiye. Zyada ho toh crosswind take-off/landing mushkil, <b>Dutch roll</b>, aur adverse yaw ke saath roll control se ladti hai.</p>
+<h4>Contributions ("dihedral effect")</h4>
+<!--svg:dihedral|Geometric dihedral: sideslip ki taraf wali wing ko zyada lift-->
+<ul>
+<li><b>Geometric dihedral</b> (wings upar ko angled): sideslip mein aage wali wing hawa se bade α pe milti hai → zyada lift → wapas roll. Bahut powerful, isliye baaki sab effects ko "dihedral effect" kehte hain. Neeche angled wings = <b>anhedral</b>.</li>
+<li><b>High wing: stabilising</b> (fuselage ke around crossflow into-wind wing ka α badhata hai). <b>Low wing: destabilising</b>. Low wings ko kaafi dihedral chahiye; high wings ko aksar koi nahi. Mid wing ≈ sirf wing.</li>
+<li><b>Sweepback: stabilising</b>. Into-wind wing ka effective sweep kam → zyada lift. C<sub>L</sub> ke saath badhta hai, toh low speed pe bahut strong. Swept wings ko kam dihedral chahiye. (Forward sweep: destabilising.)</li>
+<li><b>Fin:</b> chhota stabilising effect (side force CG ke upar). <b>Ventral fin:</b> destabilising (CG ke neeche). Isliye dorsal fins zyada common.</li>
+<li><b>Partial-span flaps:</b> kam karte hain (lift andar, chhota arm).</li>
+<li><b>Power</b> (inboard wing pe propeller slipstream): kam karta hai. Sabse kharab: propeller aircraft, flaps ke saath power-on approach.</li>
+</ul>
+<div class="box tip"><b>Design ki dikkat</b>Sweepback (speed ke liye) bahut dihedral effect jodta hai. Upar lagi swept wing mein bahut zyada ho jaayega, isliye use <b>anhedral</b> dete hain.</div>
+</div>
+
+<div class="topic" id="ch10-latdyn"><h3>Dutch roll, spiral divergence aur PIO</h3>
+<p>Sideslip mein roll aur yaw saath hote hain (coupled). <b>Dihedral effect</b> aur <b>directional stability</b> ka balance decide karta hai kya hoga.</p>
+<div class="widget" data-w="lateral"></div>
+<h4>Spiral divergence</h4>
+<p>Directional stability dihedral effect se <b>bahut zyada</b>. Fin nose ko slip mein ghuma deta hai, par kamzor dihedral effect wings level nahi karta, toh dheere spiral → spiral dive. Gentle, theek karna aasaan.</p>
+<h4>Dutch roll</h4>
+<p>Dihedral effect directional stability se <b>bada</b>. Yaw se aage wali wing upar uthti hai (zyada lift); uska extra induced drag aircraft ko ulti taraf yaw karta hai, aur yeh repeat hota hai. Ek bura coupled roll-yaw oscillation.</p>
+<ul>
+<li>Ilaaj: <b>yaw damper</b> (yaw rate ke hisaab se rudder hilaata hai).</li>
+<li>Yaw damper fail ho toh <b>ailerons</b> se damp karo. Rudder use kiya toh PIO aur Dutch roll jaldi divergent ho sakta hai.</li>
+</ul>
+<p>Dutch roll bura; dheema spiral chalega. Isliye designers <b>strong directional stability</b> aur sirf <b>minimum dihedral effect</b> dete hain; zyaadatar aircraft mein halka spiral tendency.</p>
+<p>Swept wings: low C<sub>L</sub> (high speed) pe spiral tendency dikh sakti hai; high C<sub>L</sub> (low speed) pe Dutch roll tendency badhti hai.</p>
+<h4>Pilot induced oscillation (PIO)</h4>
+<p>Pilot ka reaction lag + control system lag oscillation se energy nikaalne ki jagah jod sakta hai. Tez <b>short period</b> pitch mode mein sabse khatarnaak: loads bahut kam time mein khatarnaak ho sakte hain. Ilaaj: turant <b>controls chhod do</b>.</p>
+</div>
+
+<div class="topic" id="ch10-mach"><h3>High altitude, high Mach: damping aur Mach tuck</h3>
+<ul>
+<li>Damping aircraft ke ghoomne se angle of attack changes se aati hai. Zyada TAS inhe chhota karti hai. Damping ∝ √(relative density): 40,000 ft pe sea level ka lagbhag <b>aadha</b>.</li>
+</ul>
+<h4>Mach tuck</h4>
+<p>M<sub>CRIT</sub> ke upar, swept wing ke root pe shock waves <b>CG ke aage lift kam</b> aur <b>tail pe downwash kam</b> karti hain. Dono = <b>nose-down</b>. Phir: zyada speed → zyada nose-down → zyada speed. Tez jaane ke liye push ki jagah, accelerate hone se rokne ke liye <b>pull</b> chahiye: speed instability. Naam <b>Mach tuck / high speed tuck / tuck under</b>.</p>
+<p><b>Mach trim</b> system (sirf high Mach pe kaam karta hai) elevator upar karke, tailplane incidence kam karke, ya fuel peeche le jaake ise theek karta hai, sirf trim ke liye zaroori se <b>zyada</b>. Isse sahi stick force gradient bana rehta hai.</p>
+</div>
+
+<div class="topic" id="ch10-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Static = pehla tendency; dynamic = time ke saath motion. Statically unstable → dynamically stable nahi ho sakta.</li>
+<li>Sirf wing unstable; tailplane aircraft ko stable banata hai. Aage CG = zyada stable, bhaari controls.</li>
+<li>Neutral point = neutral stability wala CG. Static margin = CG NP se aage. Aft limit: minimum stability. Forward limit: minimum control.</li>
+<li>Stable: C<sub>M</sub>–C<sub>L</sub> slope negative. Sabse kamzor stability high power, high C<sub>L</sub>, low speed, flaps ke saath (go-around).</li>
+<li>Tez jaane ke liye push, slow ke liye pull. Bobweight speed aur per-g dono feel better karta hai; down spring sirf speed feel.</li>
+<li>Phugoid: slow, height/speed, aasaan. Short period: tez, α/g, khatarnaak, controls chhodo.</li>
+<li>Directional: fin main, fuselage destabilising, dorsal fin bade β pe madad. Lateral: dihedral, high wing, sweepback stabilising; low wing, ventral fin, flaps, power destabilising.</li>
+<li>Strong dihedral effect → Dutch roll (yaw damper; fail ho toh ailerons). Strong directional stability → spiral divergence (halka, OK).</li>
+<li>40,000 ft pe damping aadhi. Mach tuck → Mach trim.</li>
+</ul></div>
+</div>
+</section>

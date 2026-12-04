@@ -1,0 +1,167 @@
+<section class="chapter" id="ch5">
+<h2>Lift</h2>
+<p class="intro">Lift equation, lift curve, lift-to-drag ratio, aur asli 3-D flow mein kya hota hai: wing tip vortices, wake turbulence aur ground effect.</p>
+
+<div class="topic" id="ch5-factors"><h3>Aerodynamic force kis pe depend karta hai</h3>
+<p>Lift aur drag dono depend karte hain:</p>
+<ul>
+<li><b>Airspeed (V)</b> aur <b>air density (ρ)</b> → milke <b>dynamic pressure</b> ½ρV² banate hain.</li>
+<li><b>Surface ki shape</b> aur <b>angle of attack</b> → milke <b>pressure pattern</b> decide karte hain, jo coefficient (C<sub>L</sub> ya C<sub>D</sub>) se dikhta hai.</li>
+<li><b>Surface area (S)</b> → bada area, bada force.</li>
+<li>Saath mein: <b>surface ki condition</b> (smooth ya rough), aur high speed pe compressibility.</li>
+</ul>
+<div class="eq">Force = Dynamic pressure × Coefficient × Area &nbsp; (F = Q·C<sub>F</sub>·S)</div>
+</div>
+
+<div class="topic" id="ch5-equation"><h3>Lift equation</h3>
+<div class="eq">L = ½ ρ V² C<sub>L</sub> S</div>
+<p>Lift relative airflow se 90° pe hota hai. Yeh formula samajhna poore subject ki chaabi hai. Normal flight mein aise socho:</p>
+<ul>
+<li>Aeroplane zyaadatar <b>straight and level</b> udta hai, jahan <b>lift = weight</b>. Kisi bhi pal weight fixed hai, toh chahiye wali lift fixed hai.</li>
+<li>Woh lift <b>kam se kam drag</b> ke saath chahiye, kyunki drag ko thrust se balance karna padta hai, aur thrust = fuel = paisa.</li>
+<li><b>Lift ÷ drag</b> efficiency naapta hai. Ek angle of attack pe best hota hai: modern wing ke liye lagbhag <b>4°</b>. (Max C<sub>L</sub> aur min C<sub>D</sub> is angle pe <b>nahi</b> hote.)</li>
+</ul>
+<h4>Upar jaana (density badalna)</h4>
+<p>40,000 ft pe density sea level ki sirf ¼ hai. Same angle of attack (same C<sub>L</sub>) pe same lift ke liye ½ρV² same rehna chahiye. ρ chaar guna chhota, toh V² chaar guna bada, matlab <b>TAS double</b>.</p>
+<div class="box key"><b>Aasaan tareeka</b>Constant <b>IAS</b> udao toh dynamic pressure constant rehta hai, density ka badlaav apne aap handle ho jaata hai.</div>
+<h4>Ek altitude pe speed badalna</h4>
+<p>Speed <b>double</b> karo toh dynamic pressure <b>4 guna</b>. Lift same rakhne ke liye angle of attack itna kam karo ki C<sub>L</sub> pehle ka <b>¼</b> ho jaaye. Speed aadhi → C<sub>L</sub> 4 guna.</p>
+<p>Example: minimum level flight speed se 30% tez (1.3 × V<sub>min</sub>): C<sub>L</sub> ∝ 1/V², toh C<sub>L</sub> = 1 ÷ 1.3² = 1 ÷ 1.69 = <b>C<sub>L MAX</sub> ka 59%</b>.</p>
+<div class="widget" data-w="lifteq"></div>
+</div>
+
+<div class="topic" id="ch5-curve"><h3>Lift curve</h3>
+<p>Lift curve = C<sub>L</sub> (upar) vs angle of attack (side mein) ka graph. α badhe toh C<sub>L</sub> badhta hai, <b>critical angle</b> (~16°) pe <b>C<sub>L MAX</sub></b> tak. Uske baad hawa upar smooth nahi reh paati, lift girti hai: <b>stall</b>.</p>
+<ul>
+<li>Constant lift ke liye <b>har speed ka apna angle of attack</b>.</li>
+<li><b>Sabse slow speed</b> (minimum dynamic pressure) C<sub>L MAX</sub> pe.</li>
+<li>C<sub>L MAX</sub> wala angle ek configuration ke liye <b>hamesha same</b>.</li>
+<li><b>Bhaari aircraft</b> → zyada lift → har angle pe zyada dynamic pressure → <b>zyada minimum speed</b>.</li>
+</ul>
+<p>Book ka example: 60,000 kg jet (588,600 N), 105 m² wing, C<sub>L MAX</sub> = 1.532 → minimum level flight speed lagbhag <b>150 kt</b>. C<sub>L</sub> 0.863 pe 200 kt; 0.552 pe 250 kt; 0.384 pe 300 kt.</p>
+</div>
+
+<div class="topic" id="ch5-density-alt"><h3>Density altitude (take-off aur landing)</h3>
+<p>Kam density = <b>lamba take-off run</b>. Density pressure, temperature aur humidity pe depend karti hai.</p>
+<p>Altimeter 1013 hPa pe set ho toh <b>pressure altitude</b> dikhata hai. Yeh dhokha de sakta hai kyunki temperature ignore karta hai. Sea level airfield pe 25 °C din (ISA se 10 °C garam) pe hawa kisi oonchi altitude jitni patli hai: <b>high density altitude</b>.</p>
+<p>Result: same IAS ke liye zyada TAS chahiye, toh take-off run lamba.</p>
+<div class="box tip"><b>Yaad rakhne ka trick</b>"HIGH density ALTITUDE" padho: hawa aise behave karti hai jaise tum zyada upar ho.</div>
+</div>
+
+<div class="topic" id="ch5-sections"><h3>Thickness aur camber lift ko kaise badalte hain</h3>
+<ul>
+<li><b>Mota</b> symmetrical aerofoil = zyada C<sub>L MAX</sub> (12% mota, 6% wale se ~70% zyada).</li>
+<li><b>Camber</b> daalo toh C<sub>L MAX</sub> aur badhta hai. Mudhi hui upar ki surface se hawa smoothly zyada tez hoti hai, bada pressure difference.</li>
+<li>Cambered aerofoil thode negative angle pe bhi thodi lift deta hai, kyunki upar streamtube abhi bhi "patli" ho rahi hai.</li>
+<li>Same α pe <b>symmetrical</b> section cambered se kam lift deta hai.</li>
+</ul>
+<p>Zyada C<sub>L MAX</sub> = <b>kam stall speed</b>. Lekin mote, cambered wings high speed pe bahut drag aur twisting dete hain. <b>Patli wing</b> tez udne ke liye achhi (shock waves der se), lekin minimum speed zyada.</p>
+<div class="box key"><b>Smart solution</b>Cruise ke liye patli efficient wing, aur slow udna ho tab aage-peeche ke hinged parts (<b>flaps aur slats</b>) se <b>temporarily camber badha do</b>.</div>
+</div>
+
+<div class="topic" id="ch5-ld"><h3>Drag basics aur lift/drag ratio</h3>
+<div class="eq">D = ½ ρ V² C<sub>D</sub> S</div>
+<p>Chhote angle of attack pe C<sub>D</sub> chhota aur dheere badhta hai. Bade angles pe <b>tezi se aur tezi se</b> badhta hai. Stall ke baad bahut uchhalta hai.</p>
+<!--svg:ld_curve|Angle of attack ke saath C<sub>L</sub>, C<sub>D</sub> aur L/D-->
+<p><b>L/D</b> lagbhag <b>4°</b> ("optimum" angle) pe maximum, phir C<sub>L MAX</sub> tak girta hai. L/D<sub>MAX</sub> pe aeroplane chahiye wali lift <b>sabse kam drag</b> mein banata hai.</p>
+<p>Example: weight 588,600 N, L/D<sub>MAX</sub> = 12.5 → drag = 588,600 ÷ 12.5 = <b>47,088 N</b>. Koi aur angle = zyada drag.</p>
+<ul>
+<li>Halka aeroplane same best angle (same L/D<sub>MAX</sub>) pe ud sakta hai, bas <b>kam IAS</b> pe. Bhaari → zyada IAS.</li>
+<li>M 0.4 se neeche <b>weight L/D<sub>MAX</sub> nahi badalta</b>. Sirf configuration (flaps, gear, spoilers, contamination) badalta hai.</li>
+</ul>
+<table><tr><th>Aircraft type</th><th>Typical L/D<sub>MAX</sub></th></tr>
+<tr><td>High-performance glider</td><td>25 se 60</td></tr><tr><td>Modern jet airliner</td><td>12 se 20</td></tr><tr><td>Propeller trainer</td><td>10 se 15</td></tr></table>
+</div>
+
+<div class="topic" id="ch5-weight-surface"><h3>Weight, surface condition aur flaps</h3>
+<h4>Weight aur minimum speed</h4>
+<p>Wing hamesha <b>same angle</b> pe stall karta hai, lekin kis <b>IAS</b> pe, yeh weight pe depend karta hai. Bade jets apna lagbhag aadha take-off weight fuel mein jalaate hain, toh flight ke dauran stall speed kaafi badalti hai.</p>
+<h4>Surface condition</h4>
+<p><b>Leading edge</b> ke paas roughness (chord ka aage ka 20%) C<sub>L MAX</sub> ko bahut kam karti hai. Frost, snow, baarish, gandagi, slush, aur khaaskar <b>ice</b>. Peeche ki roughness ka asar kam.</p>
+<h4>High lift devices</h4>
+<p>Flaps, slots aur slats <b>C<sub>L MAX</sub> badhate hain</b>, toh stall speed kam aur take-off/landing distance chhoti. Flaps same C<sub>L</sub> <b>kam angle of attack</b> pe bhi dete hain (Chapter 8).</p>
+</div>
+
+<div class="topic" id="ch5-wing-terms"><h3>Wing ke words (3-D)</h3>
+<!--svg:wing_planform|Wing planform terms-->
+<table>
+<tr><th>Term</th><th>Matlab</th></tr>
+<tr><td>Wing area (S)</td><td>Upar se dekhne pe wing ka area (fuselage ke neeche chhupa hissa bhi).</td></tr>
+<tr><td>Span (b)</td><td>Tip se tip.</td></tr>
+<tr><td>Average chord (c)</td><td>b × c = S.</td></tr>
+<tr><td><b>Aspect ratio (AR)</b></td><td>b ÷ c, ya b² ÷ S. Lambi patli wing = high AR. Gliders ≈ 35, jet fighters ≈ 3, airliners ≈ 12.</td></tr>
+<tr><td>Taper ratio</td><td>Tip chord ÷ root chord. Rectangle = 1.0, nukila delta = 0.</td></tr>
+<tr><td>Sweep angle</td><td>25% chord line aur seedhi cross line ka angle. High speed, max lift aur stall behaviour badalta hai.</td></tr>
+<tr><td>Mean aerodynamic chord (MAC)</td><td>Ek imaginary rectangular wing ka chord jo pitch mein same behave kare. CG aur stability ke liye use hota hai.</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch5-vortices"><h3>3-D flow: wing tip vortices aur induced drag</h3>
+<p>Asli mein wing ke neeche pressure upar se zyada hai. <b>Tips</b> pe hawa neeche se upar ghoom ke leak hoti hai. Flow mud jaata hai: upar <b>root ki taraf</b>, neeche <b>tip ki taraf</b>. Trailing edge aur tips pe milke hawa <b>vortices</b> mein lipat jaati hai.</p>
+<!--svg:tip_vortex|Wing tip vortices, peeche se dekha hua-->
+<ul>
+<li>Peeche se: <b>right</b> tip vortex <b>anticlockwise</b>, <b>left</b> wala <b>clockwise</b>.</li>
+<li><b>High angle of attack / kam IAS</b> pe vortices <b>zyada strong</b>.</li>
+</ul>
+<p>Vortices wing ke upar aur peeche hawa ko <b>neeche</b> dhakelte hain (<b>induced downwash</b>). Isse wing jo airflow feel karta hai woh mud jaata hai, toh <b>effective angle of attack chhota</b>. Lift bhi peeche jhuk jaati hai.</p>
+<!--svg:induced_angle|Downwash lift ko peeche jhuka deta hai; peeche wala hissa induced drag hai-->
+<p>Khoyi lift wapas lene ke liye aeroplane ko <b>zyada angle of attack</b> pe udna padta hai, jisse zyada drag. Yeh extra drag, jo lift banane se aata hai, <b>induced drag</b> hai. Strong vortices = zyada induced drag.</p>
+<div class="box key"><b>Badi baat</b>Lift banana hi woh vortices banata hai jo lift kam karte hain. Induced drag lift banane ki "keemat" hai.</div>
+</div>
+
+<div class="topic" id="ch5-wake"><h3>Wake turbulence</h3>
+<p>Trailing vortices aeroplane ke peeche door tak jaate hain. Bade aircraft ke peeche inmein hawa <b>90 m/s</b> tak ghoom sakti hai. Dikhte nahi, aur chhote aeroplane ko palat ya nuksaan kar sakte hain.</p>
+<ul>
+<li><b>Nose wheel uthne</b> se shuru, <b>neeche lagne</b> pe khatam.</li>
+<li>Sabse khatarnaak take-off, initial climb, final approach aur landing pe (neeche, bheed, recover karne ki height kam).</li>
+</ul>
+<table><tr><th>Generating aircraft</th><th>Vortex strength</th></tr>
+<tr><td>Zyada bhaari</td><td>Zyada strong</td></tr><tr><td>Zyada slow</td><td>Zyada strong</td></tr><tr><td>Clean (flaps up)</td><td>Zyada strong</td></tr><tr><td>Zyada angle of attack</td><td>Zyada strong</td></tr><tr><td>Wingspan</td><td>Dono vortices kitne door hain, yeh decide karta hai</td></tr><tr><td>Helicopter (same weight aur speed)</td><td>Aeroplane se bhi strong</td></tr></table>
+<div class="widget" data-w="wake"></div>
+<h4>Kahan jaate hain</h4>
+<ul>
+<li>Dono vortices lagbhag <b>¾ wingspan door</b> rehte hain, dheere neeche jaate hain, aur flight path se <b>500–1000 ft neeche</b> level ho jaate hain. Bade aircraft ke peeche <b>9 NM</b> tak reh sakte hain.</li>
+<li>Zameen ke paas (generator 1000 ft se neeche), woh "land" karke <b>~5 kt se bahar</b> ki taraf jaate hain, lagbhag aadhe wingspan ki height pe.</li>
+<li>Halke crosswind mein hawa ke saath bahte hain. 5 kt crosswind mein upwind wala vortex <b>runway ke upar ruk</b> sakta hai (5 − 5 = 0), downwind wala 10 kt se. Parallel runways affect ho sakte hain.</li>
+<li><b>Atmospheric turbulence</b> inhe sabse jaldi todti hai. Tez hawa = jaldi khatam. Zyaadatar serious low-level encounters <b>halki hawa</b> mein hote hain.</li>
+</ul>
+<div class="box tip"><b>Bachne ka tareeka</b>Bhaari aircraft ke path ke <b>upar</b> aur <b>upwind</b> raho. ATC separation risk kam karta hai, khatam nahi. Proper separation hi best advice hai.</div>
+</div>
+
+<div class="topic" id="ch5-ground"><h3>Ground effect</h3>
+<p>Zameen ke paas, zameen vortices ko poora banne nahi deti. Upwash aur downwash kam, toh <b>effective angle of attack badhta hai</b>. Result: <b>zyada lift</b> aur <b>kam induced drag</b>.</p>
+<p>Yeh sirf tab bada hai jab wing zameen se lagbhag <b>aadhe wingspan</b> ke andar ho. 40 m span: 40 m height pe induced drag 1.4% kam, 10 m pe 23.5%, 4 m pe 47.6%. <b>Low-wing</b> aeroplanes high-wing se zyada ground effect feel karte hain.</p>
+<div class="widget" data-w="ground"></div>
+<h4>Tail pe asar</h4>
+<p>Kam downwash matlab tailplane <b>zyada effective angle</b> pe hawa se milta hai, toh tail ka normal down-force kam → <b>nose-down pitch</b>. Tail ka camber kuch bhi ho, yahi hota hai. <b>Oonchi T-tail</b> badalte downwash ke bahar ho sakti hai aur yeh feel nahi karti.</p>
+<div class="box key"><b>Tail ka rule</b>Kam downwash → nose down. Zyada downwash → nose up. Downwash flaps se aur M<sub>CRIT</sub> ke upar shock waves se bhi badalta hai.</div>
+<p>Wing ke peeche ki hawa "relative airflow" nahi hai (disturb ho chuki hai), toh tail ke liye <b>effective airflow</b> aur <b>effective angle of attack</b> bolte hain.</p>
+<h4>Ground effect mein aana (landing)</h4>
+<ul>
+<li>"Floating": zyada C<sub>L</sub>, kam induced drag. Extra speed = lamba float. Thrust kam na kiya toh glide path se upar "balloon" kar sakta hai.</li>
+<li>Agar speed girne di aur sink ko high angle of attack se roka, toh ground effect mein aate hi wing <b>stall</b> ho sakta hai → heavy landing.</li>
+<li>Nose-down pitch → pilot ko <b>zyada back pressure</b> chahiye.</li>
+<li>Static port pe pressure aksar badhta hai → ASI aur altimeter <b>kam padhte hain</b> (under-read).</li>
+</ul>
+<h4>Ground effect se nikalna (take-off)</h4>
+<ul>
+<li>C<sub>L</sub> girta hai, induced drag badhta hai; zyada angle of attack chahiye.</li>
+<li>Zyada downwash → <b>nose-up</b> pitch; over-rotation aur <b>tail strike</b> ka risk.</li>
+<li>ASI aur altimeter aksar <b>zyada padhte hain</b> (over-read).</li>
+<li>Ground effect mein itni kam speed pe bhi airborne ho sakte ho jo bahar ud nahi sakti, aur wapas runway pe baith jaoge. <b>Sahi take-off speeds</b> use karo.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch5-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Lift depend karti hai dynamic pressure (IAS), pressure pattern (shape + α), aur wing area pe.</li>
+<li>Constant lift ke liye har IAS ka apna angle of attack. C<sub>L MAX</sub> ka angle fixed.</li>
+<li>Bhaari → same angle pe zyada IAS. Constant IAS kisi bhi altitude pe same lift deta hai (same α).</li>
+<li>Patli wing: diye α pe kam lift, zyada minimum speed, lekin shock waves se pehle tez ud sakti hai; high lift devices chahiye.</li>
+<li>L/D efficiency naapta hai. Chord ke aage ke 20% pe contamination performance bahut kharab karta hai.</li>
+<li>Tip vortices: lift kam, (induced) drag zyada, tail pe downwash badalte hain, khatarnaak wake banate hain, stall aur lift distribution badalte hain.</li>
+<li>Take-off aur landing pe zameen ke paas vortices ke achanak aane/jaane ke liye taiyaar raho.</li>
+</ul></div>
+</div>
+</section>

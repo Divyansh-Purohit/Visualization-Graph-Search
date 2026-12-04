@@ -1,0 +1,132 @@
+<section class="chapter" id="ch4">
+<h2>Subsonic Airflow</h2>
+<p class="intro">Wing section ke parts ke naam, aur alag angle of attack aur speed pe uske around hawa ke saath kya hota hai.</p>
+
+<div class="topic" id="ch4-terms"><h3>Aerofoil ke words</h3>
+<!--svg:aerofoil_terms|Aerofoil section ke parts-->
+<table>
+<tr><th>Word</th><th>Simple matlab</th></tr>
+<tr><td>Aerofoil</td><td>Aisi shape jo achhe se lift banaye.</td></tr>
+<tr><td>Leading edge (LE) / Trailing edge (TE)</td><td>Aage ka edge / peeche ka edge.</td></tr>
+<tr><td>Chord line</td><td>LE se TE tak <b>seedhi</b> line.</td></tr>
+<tr><td>Chord</td><td>Us line ki <b>lambai</b>.</td></tr>
+<tr><td>Mean camber line</td><td>Upar aur neeche ki surface ke theek beech ki line.</td></tr>
+<tr><td>Camber</td><td>Aerofoil kitna mudha hua hai: camber line aur chord line ka sabse bada gap (chord ka %). Camber line chord ke upar = positive camber. <b>Symmetrical</b> aerofoil mein <b>camber nahi</b> (dono line same).</td></tr>
+<tr><td>Thickness/chord ratio (t/c)</td><td>Maximum motaai chord ke % mein. Motaai aur woh kahan hai, airflow pe bada asar daalta hai.</td></tr>
+<tr><td>Leading edge radius</td><td>Nose kitni gol hai. Wing ke around hawa ka shuruaati flow isse bahut affect hota hai.</td></tr>
+<tr><td>Angle of incidence</td><td>Wing root chord aur aircraft ke <b>longitudinal axis</b> ke beech ka fixed angle (bana hua; tailplane ka badal sakta hai).</td></tr>
+</table>
+<div class="widget" data-w="aerofoilparts"></div>
+</div>
+
+<div class="topic" id="ch4-relative"><h3>Relative airflow, angle of attack, lift aur drag</h3>
+<!--svg:aoa_forces|Angle of attack = chord line aur relative airflow ka angle. Lift airflow se 90° pe, drag airflow ke along.-->
+<h4>Relative airflow ki teen qualities</h4>
+<ul>
+<li><b>Direction:</b> flight path (CG ka raasta) ke parallel aur ulta. Nose kidhar hai, <b>matter nahi karta</b>.</li>
+<li><b>Condition:</b> aeroplane ke paas ki hawa jo abhi <b>disturb nahi hui</b>.</li>
+<li><b>Size (magnitude):</b> TAS ke barabar.</li>
+</ul>
+<p>Jis hawa mein teeno qualities na hon use <b>effective airflow</b> kehte hain.</p>
+<table>
+<tr><th>Word</th><th>Matlab</th></tr>
+<tr><td><b>Angle of attack (α)</b></td><td><b>Chord line</b> aur <b>relative airflow</b> ke beech ka angle. (Effective airflow se angle = effective angle of attack.)</td></tr>
+<tr><td><b>Lift</b></td><td>Hawa ke force ka woh hissa jo <b>relative airflow se 90°</b> pe hai.</td></tr>
+<tr><td><b>Drag</b></td><td>Hawa ke force ka woh hissa jo <b>relative airflow ke parallel</b> hai (flight path ke ulta).</td></tr>
+<tr><td><b>Total reaction</b></td><td>Aerofoil pe saare hawa ke forces ka total. Lift aur drag iske do hisse.</td></tr>
+<tr><td><b>Centre of pressure (CP)</b></td><td>Chord pe woh point jahan lift act karta hua maana jaata hai.</td></tr>
+</table>
+<div class="box warn"><b>Confuse mat karna</b>Angle of <b>attack</b> = chord vs airflow (hamesha badalta hai). Angle of <b>incidence</b> = chord vs aircraft body (banane wale ne fix kiya).</div>
+</div>
+
+<div class="topic" id="ch4-2d"><h3>Two-dimensional airflow, upwash aur downwash</h3>
+<p>Aeroplane ruki hawa mein chale ya ruke aeroplane pe hawa chale (wind tunnel), farak nahi padta. Sirf <b>relative speed</b> matter karti hai.</p>
+<ul>
+<li><b>3-D flow</b> = asli wing ke around asli flow (hawa span ke along side mein bhi chalti hai). Baad mein.</li>
+<li><b>2-D flow</b> = simplified idea: anant lambi wing, har jagah same section, side flow nahi. Basics seekhne ke liye.</li>
+</ul>
+<p>Wing ki taraf aate hue hawa upar ke low pressure ki taraf <b>upar</b> mudti hai: <b>upwash</b>. Wing ke baad <b>neeche</b> mudti hai: <b>downwash</b>. Phir wapas normal.</p>
+<div class="widget" data-w="flowfield"></div>
+</div>
+
+<div class="topic" id="ch4-pressure"><h3>Speed aur angle of attack pressure ko kaise badalte hain</h3>
+<h4>Dynamic pressure (IAS) ka asar</h4>
+<p>Body ke ek taraf pressure doosri taraf se zyada gire toh pressure difference banta hai. Same angle of attack pe <b>zyada IAS → bada pressure difference → zyada lift</b>.</p>
+<h4>Angle of attack ka asar</h4>
+<p>Same IAS pe angle of attack badhao (~16° tak) toh bhi pressure difference badhta hai aur uska pattern badalta hai.</p>
+<ul>
+<li>Sabse zyada pressure leading edge ke paas <b>stagnation point</b> pe hota hai, jahan hawa ruk jaati hai (pressure = static + dynamic). α −4° se badhe toh stagnation point upar se, nose ke around, <b>neeche</b> chala jaata hai.</li>
+<li>Upar ki hawa <b>nose ke around bahut tez hoti hai</b>, bada pressure drop ("suction peak"). Phir slow hoti hai aur trailing edge ke paas pressure wapas aata hai.</li>
+<li>~8° se kam pe wing ke neeche hawa thodi hi tez hoti hai (chhota pressure drop).</li>
+<li>Aage high pressure aur peeche kam pressure se peeche ka force banta hai: <b>form (pressure) drag</b>.</li>
+</ul>
+<table>
+<tr><th>Angle of attack</th><th>Kya hota hai</th></tr>
+<tr><td>Lagbhag −4°</td><td>Upar ka pressure drop = neeche ka. <b>Lift zero</b> (cambered aerofoil ka "zero-lift angle").</td></tr>
+<tr><td>0° se 8°</td><td>Upar neeche se zyada pressure drop. Cambered aerofoil thode negative angle pe bhi kuch lift deta hai.</td></tr>
+<tr><td>0° se 16°</td><td>Zyada α = upar hawa aur tez = zyada lift. Suction peak <b>aage khiskta hai</b>. <b>Upar ki surface zyaadatar lift deti hai</b>.</td></tr>
+<tr><td>~16° se upar</td><td>Hawa upar ki surface follow nahi kar paati. <b>Separate</b> ho jaati hai, upar ka low pressure gayab: <b>stall</b> (Chapter 7).</td></tr>
+</table>
+<div class="widget" data-w="aoa"></div>
+<div class="box warn"><b>Nose saaf rakho</b>Wing ke aage wale hisse pe barf, frost, snow, gandagi ya dents wahan ki tez hawa ko bigaad dete hain aur lift kam karte hain.</div>
+</div>
+
+<div class="topic" id="ch4-gradient"><h3>Pressure gradient</h3>
+<p>Pressure gradient = distance ke saath pressure kitni jaldi badal raha hai.</p>
+<ul>
+<li><b>Favourable gradient:</b> flow ki direction mein pressure <b>gir raha</b>. Hawa ko pasand (jaise "dhalaan neeche").</li>
+<li><b>Adverse gradient:</b> flow ki direction mein pressure <b>badh raha</b>, jaise suction peak se trailing edge tak. Hawa ko "chadhai" chadhni padti hai.</li>
+</ul>
+<p>Zyada angle of attack = zyada steep adverse gradient. ~16° ke upar bahut steep: hawa surface follow nahi kar paati aur separate ho jaati hai (stall).</p>
+<div class="analogy">Ball ko chadhai pe lurhkao: halki chadhai theek hai, bahut steep ho toh ball ruk ke wapas aa jaati hai. Boundary layer ki hawa bhi yahi karti hai.</div>
+</div>
+
+<div class="topic" id="ch4-cp"><h3>Centre of pressure (CP) aur uski movement</h3>
+<p>Poori wing surface lift banati hai, lekin hum maante hain ki sab ek point pe act karta hai: <b>CP</b>. Iski position camber aur angle of attack pe depend karti hai.</p>
+<ul>
+<li>α 0° se ~16° tak badhe toh suction peak aage, toh <b>CP aage khiskta hai</b> aur lift badhti hai.</li>
+<li>CP <b>stall se theek pehle sabse aage</b> hota hai (C<sub>L MAX</sub> pe).</li>
+<li>Stall pe lift achanak girti hai aur CP aam taur pe <b>peeche</b> chala jaata hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch4-coeff"><h3>Lift aur drag coefficients (C<sub>L</sub>, C<sub>D</sub>)</h3>
+<p>Coefficient ek bina unit ka number hai. Isse saare aircraft compare kar sakte ho, chahe size, weight, speed kuch bhi ho.</p>
+<div class="eq">C<sub>L</sub> = (Lift ÷ wing area) ÷ dynamic pressure</div>
+<div class="eq">C<sub>D</sub> = (Drag ÷ wing area) ÷ dynamic pressure</div>
+<p>Coefficient:</p>
+<ul>
+<li>area, density ya speed pe depend <b>nahi</b> karta;</li>
+<li><b>sirf surface ki shape</b> aur <b>angle of attack</b> pe depend karta hai (kyunki yahi pressure pattern decide karte hain).</li>
+</ul>
+<div class="analogy">C<sub>L</sub> wing ki shape aur angle ka ek "lift score" hai. Asli lift = score × dynamic pressure × area.</div>
+</div>
+
+<div class="topic" id="ch4-ac"><h3>Aerodynamic centre (AC) aur pitching moment</h3>
+<!--svg:ac_moment|Lift badhne pe CP AC ke paas aata hai, toh AC ke around moment same rehta hai-->
+<p>Wing pe pressure use <b>pitch</b> bhi karta hai (nose upar/neeche ghumaata hai). Ise do tareeke se samjha ja sakta hai:</p>
+<ol>
+<li>Badalti lift jo <b>khiskte</b> CP se act kare, ya simple tareeka</li>
+<li>Badalti lift jo ek <b>fixed</b> point se act kare: <b>aerodynamic centre (AC)</b>.</li>
+</ol>
+<p>AC woh point hai jahan <b>lift ke saare badlaav hote hain</b>, aur jiske around normal angles pe <b>pitching moment constant</b> rehta hai.</p>
+<p>Constant kyun? α badhe toh lift badhti hai, lekin CP AC ke paas aa jaata hai (chhota lever arm). Dono effect cancel, toh AC ke around nose-down moment same rehta hai.</p>
+<div class="box key"><b>Kahan hai?</b>M 0.4 se neeche AC <b>chord ke 25%</b> pe hota hai ("quarter chord"), <b>kisi bhi</b> aerofoil ke liye. Longitudinal stability mein use hota hai (Chapter 10).</div>
+<h4>Symmetrical aerofoils</h4>
+<p>Symmetrical aerofoil zero α pe: upar aur neeche ke forces barabar, same point pe. α badhe toh upar ka force badhta hai, neeche ka ghatta hai, lekin <b>CP nahi hilta</b>. Toh normal angles pe AC ke around pitching moment <b>zero</b>. Yeh symmetrical aerofoils ka bada fayda hai.</p>
+</div>
+
+<div class="topic" id="ch4-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Airflow pattern (aur lift, drag) depend karta hai: <b>angle of attack</b>, <b>aerofoil shape</b> (motaai, camber), <b>air density</b> aur <b>speed</b>.</li>
+<li>Lift upar-neeche ke pressure difference se aati hai; <b>upar ki surface zyaadatar deti hai</b>.</li>
+<li>Aage ki upar wali surface ki shape bigaadne wali koi bhi cheez (barf, frost, snow, gandagi, dents, paani ki boondein bhi) lift kam karti hai.</li>
+<li>Zyada IAS → zyada lift. Zyada α (0°–16°) → zyada lift.</li>
+<li>Cambered aerofoil ka CP α badhne pe <b>aage</b> jaata hai. Symmetrical ka CP nahi hilta (normal range).</li>
+<li>AC ke around pitching moment normal range mein constant. M 0.4 se neeche AC = 25% chord.</li>
+<li>α −4° se badhne pe stagnation point nose ke upar se neeche jaata hai. Wahan sabse zyada pressure.</li>
+<li>Form drag aage-peeche ke pressure difference se; zyada IAS → zyada form drag.</li>
+</ul></div>
+</div>
+</section>

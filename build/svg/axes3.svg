@@ -1,0 +1,9 @@
+<svg viewBox="0 0 520 220" width="520" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <path d="M120,120 L400,120 Q430,120 440,112 L400,105 L130,108 Z" class="fl sk"/>
+  <path d="M230,112 L180,30 L210,30 L280,110 Z M230,116 L170,200 L200,200 L280,118 Z" class="fl sk"/>
+  <path d="M140,110 L120,70 L135,70 L160,108 Z" class="fl sk"/>
+  <line x1="60" y1="120" x2="500" y2="112" class="sk sb" marker-end="url(#aB)"/><text x="420" y="140" class="tb">longitudinal axis → ROLL</text><text x="420" y="154" class="tm" font-size="10">lateral stability</text>
+  <line x1="120" y1="200" x2="380" y2="30" class="sk sg" marker-end="url(#aG)"/><text x="330" y="25" class="tg">lateral axis → PITCH</text><text x="330" y="40" class="tm" font-size="10">longitudinal stability</text>
+  <line x1="255" y1="215" x2="255" y2="10" class="sk so" marker-end="url(#aO)"/><text x="262" y="20" class="to">normal axis → YAW</text><text x="262" y="34" class="tm" font-size="10">directional stability</text>
+  <circle cx="255" cy="115" r="6" class="fr"/><text x="40" y="20" class="t">All three pass through the CG</text>
+</svg>

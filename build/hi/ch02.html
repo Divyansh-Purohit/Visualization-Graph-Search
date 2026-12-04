@@ -1,0 +1,133 @@
+<section class="chapter" id="ch2">
+<h2>The Atmosphere</h2>
+<p class="intro">Hawa hi woh cheez hai jismein aeroplane udta hai. Uski properties (pressure, temperature, density) decide karti hain ki kitni lift aur drag milegi. Sabse important hai <b>density</b>.</p>
+
+<div class="topic" id="ch2-density-idea"><h3>Density sabse zyada kyun matter karti hai</h3>
+<p>Density matlab hawa kitni "ghani" hai: ek jagah mein kitni hawa bhari hai. Wing lift banata hai har second ek certain <b>mass ki hawa</b> pe kaam karke (mass flow).</p>
+<p>Agar hawa patli ho jaaye (kam density), toh har second wing pe kam hawa guzregi, aur lift kam ho jaayegi. Isko theek karne ke liye aeroplane ko <b>hawa mein tez udna</b> padega. Tab phir se kaafi hawa wing pe aayegi.</p>
+<div class="box key"><b>Key fact</b>Patli hawa → same lift ke liye tez udna padega (zyada true airspeed).</div>
+</div>
+
+<div class="topic" id="ch2-air"><h3>Hawa kaisi hai</h3>
+<ul>
+<li><b>Hawa ka mass hota hai.</b> Zyada nahi, lekin kaafi. 100 kt pe chalti hawa buildings ko bhi bura nuksaan kar sakti hai.</li>
+<li><b>Hawa compressible hai.</b> Use dabaaya ja sakta hai.</li>
+<li><b>Hawa aasaani se behti hai.</b> Chhote se pressure difference se bhi chal padti hai. Hamesha <b>high pressure se low pressure ki taraf</b>.</li>
+<li><b>Zyaadatar hawa neeche hai.</b> Hawa dab sakti hai, toh upar ki hawa neeche wali ko dabaati hai. Atmosphere ka zyaadatar mass zameen ke paas hai.</li>
+<li>Upar jaate hue: <b>pressure girta rehta hai</b>. <b>Temperature ~36,000 ft tak girta hai</b>, phir same rehta hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch2-static"><h3>Static pressure</h3>
+<p>Static pressure (symbol <b>p</b>) upar ki <b>saari hawa ke weight</b> se aata hai jo neeche dabaata hai. Yeh aeroplane ki har surface pe barabar dabaata hai, aur hamesha rehta hai, chahe aeroplane chal raha ho ya nahi.</p>
+<ul>
+<li>Kam altitude → upar zyada hawa → zyada static pressure.</li>
+<li>Unit: N/m² = pascal (Pa). Aviation mein <b>hectopascal (hPa)</b>; 1 hPa = 1 millibar.</li>
+<li>Sea level pe lagbhag <b>1000 hPa</b> (~30 inches of mercury).</li>
+</ul>
+<div class="analogy">Swimming pool ke neeche socho: jitna gehra jaoge, upar utna zyada paani, utna zyada dabaav.</div>
+</div>
+
+<div class="topic" id="ch2-temp"><h3>Temperature</h3>
+<p>°C ya Kelvin (K) mein. 0 °C = 273 K. Upar jaate hue temperature girta hai, ~36,000 ft tak, phir constant.</p>
+</div>
+
+<div class="topic" id="ch2-rho"><h3>Air density (ρ)</h3>
+<p>Density (ρ, "rho", kg/m³) = mass per volume = ek jagah mein kitne hawa ke particles.</p>
+<div class="eq">ρ ∝ Pressure ÷ Temperature</div>
+<table>
+<tr><th>Agar yeh ho…</th><th>Density…</th><th>Kyun</th></tr>
+<tr><td>Pressure ghate</td><td>⬇ ghategi</td><td>Hawa kam dabi hui</td></tr>
+<tr><td>Temperature badhe</td><td>⬇ ghategi</td><td>Garam hawa phailti hai</td></tr>
+<tr><td>Humidity badhe</td><td>⬇ ghategi</td><td>Water vapour sookhi hawa se halki hai (~5/8)</td></tr>
+</table>
+<p>Upar jaate hue pressure girta hai (density neeche) aur temperature girta hai (density upar). <b>Pressure ka effect jeet jaata hai</b>, toh altitude ke saath density ghatti hai.</p>
+<div class="box tip"><b>Surprising baat</b>Humid (geeli) hawa sookhi hawa se <b>kam</b> dense hoti hai. Humidity sabse zyada take-off aur landing pe matter karti hai.</div>
+</div>
+
+<div class="topic" id="ch2-isa"><h3>International Standard Atmosphere (ISA)</h3>
+<p>Asli hawa roz badalti hai. Performance compare karne aur instruments set karne ke liye sab ek "average" atmosphere use karte hain: <b>ISA</b>.</p>
+<table>
+<tr><th>ISA at mean sea level</th><th>Value</th></tr>
+<tr><td>Temperature</td><td><b>15 °C</b></td></tr>
+<tr><td>Pressure</td><td><b>1013.25 hPa</b></td></tr>
+<tr><td>Density</td><td><b>1.225 kg/m³</b></td></tr>
+<tr><td>Temperature girna (lapse rate)</td><td><b>Lagbhag 2 °C per 1000 ft</b> (1.98 °C), 36,090 ft (11,000 m) tak</td></tr>
+<tr><td>36,090 ft ke upar</td><td>Constant <b>−56.5 °C</b></td></tr>
+</table>
+<table>
+<tr><th>Altitude (ft)</th><th>Temp (°C)</th><th>Pressure (hPa)</th><th>Density (kg/m³)</th><th>Relative density σ</th></tr>
+<tr><td>Sea level</td><td>15</td><td>1013.25</td><td>1.225</td><td>1.0</td></tr>
+<tr><td>10,000</td><td>−4.8</td><td>696.8</td><td>0.905</td><td>0.74</td></tr>
+<tr><td>20,000</td><td>−24.6</td><td>465.6</td><td>0.653</td><td>0.53</td></tr>
+<tr><td>30,000</td><td>−44.4</td><td>300.9</td><td>0.458</td><td>0.37</td></tr>
+<tr><td>40,000</td><td>−56.5</td><td>187.6</td><td>0.302</td><td>0.25</td></tr>
+<tr><td>50,000</td><td>−56.5</td><td>116.0</td><td>0.186</td><td>0.15</td></tr>
+</table>
+<p><b>Relative density (σ)</b> = density ÷ sea level density. 40,000 ft pe σ = 0.25, matlab hawa sirf chauthai dense hai.</p>
+<p><b>High density altitude</b> matlab airport ki hawa ISA mein kisi zyada altitude jitni patli hai (jaise garam, oonchi jagah wala airport). Performance kharab hoti hai.</p>
+<div class="widget" data-w="isa"></div>
+<div class="widget" data-w="atmoshover"></div>
+</div>
+
+<div class="topic" id="ch2-q"><h3>Dynamic pressure (q)</h3>
+<p>Chalti hawa mein kinetic energy hoti hai, toh woh raaste mein aane wali har cheez ko dhakelti hai. Is dhakke ko <b>dynamic pressure</b>, q kehte hain.</p>
+<div class="eq">q = ½ ρ V²</div>
+<p>(ρ = density, V = true airspeed m/s mein.)</p>
+<p>Example: 100 kt (52 m/s), sea level: q = 0.5 × 1.225 × 52 × 52 ≈ <b>1656 N/m²</b>. Speed double (104 m/s) → q ≈ 6625 N/m², <b>4 guna</b>.</p>
+<div class="box key"><b>Itna important kyun</b><b>Har</b> aerodynamic force (lift, drag, control forces) ½ ρ V² pe depend karta hai. Yahi aeroplane pe hawa ka load decide karta hai. q samajh liya toh yeh subject zyaadatar samajh liya.</div>
+<p>Chalti hawa mein aeroplane pe <b>dono</b> lagte hain: static pressure (hamesha) aur dynamic pressure (chalne ki wajah se).</p>
+<div class="eq">Total (pitot) pressure = Static + Dynamic</div>
+<p>Toh: <b>Dynamic = Total − Static</b>. Dynamic pressure akela naap nahi sakte kyunki static hamesha saath hai, isliye total naap ke static minus karte hain.</p>
+</div>
+
+<div class="topic" id="ch2-asi"><h3>Airspeed indicator (ASI)</h3>
+<!--svg:asi|ASI bas ek pressure gauge hai: ek taraf pitot pressure, doosri taraf static-->
+<ul>
+<li><b>Pitot tube</b> aage ki taraf khuli hai, hawa pakadti hai: static + dynamic pressure feel karti hai.</li>
+<li><b>Static vent</b> (airflow ke parallel surface mein chhota hole) sirf static pressure feel karta hai.</li>
+<li>Instrument ke andar diaphragm ke ek taraf pitot pressure, doosri taraf static. Static cancel ho jaate hain, toh diaphragm sirf <b>dynamic pressure</b> se hilta hai. Needle wahi dikhati hai.</li>
+<li>Scale knots mein hai, <b>ISA sea level density</b> (1.225) maan ke banaya gaya. Sirf density exactly 1.225 ho tabhi asli speed dikhata hai.</li>
+</ul>
+<div class="box key"><b>ASI ek pressure gauge hai.</b>Yeh asal mein dynamic pressure dikhata hai, true speed nahi. Aur yahi chahiye, kyunki aeroplane ka behaviour (lift, stall, loads) dynamic pressure pe depend karta hai.</div>
+</div>
+
+<div class="topic" id="ch2-speeds"><h3>IAS, CAS, EAS, TAS aur Mach</h3>
+<!--svg:airspeeds|Needle ki reading se asli speed tak-->
+<table>
+<tr><th>Speed</th><th>Kya hai</th></tr>
+<tr><td><b>IAS</b> Indicated</td><td>ASI needle jo dikhaye.</td></tr>
+<tr><td><b>CAS</b> Calibrated</td><td>IAS + <b>position (pressure) error</b> aur instrument error ka correction. <b>Low speed</b> pe sahi dynamic pressure.</td></tr>
+<tr><td><b>EAS</b> Equivalent</td><td>CAS + <b>compressibility error</b> ka correction. <b>High speed</b> pe sahi dynamic pressure.</td></tr>
+<tr><td><b>TAS</b> True (V)</td><td>Hawa mein asli speed. <b>TAS = EAS ÷ √σ</b></td></tr>
+</table>
+<div class="box key"><b>"Speed sirf ek hai"</b>TAS hi asli speed hai. Baaki sab asal mein <b>pressures</b> hain jo speed ki tarah dikhaye jaate hain.</div>
+<p>40,000 ft pe σ = 0.25, √σ = 0.5. Toh same EAS ke liye aeroplane ko <b>double speed</b> se udna padega.</p>
+<h4>Errors</h4>
+<ul>
+<li><b>Instrument error:</b> banane mein chhoti kamiyan. Aajkal bahut chhota.</li>
+<li><b>Position (pressure) error:</b> pitot aur static aeroplane ki disturbed hawa mein hote hain. Flaps, gear, ground effect, angle of attack se badalta hai (pitot seedha flow mein nahi dekh raha). Low speed / high angle of attack pe sabse zyada.</li>
+<li><b>Compressibility error:</b> high speed pe pitot mein dabi hui hawa pressure ko ½ ρ V² se zyada kar deti hai, toh ASI <b>zyada padhta hai</b> (over-read).</li>
+</ul>
+<h4>Speed of sound aur Mach number</h4>
+<p>Speed of sound (a) sirf temperature pe depend karti hai (√ absolute temperature ke proportional). Thanda → slow. ISA sea level ≈ 340 m/s (660 kt).</p>
+<div class="eq">Mach number M = TAS ÷ a</div>
+<p>M 0.4 matlab local speed of sound ka 4/10.</p>
+<p><b>Critical Mach number (M<sub>CRIT</sub>):</b> aeroplane ka woh Mach jab us pe kahin bhi (aksar wing ka sabse mota hissa) hawa pehli baar speed of sound tak pahunche.</p>
+<h4>V speeds</h4>
+<p>V<sub>S</sub>, V<sub>1</sub>, V<sub>R</sub>, V<sub>2</sub>, V<sub>MC</sub> waghera <b>CAS</b> hain (low speeds). V<sub>MO</sub> (maximum operating speed) <b>EAS</b> hai (high speed). Sab pilot ko Flight Manual mein <b>IAS</b> ki tarah diye jaate hain.</p>
+</div>
+
+<div class="topic" id="ch2-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>q = ½ ρ V². Density badli toh q badla.</li>
+<li>Density ghatti hai jab pressure ghate, temperature badhe, ya humidity badhe.</li>
+<li>Garam, ooncha, humid airfield → same IAS ke liye <b>zyada TAS</b> → lamba take-off run.</li>
+<li>Constant IAS = constant dynamic pressure. Constant IAS udao toh density ka change apne aap handle ho jaata hai.</li>
+<li>Climb → density giri → same IAS ke liye TAS badhani padegi.</li>
+<li>TAS hi asli speed hai. ASI ek pressure gauge hai.</li>
+<li>V speeds CAS hain (V<sub>MO</sub> EAS hai), lekin padhte IAS mein ho.</li>
+</ul></div>
+</div>
+</section>

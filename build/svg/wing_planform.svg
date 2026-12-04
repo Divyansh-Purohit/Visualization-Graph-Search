@@ -1,0 +1,11 @@
+<svg viewBox="0 0 560 230" width="560" xmlns="http://www.w3.org/2000/svg">
+  <path d="M280,40 L520,95 L520,130 L280,170 Z" class="fl sk"/>
+  <path d="M280,40 L40,95 L40,130 L280,170 Z" class="fl sk"/>
+  <line x1="280" y1="30" x2="280" y2="185" class="sk thin dash sgr"/>
+  <line x1="40" y1="205" x2="520" y2="205" class="sk thin" marker-start="url(#aK)" marker-end="url(#aK)"/><text x="245" y="222" class="t" font-size="12">span (b)</text>
+  <line x1="300" y1="40" x2="300" y2="170" class="sk sr thin" marker-start="url(#aR)" marker-end="url(#aR)"/><text x="306" y="110" class="tr" font-size="12">root chord C<tspan font-size="9">R</tspan></text>
+  <line x1="530" y1="95" x2="530" y2="130" class="sk sb thin" marker-start="url(#aB)" marker-end="url(#aB)"/><text x="470" y="85" class="tb" font-size="12">tip chord C<tspan font-size="9">T</tspan></text>
+  <text x="60" y="25" class="t" font-size="12">Aspect ratio = b² ÷ S (long thin wing = high AR)</text>
+  <text x="330" y="25" class="t" font-size="12">Taper ratio = C<tspan font-size="9">T</tspan> ÷ C<tspan font-size="9">R</tspan></text>
+  <text x="70" y="160" class="t" font-size="12">Wing area S</text>
+</svg>

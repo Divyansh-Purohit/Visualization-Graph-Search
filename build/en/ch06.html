@@ -1,0 +1,154 @@
+<section class="chapter" id="ch6">
+<h2>Drag</h2>
+<p class="intro">Drag is the force that holds the aeroplane back. This chapter explains the two big families of drag (parasite and induced), how each changes with speed, and the very important total drag curve.</p>
+
+<div class="topic" id="ch6-types"><h3>Types of drag</h3>
+<p>Drag acts parallel to the relative airflow, opposite to the flight path. Every part of the aeroplane in the airflow adds to it.</p>
+<!--svg:drag_tree|The family tree of drag-->
+<ul>
+<li><b>Parasite drag</b>: has nothing to do with making lift. Made of <b>skin friction</b>, <b>form (pressure) drag</b> and <b>interference drag</b>. (Skin friction + form drag = <b>profile drag</b>.)</li>
+<li><b>Induced drag</b>: the by-product of making lift.</li>
+</ul>
+<p>If the aeroplane flew at the zero-lift angle, only parasite drag would exist.</p>
+</div>
+
+<div class="topic" id="ch6-friction"><h3>Skin friction and the boundary layer</h3>
+<p>Air touching the skin gets dragged along at the aeroplane's speed. The next layer is dragged a little less, and so on. This thin layer, from the skin out to where the air is not affected, is the <b>boundary layer</b> (about 2 mm thick at the leading edge, about 20 mm at the trailing edge).</p>
+<p>The boundary layer decides C<sub>L MAX</sub>, how the stall happens, form drag, and some high-speed behaviour.</p>
+<!--svg:boundary_layer|Laminar → transition → turbulent → separation-->
+<table>
+<tr><th></th><th>Laminar boundary layer</th><th>Turbulent boundary layer</th></tr>
+<tr><td>Where</td><td>Front of the surface</td><td>Behind the transition point</td></tr>
+<tr><td>Skin friction</td><td><b>Low</b></td><td><b>Higher</b></td></tr>
+<tr><td>Energy</td><td>Low</td><td><b>Higher</b> (resists separation better)</td></tr>
+</table>
+<p>The point where laminar changes to turbulent is the <b>transition point</b>. If it moves forward, more of the surface is turbulent → more skin friction. It moves forward because of:</p>
+<ul>
+<li><b>Surface roughness:</b> the laminar layer is very sensitive. Any roughness near the front makes it turbulent from that point, spreading out backwards in a fan shape.</li>
+<li><b>Adverse pressure gradient:</b> laminar flow cannot survive rising pressure. On an aerofoil, transition is usually near the <b>point of maximum thickness</b>.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-form"><h3>Form (pressure) drag and separation</h3>
+<p>Form drag happens when pressure at the front of a body is higher than at the back.</p>
+<p>As air travels back along the surface, friction keeps taking energy from the boundary layer. Behind the thickest point, the pressure is rising (adverse gradient), which takes even more energy. If the boundary layer runs out of energy, its lowest part stops and even flows backwards. The flow <b>separates</b> from the surface. Behind the separation point the pressure is low, so the body is "sucked" backwards: <b>form drag</b>.</p>
+<p>Energy loss and separation get worse when:</p>
+<ul>
+<li><b>Angle of attack increases:</b> transition and separation move forward. Eventually separation is so far forward that the wing cannot make enough lift: <b>stall</b>.</li>
+<li><b>A shock wave forms</b> on top (at high speed): the pressure jump through it can cause separation right behind it (Chapter 13).</li>
+</ul>
+<div class="box key"><b>Laminar vs turbulent</b><b>Turbulent</b> boundary layer: <b>resists separation better</b>. <b>Laminar</b> boundary layer: <b>less drag</b>.</div>
+<h4>Streamlining</h4>
+<p>To reduce form drag, keep the flow attached as far back as possible. Streamlining makes a body longer compared to its depth, so the surfaces curve gently and the adverse gradient is weaker. The best <b>fineness ratio</b> (length : depth) is about <b>3 : 1</b>. Adding fairings and fillets is also called streamlining.</p>
+</div>
+
+<div class="topic" id="ch6-interference"><h3>Interference drag and parasite drag factors</h3>
+<p>A whole aeroplane has more parasite drag than its parts added up. The extra comes from boundary layers <b>interfering</b> at joints (wing/fuselage, wing/engine pod). <b>Fillets</b> reduce it.</p>
+<div class="eq">D<sub>P</sub> = ½ ρ V² C<sub>Dp</sub> S</div>
+<table>
+<tr><th>Factor</th><th>Effect on parasite drag</th></tr>
+<tr><td><b>IAS</b></td><td>Goes with <b>IAS²</b>. Double IAS → <b>4×</b> parasite drag. Half IAS → ¼.</td></tr>
+<tr><td><b>Configuration</b></td><td>Flaps, gear, speed brakes, spoilers increase the "parasite area". Gear + flaps can add about 80%.</td></tr>
+<tr><td><b>Contamination</b></td><td>Ice, frost, snow, mud, slush increase C<sub>Dp</sub> (and, with bad ice, the area too).</td></tr>
+<tr><td><b>Altitude (at constant IAS)</b></td><td>No change (same dynamic pressure).</td></tr>
+</table>
+<p>Near the stall, parasite drag may be only about 25% of total drag. At maximum level speed it is nearly 100%. That is why fast aeroplanes must be very "clean".</p>
+</div>
+
+<div class="topic" id="ch6-induced"><h3>Induced drag</h3>
+<p>Induced drag is the unwanted by-product of lift. Tip vortices increase the upwash and downwash, which tilts the lift backwards. The backward part is induced drag (see Chapter 5).</p>
+<ul>
+<li>Lower IAS → higher angle of attack → stronger vortices → more induced drag.</li>
+</ul>
+<h4>What changes induced drag</h4>
+<table>
+<tr><th>Factor</th><th>Effect</th></tr>
+<tr><td><b>Lift needed (weight, load factor)</b></td><td>More lift → more induced drag. It grows with <b>lift²</b>. Heavier aircraft and turns (lift &gt; weight) mean more induced drag.</td></tr>
+<tr><td><b>Speed</b></td><td>Faster → less induced drag. It goes with <b>1/IAS²</b>.</td></tr>
+<tr><td><b>Aspect ratio</b></td><td>Higher AR → tip vortices affect less of the span → <b>less induced drag</b>.</td></tr>
+</table>
+<div class="eq">C<sub>Di</sub> ∝ C<sub>L</sub>² ÷ AR</div>
+<h4>Why induced drag falls when you speed up</h4>
+<p>If speed doubles (80 → 160 kt): dynamic pressure × 4 → C<sub>L</sub> must be ¼ → C<sub>Di</sub> = (¼)² = <b>1/16</b> → induced drag = 4 × 1/16 = <b>¼</b>.</p>
+<p>If speed halves: C<sub>L</sub> × 4 → C<sub>Di</sub> × 16 → induced drag <b>× 4</b>.</p>
+<div class="widget" data-w="aspect"></div>
+<h4>Effect of aspect ratio on the curves</h4>
+<p>A higher AR wing reaches a given C<sub>L</sub> at a <b>smaller angle of attack</b> (steeper lift curve) and has a lower C<sub>D</sub> at any C<sub>L</sub>. Pitching moment behaviour stays about the same. But very high AR gives:</p>
+<ul>
+<li><b>Big wing bending moments</b> (helped by carrying fuel in the wings and hanging engines under them).</li>
+<li><b>Slower roll rate</b>, especially at low speed: the down-going wing meets the air at a higher effective angle, which resists the roll (<b>aerodynamic damping</b>). Longer wings = faster tip movement = more damping.</li>
+<li><b>Less ground clearance</b> when banked on take-off and landing.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-reduce"><h3>Ways to reduce induced drag</h3>
+<p>At low speed, induced drag is <b>more than half</b> of the total. Since AR has practical limits, designers weaken the tip vortices in other ways:</p>
+<ul>
+<li><b>Wing end plates:</b> act like a bigger AR without the bending loads, but add parasite drag (may not help at high speed).</li>
+<li><b>Tip tanks:</b> similar effect, and also reduce wing-root bending.</li>
+<li><b>Winglets:</b> small upright wings at the tip, angled to the swirling flow so they make a small <b>forward</b> force. They also block the air leaking round the tip, and their own small vortex weakens the main one.</li>
+<li><b>Wing tip shape:</b> turned-up or turned-down tips.</li>
+<li>Also: tapered wings with <b>twist (washout)</b> and changing camber along the span.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-total"><h3>Total drag curve and V<sub>MD</sub></h3>
+<div class="eq">Total drag = Parasite drag + Induced drag</div>
+<ul>
+<li>Parasite drag <b>rises</b> with speed (∝ IAS²).</li>
+<li>Induced drag <b>falls</b> with speed (∝ 1/IAS²).</li>
+<li>Total drag is <b>lowest where they are equal</b>. That IAS is <b>V<sub>MD</sub></b> (minimum drag speed), flown at the L/D<sub>MAX</sub> angle (about 4°).</li>
+</ul>
+<div class="widget" data-w="drag"></div>
+<p>V<sub>MD</sub> is a key reference for range, endurance, climb, glide, manoeuvre, take-off and landing performance.</p>
+<p>Part of the parasite drag actually grows with lift too, but that part is counted together with induced drag. Total C<sub>D</sub> = C<sub>Dp min</sub> + C<sub>Di</sub>.</p>
+<h4>The drag polar</h4>
+<!--svg:polar|C<sub>L</sub> against C<sub>D</sub>. The tangent from the origin touches at L/D<sub>MAX</sub>-->
+<p>Another common way to show L/D: plot C<sub>L</sub> against C<sub>D</sub>. A straight line from the origin that just touches the curve marks <b>L/D<sub>MAX</sub></b>.</p>
+<h4>What moves the curve</h4>
+<table>
+<tr><th>Change</th><th>Total drag</th><th>V<sub>MD</sub></th></tr>
+<tr><td>Lower weight (fuel burnt)</td><td>Less (less induced)</td><td><b>Lower</b></td></tr>
+<tr><td>Higher weight or higher load factor</td><td>More (more induced)</td><td><b>Higher</b></td></tr>
+<tr><td>Gear / flaps / speed brakes out</td><td>More (more parasite)</td><td><b>Lower</b></td></tr>
+<tr><td>Higher altitude at constant IAS</td><td>Same</td><td>Same IAS (higher TAS)</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch6-speedstab"><h3>Speed stability</h3>
+<p>In steady flight, thrust = drag, so "drag" and "<b>thrust required</b>" mean the same thing. With the throttle fixed (fixed "<b>thrust available</b>"), what happens after a small speed change?</p>
+<ul>
+<li><b>Faster than V<sub>MD</sub> (front side):</b> speed up a bit → drag rises → thrust deficit → slows back. Slow down a bit → drag falls → extra thrust → speeds back up. <b>Speed stable.</b></li>
+<li><b>Slower than V<sub>MD</sub> (back side):</b> slow down a bit → drag <b>rises</b> → slows down even more. Speed up a bit → drag falls → keeps accelerating. <b>Speed unstable.</b></li>
+<li><b>Near V<sub>MD</sub>:</b> neutral, no clear tendency.</li>
+</ul>
+<div class="box warn"><b>On the approach</b>Approach speeds are often near or below V<sub>MD</sub>. Watch the IAS closely, and if the aircraft starts to slow, add a <b>generous</b> amount of thrust straight away.</div>
+<p>Lowering gear or flaps adds parasite drag, which <b>lowers V<sub>MD</sub></b>. That moves the stable region to lower speeds and can improve speed stability on the approach.</p>
+</div>
+
+<div class="topic" id="ch6-power"><h3>Power required</h3>
+<p>Thrust is a force; power is how fast work is done.</p>
+<div class="eq">Power required = Drag × TAS</div>
+<ul>
+<li>Climbing at constant IAS: drag stays the same but TAS rises → <b>power required rises</b>.</li>
+<li>The speed for <b>minimum power required</b> is <b>V<sub>MP</sub></b>. It is an IAS and is <b>slower than V<sub>MD</sub></b>.</li>
+<li>Link "power" with "<b>rate</b>": the minimum <b>rate</b> of descent in a glide is at V<sub>MP</sub>.</li>
+<li>At altitude, power required goes up (higher TAS), but V<sub>MP</sub> stays slower than V<sub>MD</sub>. The best TAS-to-power ratio is at V<sub>MD</sub> (≈ 1.32 V<sub>MP</sub>).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Parasite = skin friction + form + interference. Varies with <b>IAS²</b>.</li>
+<li>Designers reduce parasite drag by streamlining, filleting and laminar-flow wings. Crews keep the wing free of ice, snow, mud, slush.</li>
+<li>Induced drag: higher C<sub>L</sub> (lower IAS) → stronger vortices → more downwash → lift tilts back further. Varies with <b>1/IAS²</b>.</li>
+<li>Halve speed → C<sub>Di</sub> × 16, D<sub>i</sub> × 4. Double speed → C<sub>Di</sub> ÷ 16, D<sub>i</sub> ÷ 4.</li>
+<li>Reduce induced drag: high AR, taper, twist, end plates, tip tanks, winglets, tip shapes.</li>
+<li>Total drag is minimum when parasite = induced, at <b>V<sub>MD</sub></b>. Low IAS: induced dominates. High IAS: parasite dominates.</li>
+<li>Less weight → lower V<sub>MD</sub>. Gear/flaps → more drag, lower V<sub>MD</sub>. Constant IAS: altitude doesn't change drag.</li>
+<li>Above V<sub>MD</sub>: speed stable. At or below V<sub>MD</sub>: usually speed unstable.</li>
+<li>V<sub>MP</sub> is slower than V<sub>MD</sub>.</li>
+</ul></div>
+</div>
+</section>

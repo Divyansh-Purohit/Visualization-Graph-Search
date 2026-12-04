@@ -1,0 +1,12 @@
+<svg viewBox="0 0 560 240" width="560" xmlns="http://www.w3.org/2000/svg">
+  <line x1="20" y1="170" x2="250" y2="170" class="sk sb thick" marker-end="url(#aB)"/><text x="20" y="160" class="tb" font-size="12">relative airflow</text>
+  <line x1="20" y1="170" x2="250" y2="200" class="sk so thick dash" marker-end="url(#aO)"/><text x="30" y="225" class="to" font-size="12">effective airflow (bent down by vortices)</text>
+  <line x1="300" y1="170" x2="300" y2="30" class="sk sgr thick dash" marker-end="url(#aK)"/><text x="306" y="40" class="tm" font-size="11">lift with no vortices</text>
+  <line x1="300" y1="170" x2="282" y2="33" class="sk sg thick" marker-end="url(#aG)"/><text x="180" y="50" class="tg" font-size="12">actual lift (tilted back)</text>
+  <line x1="300" y1="170" x2="282" y2="170" class="sk sr thick" marker-end="url(#aR)"/>
+  <line x1="282" y1="33" x2="282" y2="170" class="sk sr thin dash"/>
+  <text x="320" y="190" class="tr" font-size="12">backward part = INDUCED DRAG</text>
+  <text x="330" y="120" class="t" font-size="12">Effective angle of attack is smaller,</text>
+  <text x="330" y="138" class="t" font-size="12">so the wing must fly at a higher</text>
+  <text x="330" y="156" class="t" font-size="12">angle to get the same lift.</text>
+</svg>

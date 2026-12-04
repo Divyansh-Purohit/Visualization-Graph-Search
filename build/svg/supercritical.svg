@@ -1,0 +1,7 @@
+<svg viewBox="0 0 520 160" width="520" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <path d="M20,60 C40,30 120,28 230,55 C220,62 120,72 20,60 Z" class="fl sk"/>
+  <text x="70" y="100" class="tm">conventional: rounded top,</text><text x="70" y="114" class="tm">big local acceleration</text>
+  <path d="M280,62 C282,34 330,32 500,40 L500,48 C440,52 420,70 380,74 C330,78 285,76 280,62 Z" class="fl sk"/>
+  <text x="290" y="28" class="tb">flat top</text><text x="270" y="100" class="tb">blunt nose, thick</text><text x="410" y="100" class="tb">S-shaped camber,</text><text x="410" y="114" class="tb">thick trailing edge</text>
+  <text x="270" y="140" class="tg">shock forms later and is weaker</text>
+</svg>

@@ -1,0 +1,209 @@
+<section class="chapter" id="ch7">
+<h2>Stalling</h2>
+<p class="intro">Stall kya hai, recover kaise karein, warning kaise milti hai, wing ki shape stall ko kaise badalti hai, stall speed kya badalta hai, spins, aur special stalls.</p>
+
+<div class="topic" id="ch7-cause"><h3>Stall kyun hota hai</h3>
+<p>Stall matlab height khona aur shayad control bhi, isliye pilot ko ise jaldi aur saaf pehchaanna chahiye.</p>
+<p>Angle of attack badhne se C<sub>L</sub> badhta hai, <b>critical (stalling) angle</b> (~<b>16°</b>) pe <b>C<sub>L MAX</sub></b> tak. Uske upar hawa curved top surface ko follow nahi kar paati; <b>separate</b> ho jaati hai. C<sub>L</sub> girta hai aur drag tezi se badhta hai.</p>
+<!--svg:stall_progress|α badhne pe separation point trailing edge se aage khiskta hai-->
+<p>Separation tab hota hai jab boundary layer mein energy kam ho, ya adverse pressure gradient bahut steep ho. Bada angle of attack gradient ko steep karta hai.</p>
+<div class="box key"><b>Sabse important rule</b>Stall <b>critical angle of attack</b> cross karne se hota hai, kam speed se nahi. <b>Kisi bhi airspeed</b> aur <b>kisi bhi attitude</b> pe stall ho sakta hai.</div>
+<div class="widget" data-w="aoa"></div>
+</div>
+
+<div class="topic" id="ch7-recovery"><h3>Stall recovery aur stall ke paas controls</h3>
+<ol>
+<li><b>Angle of attack kam karo.</b> Back pressure chhodo ya stick smoothly aage karo. (Bahut zyada aage = negative load, recovery slow.) Jets pe nose horizon ya thoda neeche.</li>
+<li><b>Maximum allowed power</b> do, height loss kam karne ke liye.</li>
+<li><b>Wing drop roko.</b> Straight wing: <b>rudder</b>. Swept wing: <b>ailerons</b> aur thoda smooth coordinated rudder (bade jet ka rudder bahut powerful hai).</li>
+<li>Speed badhne do, phir <b>moderate</b> back pressure se height wapas lo. Zyada kheencha toh <b>secondary stall</b> ya structure pe overstress.</li>
+</ol>
+<h4>Stall ke paas ailerons risky kyun</h4>
+<p>Aileron neeche karne se us wing ka angle of attack badhta hai. Stall ke paas wing gire aur aileron se uthao, toh woh critical angle ke <b>paar</b> ja sakti hai: poori stall hokar aur tezi se girti hai. Straight wings pe rudder se thoda yaw karo taaki girti wing tez ho.</p>
+<p>Low speed pe dynamic pressure kam, toh controls <b>"mushy"</b> lagte hain aur zyada movement chahiye.</p>
+</div>
+
+<div class="topic" id="ch7-recognition"><h3>Stall recognition aur stall speed (V<sub>SR</sub>)</h3>
+<p>Stall ke pehle signs: <b>mushy controls</b>, <b>stall warning</b>, <b>buffet</b>.</p>
+<p>Aircraft "stalled" maana jaata hai jab inmein se ek ya zyada ho:</p>
+<ol><li><b>nose-down pitch</b> jo aasaani se ruke nahi,</li><li><b>tez buffeting</b>,</li><li>stick <b>aft stop</b> pe aur pitch aur nahi badhta.</li></ol>
+<p>Take-off aur landing ke liye slow speeds chahiye, lekin stall se safe margin ke saath. Stall speeds test flights mein nikaali jaati hain:</p>
+<ul>
+<li>Chhote aircraft (CS-23): V<sub>S0</sub> aur V<sub>S1</sub>.</li>
+<li>Bade aircraft (CS-25): <b>reference stall speed V<sub>SR</sub></b>, ek CAS, 1g stall speed se kam nahi. <b>Stick pusher</b> ho toh V<sub>SR</sub> pusher speed se kam se kam <b>2 kt ya 2%</b> upar.</li>
+<li>Zero thrust, sabse kharab (sabse zyada V<sub>SR</sub>) CG, 1 kt per second se zyada tez slow nahi.</li>
+</ul>
+<div class="box tip"><b>Jaanne layak</b><b>Density altitude indicated stall speed nahi badalti.</b></div>
+</div>
+
+<div class="topic" id="ch7-warning"><h3>Stall warning</h3>
+<p>Saaf warning chahiye, stall se bachne ke liye kaafi pehle, straight aur turning flight mein, kisi bhi normal flap/gear setting mein.</p>
+<ul>
+<li>Natural buffet se ya device se. Cockpit mein <b>sirf light</b> <b>kaafi nahi</b>.</li>
+<li>Warning stall se kam se kam <b>5 kt ya 5%</b> CAS upar shuru ho (aur V<sub>SR</sub> se kam se kam 3 kt ya 3% upar), aur angle of attack kam hone tak chale.</li>
+</ul>
+<!--svg:stall_speeds|Stall wali speeds ka order-->
+<h4>Warning devices</h4>
+<ul>
+<li>Chhote aircraft: <b>buzzer ya horn</b>.</li>
+<li>Bade aircraft: <b>stick shaker</b> (off-centre weight wale chhote motors jo control column hilaate hain) + lights + <b>noisemaker</b> (autopilot pe haath controls pe na ho tab ke liye).</li>
+</ul>
+<p>Sensors (sab <b>angle of attack</b> sense karte hain, toh weight change apne aap handle):</p>
+<ul>
+<li><b>Flapper switch:</b> leading edge pe. α badhne pe stagnation point neeche-peeche khiskta hai; set angle pe flap ko upar dhakel ke switch band karta hai.</li>
+<li><b>Angle of attack vane:</b> fuselage side pe, airflow ke saath line up hota hai.</li>
+<li><b>Angle of attack probe:</b> probe ke slots airflow ka angle sense karte hain.</li>
+</ul>
+<p>Zyaadatar yeh bhi dekhte hain ki α kitni <b>tezi</b> se badh raha hai aur pehle warning dete hain. Heated hote hain, flap setting ke hisaab se adjust, aur dono sides pe (sideslip cancel karne ke liye).</p>
+<h4>Zaroori stall behaviour (EASA)</h4>
+<ul>
+<li>Normal (ulte nahi) aileron aur rudder stall tak kaam karein. Abnormal nose-up pitch nahi. Pull force positive rahe.</li>
+<li>Wings-level stall: recovery mein roll ~<b>20°</b> se zyada nahi.</li>
+<li>Turning stall: slow deceleration pe turn direction mein ~60° (ulti taraf 30°); tez deceleration pe 90° (60°).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch7-section"><h3>Aerofoil ki shape stall ko kaise badalti hai</h3>
+<p>Ek aerofoil hamesha same angle pe stall karta hai. Shape decide karti hai stall <b>gentle</b> hoga ya <b>achanak</b>:</p>
+<table><tr><th>Gentle stall</th><th>Achanak stall (jaise high-speed sections)</th></tr>
+<tr><td>Gol leading edge</td><td>Nukila leading edge</td></tr>
+<tr><td>Mota section</td><td>Patla section</td></tr>
+<tr><td>Max thickness aur camber aage</td><td>Max thickness aur camber peeche</td></tr></table>
+<p>Designers span ke along yeh differences use karke stall jahan chahte hain wahan shuru karwaate hain.</p>
+</div>
+
+<div class="topic" id="ch7-planform"><h3>Planform stall ko kaise badalta hai</h3>
+<div class="widget" data-w="stallpattern"></div>
+<h4>Rectangular wing</h4>
+<p><b>Root pe pehle</b> stall, phir tips ki taraf. Lift CG ke aage khoti hai, toh CP peeche jaata hai aur <b>nose girti hai</b> (khud α kam karta hai). Root ki separated hawa tail pe lagti hai (<b>buffet warning</b>). Ailerons achhi hawa mein rehte hain. Yeh <b>ideal</b> stall hai: aileron control, nose drop, buffet, koi violent wing drop nahi. Lekin bhaari aur kam efficient.</p>
+<h4>Tapered wing</h4>
+<p><b>Tips pe pehle</b> stall: aileron buffet, shayad violent wing drop (spin risk), tail buffet nahi, nose kam girti. Fixes:</p>
+<ul>
+<li><b>Washout</b> (geometric twist): tip pe kam incidence, toh root pehle stall.</li>
+<li>Tip ke paas <b>mote, zyada cambered sections</b> (zyada C<sub>L MAX</sub>).</li>
+<li>Tip ke paas <b>leading edge slots</b>: boundary layer ko energy, ailerons kaam karte rahein.</li>
+<li><b>Stall strips</b>: inboard leading edge pe chhoti triangular strips jo root ko pehle stall karwaati hain (cruise mein koi asar nahi).</li>
+<li><b>Vortex generators</b>: chhote blades ki rows (~2.5 cm oonche) jo bahar ki tez hawa boundary layer mein milaate hain, separation late karte hain.</li>
+</ul>
+<h4>Swept-back wing</h4>
+<p>High speed ke liye. Boundary layer <b>tip ki taraf</b> behti hai, toh tips pehle stall. Tips CG ke peeche hain, toh unki lift khone se CP <b>aage</b> → <b>nose-up</b>. Aur ab lift andar ban rahi hai, toh sabse strong downwash tailplane pe → aur nose-up. Yeh <b>pitch-up</b> hai: bahut khatarnaak, shayad recover na ho.</p>
+<p>Spanwise flow ke fixes:</p>
+<ul>
+<li><b>Wing fences</b>: upar patli fences, aage se peeche.</li>
+<li><b>Vortilons</b>: leading edge ke neeche chhoti fences; unka vortex fence jaisa kaam karta hai. <b>Engine pylons</b> bhi.</li>
+<li><b>Saw-tooth</b> leading edge (airliners pe rare).</li>
+<li>Vortex generators; aur root ko pehle stall karwana (root section, stall strips, andar kam efficient <b>Krueger flaps</b>).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch7-deep"><h3>Super stall (deep stall) aur stick pusher</h3>
+<p>Swept wing tips stall → pitch-up → zyada α → wing ka aur hissa stall → drag badha, lift giri, aircraft nose-high neeche jaata hai → α aur badhta hai.</p>
+<!--svg:deep_stall|Deep stall: oonchi T-tail stalled wing ki dead hawa mein-->
+<p>Wing ki dead hawa <b>oonchi T-tail</b> ko dhak leti hai, elevator nose neeche nahi kar paata. Aircraft <b>deep stall</b> mein phas jaata hai.</p>
+<div class="box key"><b>Main wajah</b>Swept wing + T-tail. Dono mein se <b>swept-back wing main factor</b> hai. Rear-mounted engines sirf wajah hain ki tail upar lagi; khud deep stall nahi karte.</div>
+<p>Jo aircraft deep stall kar sakta hai usmein <b>stick pusher</b> zaroori: stall se pehle column aage dhakelta hai (~<b>80 lb</b>), kyunki shuru hone ke baad insaan bahut slow hai. α kam hone pe chhod deta hai. Fail ho toh "dump" kar sakte ho, phir aksar flight mein reset nahi hota.</p>
+</div>
+
+<div class="topic" id="ch7-factors"><h3>Stall speed kya badalta hai</h3>
+<p>Stall angle ki baat hai, lekin hum ek <b>stall speed</b> (V<sub>SR</sub>) reference ki tarah use karte hain. Normal speeds isse upar set hoti hain (1.05, 1.1, 1.2, 1.3 V<sub>SR</sub>...).</p>
+<div class="eq">V<sub>S1g</sub> = √( L ÷ (½ ρ C<sub>L MAX</sub> S) )</div>
+<p>Jo bhi <b>zyada lift</b> maange ya <b>C<sub>L MAX</sub> kam</b> kare, stall speed badhata hai.</p>
+<div class="widget" data-w="stallspeed"></div>
+<h4>Weight</h4>
+<div class="eq">V<sub>S new</sub> = V<sub>S old</sub> × √(naya weight ÷ purana weight)</div>
+<p>Example: 588,600 N pe 150 kt → 470,880 N pe: 150 × √0.8 = <b>134 kt</b>. Rule of thumb: <b>20% kam weight → ~10% kam stall speed</b>. Weight stall <b>angle</b> nahi badalta.</p>
+<h4>Load factor (turns)</h4>
+<p>Load factor n = lift ÷ weight ("g"). Level turn mein lift jhuki hui hai, toh itni badhni chahiye ki uska upar wala hissa weight ke barabar ho: <b>L = W ÷ cos(bank)</b>.</p>
+<div class="eq">V<sub>S turn</sub> = V<sub>S1g</sub> × √(1 ÷ cos φ) = V<sub>S1g</sub> × √n</div>
+<table><tr><th>Bank</th><th>Extra lift</th><th>Stall speed (V<sub>S1g</sub> = 150 kt)</th></tr>
+<tr><td>25°</td><td>+10%</td><td>158 kt (+5%)</td></tr><tr><td>30°</td><td>+15%</td><td>161 kt (+7%)</td></tr><tr><td>45°</td><td>+41%</td><td>178 kt (+19%)</td></tr><tr><td>60°</td><td>+100%</td><td>212 kt (+41%)</td></tr></table>
+<p>Bank ke saath stall speed tezi se aur tezi se badhti hai. Jets normally max 25° (absolute max 30°), high altitude pe sirf 10–15°. Turning stall speed se V<sub>S1g</sub> nikaalne ke liye √(1/cos φ) se divide karo.</p>
+<h4>High lift devices</h4>
+<p>Flaps aur slats C<sub>L MAX</sub> 100% tak badha sakte hain, stall speed kam. Inka ek hi kaam: <b>chhota take-off aur landing</b>.</p>
+<h4>CG position</h4>
+<p>CG aage → bada nose-down moment → tail ko zyada neeche dhakelna → wing ko zyada lift → <b>zyada stall speed</b>. (Isliye V<sub>SR</sub> sabse kharab, sabse aage wale CG pe naapte hain.)</p>
+<h4>Landing gear</h4>
+<p>Gear neeche = CG ke <b>neeche</b> drag → nose-down moment → zyada tail down-load → zyada lift → <b>zyada stall speed</b>.</p>
+<h4>Engine power</h4>
+<p>V<sub>SR</sub> zero thrust pe naapte hain. Power on ho toh nose-high thrust ka <b>upar wala hissa</b> weight uthaane mein madad karta hai, toh <b>power-on stall speed kam</b>. Propellers wing pe tez hawa bhi phenkte hain (zyada lift). Flare mein achanak power kaatna = heavy landing; ek power burst bacha sakta hai. Jets mein stall angle power-on aur power-off same.</p>
+<h4>Mach number</h4>
+<p>~<b>M 0.4</b> se upar, wing ke aage ki hawa ko kam "warning" milti hai, toh leading edge pe steep angle se aati hai. Separation kam α pe shuru aur <b>C<sub>L MAX</sub> girta hai</b>. Constant EAS pe altitude ke saath Mach badhta hai, toh stall speed neeche constant aur phir <b>~30,000 ft ke upar badhti hai</b>.</p>
+<h4>Contamination</h4>
+<ul>
+<li>Leading edge pe <b>ice</b> shape badalti hai aur surface rough karti hai: C<sub>L MAX</sub> bahut girta hai aur stall speed ~<b>30%</b> badh sakti hai, <b>kam</b> stall angle pe.</li>
+<li>Medium sandpaper jaisa <b>frost</b> lift 30% tak kam (stall speed +10–15%) aur 40% drag badha sakta hai.</li>
+<li><b>Snow</b> surface rough karti hai, ice chhupaati hai, aur taxi ya take-off mein <b>nahi udti</b>.</li>
+</ul>
+<div class="box warn"><b>Thodi si ice bhi zyada hai</b>Commander ko take-off pe aircraft saaf ensure karna hai. De-/anti-icing fluid ka <b>holdover time</b> pata ho; take-off se pehle khatam ho jaaye toh dobara treat karo.</div>
+<h4>Heavy rain</h4>
+<p>1–2% weight badhti hai, surface rough aur distort (C<sub>L MAX</sub> kam, stall speed zyada), drag badhta hai (light 5%, moderate 20%, heavy 30% tak), aur baarish ki maar aircraft ko slow karke neeche dhakelti hai, windshear jaisa.</p>
+</div>
+
+<div class="topic" id="ch7-icing"><h3>Icing-induced stalls aur tailplane stall</h3>
+<ul>
+<li>Icing mein performance girna = chhupi ice ho sakti hai. Aircraft normal stall speed se ~<b>30% upar</b> stall kar sakta hai.</li>
+<li>Stall itna gentle ki pata hi na chale, aur <b>stall warning shayad na baje</b> (α trigger angle se neeche). Buffet madad kar sakta hai.</li>
+<li>Pehla sign <b>roll problem</b> ho sakta hai: badhta roll oscillation ya achanak wing drop, phir high sink rate.</li>
+<li>Action: turant <b>angle of attack kam karo</b>, de-icing on (anti-icing pehle se on hona chahiye), icing se nikalne ka socho.</li>
+</ul>
+<h4>Tailplane (stabilizer) stall</h4>
+<p>Tail patli hai, toh pehle ice lagti hai. Woh aksar negative angle pe kaam karti hai, neeche dhakelti hai. Stall ho toh down-force gaya aur <b>nose girti hai</b>. <b>Flaps neeche</b> karne se downwash aur tail ka negative angle badhta hai, yeh trigger ho sakta hai. Recovery: <b>flaps wapas upar</b>.</p>
+<h4>Canards</h4>
+<p>Normal layout: wing tail se pehle stall, control aur stability bachi rehti hai. Canard: wing pehle stall = stability gayi; foreplane pehle stall = control gaya aur max C<sub>L</sub> kam.</p>
+</div>
+
+<div class="topic" id="ch7-spin"><h3>Spinning</h3>
+<p>Spin = <b>autorotation wala bigda hua stall</b>: vertical axis ke around steep spiral descent, dono wings stall angle ke paar (lekin barabar nahi), tezi se ghoomta hua. Spiral aksar aadhe wingspan se tight.</p>
+<h4>Kyun hota hai</h4>
+<p>Ek wing doosri se zyada stall. Woh girti hai; hawa neeche se aati hai, toh uska angle of attack <b>aur bada</b> (aur stalled). Uthti wing ka angle chhota (kam stalled). Aircraft neeche wali wing ki taraf yaw karta hai, oonchi wing tez hoti hai. Yeh khud chalta rehta hai.</p>
+<p>Aam wajah: <b>crossed controls</b> ke saath critical angle cross karna (aileron ke hisaab se galat rudder), aksar distraction mein. Twin pe engine failure, ya uneven fuel load bhi.</p>
+<h4>Phases</h4>
+<ol><li><b>Incipient:</b> stall se fully developed hone tak.</li><li><b>Fully developed:</b> rotation, speed aur descent rate steady.</li><li><b>Recovery:</b> anti-spin forces jeet-ti hain.</li></ol>
+<p>Jitna jaldi ho sake recover karo; incipient spin mein kam height lagti hai.</p>
+<h4>Mass aur CG</h4>
+<ul>
+<li>Bhaari: shuru slow, lekin zyada momentum → lambi recovery.</li>
+<li>Aage CG: zyada stable, zyada stick force, zyada stall speed.</li>
+<li>Peeche CG: stall aasaan, <b>flat spin</b>. Aft limit ke bahar (ya power on chhoda) → <b>flat spin</b>: lagbhag level attitude, bahut tez yaw (400°/s se zyada), tail blank ho sakti hai toh recovery impossible.</li>
+</ul>
+<h4>General recovery (erect spin; hamesha Flight Manual follow karo)</h4>
+<ol>
+<li>Throttle(s) <b>idle</b>.</li>
+<li><b>Ailerons neutral</b>.</li>
+<li><b>Spin ke ulta full rudder</b> (direction ke liye turn coordinator dekho, ball nahi).</li>
+<li>Elevator tezi se lagbhag <b>neutral</b> (kuch types mein full forward).</li>
+<li>Rotation rukne tak hold, phir <b>rudder centre</b> (warna ulti taraf spin ho sakta hai).</li>
+<li>Dive se aaraam se niklo, speed limits dekho, phir power do.</li>
+</ol>
+</div>
+
+<div class="topic" id="ch7-special"><h3>Special stalls</h3>
+<ul>
+<li><b>Crossed-control stall:</b> high α pe aileron ke ulta rudder (ya bahut zyada rudder). Kam warning, ek wing doosri se kaafi pehle stall, violent wing drop. Aileron se mat lado; <b>ball beech mein</b> rakho.</li>
+<li><b>Accelerated stall:</b> 1g se zyada pe (steep turns, tez pull-out). Zyada speed pe hota hai, aksar zyada violent aur unexpected.</li>
+<li><b>Secondary stall:</b> recovery ke dauran, agar α kaafi kam nahi kiya ya jaldi upar kheencha.</li>
+</ul>
+<h4>Bade aircraft ki training</h4>
+<p>Sirf stall ka approach (stick shaker) practice hota hai. Shaker pe: nose horizon ya thoda neeche, max recommended power, wing drop roko (jets pe roll control; propeller aircraft pe rudder aur aileron), gear up, take-off flap.</p>
+<h4>Single-engine propeller aircraft</h4>
+<p>Power-on stalls mein propeller ke strong turning effects (Chapter 16). Rudder aur aileron se coordinated raho; koi bhi yaw spin ban sakta hai. Recovery: stick aage, ailerons neutral, rudder se wing drop roko.</p>
+<h4>Turns</h4>
+<p>Turn mein andar wali wing slow hai; over-banking rokne ke liye ulta aileron pakadte ho, jisse andar wali wing pehle critical angle tak pahunch sakti hai. Slow climbing turn mein bade crossed inputs lag sakte hain: tab stall = violent yaw ya roll.</p>
+<div class="box key"><b>Conclusion</b>Koi bhi stall warning pe: <b>α kam karo</b>, <b>max allowed power</b>, <b>koi bhi yaw roko</b>. Ball beech mein.</div>
+<h4>High speed buffet (shock stall)</h4>
+<p>Cruise karte jets critical Mach number se thoda upar udte hain, wing pe chhoti shock wave ke saath. Overspeed ho toh shock bada; uske peeche pressure jump flow separate karta hai → tez <b>buffet</b> jo structure ko nuksaan kar sakta hai. V<sub>MO</sub>/M<sub>MO</sub> ke thoda upar high-speed warning (clacker, horn) bajti hai. 36,000–42,000 ft pe low-speed aur high-speed buffet ke beech gap sirf <b>15 kt</b> ho sakta hai.</p>
+</div>
+
+<div class="topic" id="ch7-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Stall = critical angle (~16°) ke paar separation. Koi bhi speed, koi bhi attitude. Recover = <b>α kam karo</b>.</li>
+<li>Warning stall se kam se kam 5 kt/5% upar: shaker, horn, buffet. Sensors α naapte hain.</li>
+<li>Rectangular wing: root pehle (ideal). Tapered aur swept: tips pehle → washout, slots, stall strips, VGs, fences, vortilons se fix.</li>
+<li>Swept wing tip stall → pitch-up → T-tail ke saath deep stall possible → stick pusher chahiye.</li>
+<li>Stall speed badhti hai: weight (√), load factor (√n), aage CG, gear down, ice/frost/snow/rain, Mach 0.4 ke upar. Kam hoti hai: flaps/slats, power on.</li>
+<li>Weight, load factor aur density altitude stall angle nahi badalte (ice badalti hai: kam).</li>
+<li>Spin: ek wing zyada stalled + autorotation. Idle, ailerons neutral, ulta rudder, stick neutral.</li>
+</ul></div>
+</div>
+</section>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 560 200" width="560" xmlns="http://www.w3.org/2000/svg" font-size="13">
+  <rect x="210" y="10" width="140" height="34" rx="8" class="fl sk"/><text x="240" y="32" class="t" font-weight="700">TOTAL DRAG</text>
+  <rect x="60" y="75" width="170" height="34" rx="8" class="fl sk so"/><text x="85" y="97" class="to" font-weight="700">PARASITE DRAG</text>
+  <rect x="340" y="75" width="170" height="34" rx="8" class="fl sk sg"/><text x="368" y="97" class="tg" font-weight="700">INDUCED DRAG</text>
+  <text x="352" y="128" class="tm" font-size="11">(caused by making lift)</text>
+  <line x1="280" y1="44" x2="145" y2="75" class="sk thin"/><line x1="280" y1="44" x2="425" y2="75" class="sk thin"/>
+  <rect x="10" y="150" width="100" height="30" rx="6" class="fl sk"/><text x="24" y="170" class="t" font-size="12">Skin friction</text>
+  <rect x="120" y="150" width="90" height="30" rx="6" class="fl sk"/><text x="133" y="170" class="t" font-size="12">Form drag</text>
+  <rect x="220" y="150" width="100" height="30" rx="6" class="fl sk"/><text x="230" y="170" class="t" font-size="12">Interference</text>
+  <line x1="145" y1="109" x2="60" y2="150" class="sk thin"/><line x1="145" y1="109" x2="165" y2="150" class="sk thin"/><line x1="145" y1="109" x2="270" y2="150" class="sk thin"/>
+  <path d="M10,188 L210,188" class="sk sb"/><text x="60" y="200" class="tb" font-size="11">= PROFILE drag</text>
+</svg>

@@ -1,0 +1,254 @@
+<section class="chapter" id="ch10">
+<h2>Stability and Control</h2>
+<p class="intro">Will the aeroplane come back to steady flight by itself after a bump? This chapter covers static and dynamic stability in pitch, yaw and roll, the CG limits, stick forces, Dutch roll, spiral dive, PIO and Mach tuck.</p>
+
+<div class="topic" id="ch10-intro"><h3>What stability means</h3>
+<p><b>Stability</b> is the tendency of an aircraft to return to steady flight, without help from the pilot, after being disturbed. An aircraft needs enough stability to hold steady flight, recover from disturbances and keep pilot workload low, plus good response to the controls.</p>
+<p>The aircraft is in <b>equilibrium (trim)</b> when all forces and all moments add up to zero.</p>
+<h4>Static stability: the first tendency</h4>
+<!--svg:stab_balls|The ball-in-a-bowl picture of static stability-->
+<ul>
+<li><b>Positive</b> static stability: tends to <b>return</b>.</li>
+<li><b>Neutral</b>: neither returns nor moves further away.</li>
+<li><b>Negative</b> (unstable): tends to keep <b>moving away</b>.</li>
+</ul>
+<p>"Static" means we only look at the <b>first</b> tendency, not the motion afterwards. That is <b>dynamic</b> stability.</p>
+</div>
+
+<div class="topic" id="ch10-axes"><h3>The three axes</h3>
+<!--svg:axes3|Reference axes through the CG-->
+<table>
+<tr><th>Axis</th><th>Runs</th><th>Motion</th><th>Stability name</th><th>Positive moment</th></tr>
+<tr><td>Longitudinal</td><td>nose to tail</td><td>Roll (L)</td><td><b>Lateral</b></td><td>right wing down</td></tr>
+<tr><td>Lateral</td><td>wing tip to wing tip</td><td>Pitch (M)</td><td><b>Longitudinal</b></td><td>nose up</td></tr>
+<tr><td>Normal</td><td>"vertical", 90° to longitudinal</td><td>Yaw (N)</td><td><b>Directional</b></td><td>nose right</td></tr>
+</table>
+<div class="box tip"><b>Watch the names</b>Lateral stability is about the <b>longitudinal</b> axis; longitudinal stability is about the <b>lateral</b> axis. Name the stability by the <b>motion</b>, not the axis.</div>
+<p>Pitch can be studied on its own. Roll and yaw are linked (coupled) and are studied together later.</p>
+</div>
+
+<div class="topic" id="ch10-long"><h3>Static longitudinal stability (pitch)</h3>
+<p>The aircraft is stable in pitch if, after a gust or control input changes its angle of attack, it tends to go back to the trimmed α.</p>
+<ul>
+<li><b>Positive</b> is essential: easy to fly, holds trim, stick forces make sense.</li>
+<li><b>Neutral</b> is the lower limit: too responsive, no return to trim. Not normally acceptable.</li>
+<li><b>Negative</b>: diverges, cannot be trimmed, needs illogical control forces. Totally unacceptable.</li>
+</ul>
+<h4>Wing alone vs wing + tail</h4>
+<p>We imagine changes in lift acting at the <b>aerodynamic centre (AC)</b>, at 25% chord, where the (nose-down) pitching moment stays constant with α.</p>
+<ul>
+<li><b>Wing alone is unstable</b>: the AC is <b>ahead</b> of the CG. A gust raises α, extra lift × arm x gives <b>nose-up</b>, which raises α further.</li>
+<li>The <b>tailplane</b> fixes this: the gust also raises the tail's α, extra tail lift × arm y gives <b>nose-down</b>.</li>
+<li>If the tail moment is bigger than the wing moment → the aircraft is <b>stable</b>.</li>
+</ul>
+<p>Moving the CG <b>forward</b> makes the tail arm longer and the wing arm shorter → <b>more stable</b>.</p>
+<h4>Neutral point and static margin</h4>
+<ul>
+<li>Move the CG back and at some point the tail and wing moments become equal: the <b>neutral point (NP)</b>. CG on the NP = neutral stability. The NP is like the AC of the whole aeroplane.</li>
+<li><b>Static margin</b> = distance of the CG <b>ahead</b> of the NP. Bigger margin = more stable.</li>
+<li>The <b>aft CG limit</b> is set some way in front of the NP, to give a minimum static margin.</li>
+</ul>
+<div class="widget" data-w="cgstab"></div>
+<div class="widget" data-w="pitchflick"></div>
+</div>
+
+<div class="topic" id="ch10-trim"><h3>Trim and controllability</h3>
+<p>Trimmed = all moments in pitch, roll and yaw are zero. Trim can be achieved by: pilot effort, <b>trim tabs</b>, a <b>variable incidence tailplane</b>, <b>moving fuel</b> to/from a tail trim tank, or bias of a powered control actuator.</p>
+<p><b>Controllability</b> = how well the aircraft responds to the controls.</p>
+<div class="box key"><b>Stability vs control</b>More stability = less controllability (heavier stick forces). It's the ball in a bowl: a steeper bowl needs more force to hold the ball off-centre.</div>
+<table>
+<tr><th>CG</th><th>Stability</th><th>Controllability</th><th>Stick force</th></tr>
+<tr><td>Forward</td><td>High</td><td>Low</td><td>High</td></tr>
+<tr><td>Aft</td><td>Low</td><td>High</td><td>Low</td></tr>
+</table>
+<ul>
+<li><b>Aft CG limit</b> is set by the <b>minimum stability</b>.</li>
+<li><b>Forward CG limit</b> is set by the <b>minimum controllability</b>.</li>
+</ul>
+<p>CG behind the NP: the pilot would have to push to stop the nose going further up, i.e. the pilot provides the stability. Unacceptable.</p>
+</div>
+
+<div class="topic" id="ch10-graphs"><h3>C<sub>M</sub> vs C<sub>L</sub> graphs and component contributions</h3>
+<div class="eq">M = C<sub>M</sub> · Q · S · MAC</div>
+<p>Plotting the pitching moment coefficient (C<sub>M</sub>) against C<sub>L</sub>:</p>
+<ul>
+<li>Trim is where C<sub>M</sub> = 0.</li>
+<li><b>Negative slope = stable</b>: higher C<sub>L</sub> gives nose-down (back to trim). The steeper, the more stable.</li>
+<li>Zero slope = neutral. Positive slope = unstable.</li>
+<li>Normally the slope doesn't change with C<sub>L</sub>. But with <b>sweepback</b>, strong <b>power effects</b>, or big <b>downwash changes</b> at the tail, stability can fade at high C<sub>L</sub> (low speed) and turn into <b>pitch-up</b>.</li>
+</ul>
+<h4>What each part contributes</h4>
+<table>
+<tr><th>Part</th><th>Effect</th><th>Why</th></tr>
+<tr><td>Wing</td><td>Destabilising (AC ahead of CG)</td><td>Biggest surface, so CG movement mostly changes this. Camber makes <b>no</b> difference to stability.</td></tr>
+<tr><td>Fuselage and nacelles</td><td>Destabilising</td><td>A body at an angle makes a nose-up moment with almost no lift.</td></tr>
+<tr><td><b>Horizontal tail</b></td><td><b>Most stabilising</b></td><td>Long arm; extra tail lift with α gives nose-down.</td></tr>
+</table>
+<p>Tail effectiveness depends on:</p>
+<ul>
+<li><b>Longitudinal dihedral:</b> the tail has <b>less incidence</b> than the wing (e.g. 2° vs 4°). A gust adding 4° takes the wing from 4° to 8° (lift +100%) but the tail from 2° to 6° (lift +200%). The tail's lift changes by a bigger percentage, so it wins over the destabilising parts.</li>
+<li><b>Downwash:</b> when the wing's α rises, downwash rises too, so the tail sees a smaller change (e.g. 10° at the wing, 4° more downwash → only 6° at the tail). Downwash <b>reduces</b> stability. Flaps and propeller slipstream change it.</li>
+<li><b>Dynamic pressure at the tail:</b> usually lower than free stream (wing wake, fuselage boundary layer).</li>
+</ul>
+<h4>Power and flaps</h4>
+<ul>
+<li>Thrust line <b>below</b> the CG: more thrust → nose-up → destabilising.</li>
+<li>Propeller ahead of the CG: makes a sideways (normal) force that grows with α → destabilising. Worst at high power, low speed.</li>
+<li>Slipstream: lets the wing fly at lower α (less tail contribution), changes tail downwash (destabilising) but can raise tail dynamic pressure (stabilising). Jet exhaust has a similar but smaller effect.</li>
+<li><b>Overall:</b> stability is <b>lowest at high power, high C<sub>L</sub>, low speed</b>. Propeller aircraft are affected more than jets.</li>
+<li><b>Flaps</b> usually destabilise (more downwash and less dynamic pressure at the tail). So the <b>power approach and go-around</b> are where stability is usually weakest.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch10-stickforce"><h3>Elevator, stick position and stick force stability</h3>
+<ul>
+<li>Holding the elevator at a new angle doesn't change the stability (slope), it only changes the <b>trim C<sub>L</sub></b> (trim speed). Elevator position does not alter the tail's contribution to stability.</li>
+<li>Each elevator position gives one trim C<sub>L</sub>. With an aft CG, a small elevator movement changes trim C<sub>L</sub> a lot: <b>less stability, more control</b>.</li>
+<li><b>Stick position stability:</b> stick back to trim slower, forward to trim faster. Highly desirable.</li>
+</ul>
+<h4>Stick force stability</h4>
+<p>When properly trimmed, you need a <b>push to go faster</b> and a <b>pull to go slower</b>. That gives a stable "feel" for airspeed.</p>
+<ul>
+<li>Trim tab setting adds a force that grows with EAS². Higher trim speeds need less nose-up tab.</li>
+<li>Moving the CG aft <b>flattens</b> the stick force gradient. At the NP it is zero; behind it, reversed (push to go slower!).</li>
+<li>At low speed, high power and aft CG, the airspeed "feel" is weak.</li>
+<li><b>Friction</b> in the controls turns the force line into a band. A wide band can hide weak stick force stability, so good maintenance matters.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch10-manoeuvre"><h3>Manoeuvre stability and stick force per g</h3>
+<p>When the aircraft pitches up, the tail moves down through the air. That makes the tail's angle of attack bigger, which pushes back against the pitching: <b>aerodynamic damping</b>. So the aircraft is a bit <b>more stable when manoeuvring</b> than in steady flight.</p>
+<ul>
+<li>The "neutral point" for manoeuvres, the <b>manoeuvre point</b>, is <b>further aft</b> than the normal NP. If the aircraft is stable at 1g, it's stable in manoeuvres.</li>
+<li>Higher TAS (for the same pitch rate) means a smaller tail α change → less damping. <b>Higher altitude at a constant IAS reduces damping.</b></li>
+</ul>
+<h4>Stick force per g</h4>
+<p>Stick force must <b>increase steadily with g</b>. Not too high (tiring), not too low (easy to overstress). Forward CG → high gradient (the forward CG limit may be set to stop it getting too high). Aft CG → low gradient. Gradient also falls with altitude.</p>
+<div class="box tip"><b>Exam tip</b>When calculating stick force per g, remember you start at 1g: subtract 1 from the g value first. E.g. 2.5g limit with a 75 lb pull → 75 ÷ 1.5 = 50 lb/g.</div>
+<h4>Tailoring control forces (manual controls)</h4>
+<table>
+<tr><th>Device</th><th>What it does</th><th>Airspeed feel</th><th>Manoeuvre (per g) feel</th></tr>
+<tr><td><b>Stick centring spring</b></td><td>Force grows with stick displacement</td><td>Better, mostly at low speed (Q-feel version: at all speeds)</td><td>Better</td></tr>
+<tr><td><b>Down spring</b></td><td>Pre-loaded spring pulls elevator down; adds a constant pull force</td><td><b>Better</b></td><td>Unchanged</td></tr>
+<tr><td><b>Bobweight</b></td><td>Weight in the control system; acts like a down spring at 1g, and gets heavier with g</td><td><b>Better</b></td><td><b>Better</b> (stops over-g)</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch10-longcontrol"><h3>Longitudinal control: what sets the forward CG limit</h3>
+<p>The most demanding controllability cases happen with high stability (forward CG). Three cases:</p>
+<ul>
+<li><b>Manoeuvring:</b> enough elevator to reach C<sub>L MAX</sub> or limit g. E.g. elevator may not reach C<sub>L MAX</sub> with CG ahead of 18% MAC. Hardest in supersonic flight (more stability, weaker controls → all-moving tails).</li>
+<li><b>Take-off:</b> enough elevator to rotate before take-off speed, fighting nose-down moments from main-wheel friction and the CG ahead of the main wheels. Propeller slipstream helps the tail; jets get little help.</li>
+<li><b>Landing:</b> worst with forward CG, full flap, idle power. <b>Ground effect</b> reduces downwash → more stability and nose-down → up to 15° more up-elevator needed. Overusing trim tabs can reduce elevator effectiveness.</li>
+</ul>
+<div class="box key"><b>CG limits</b><b>Forward</b> limit: minimum <b>controllability</b>. <b>Aft</b> limit: minimum <b>stability</b>.</div>
+</div>
+
+<div class="topic" id="ch10-dynamic"><h3>Dynamic stability</h3>
+<p>Dynamic stability is about the <b>motion over time</b>. Positive dynamic stability = the motion gets smaller with time.</p>
+<div class="widget" data-w="dynstab"></div>
+<table>
+<tr><th>Mode</th><th>Static</th><th>Dynamic</th></tr>
+<tr><td>A Subsidence (dead-beat return)</td><td>+</td><td>+</td></tr>
+<tr><td>B Divergence</td><td>−</td><td>−</td></tr>
+<tr><td>C Neutral</td><td>0</td><td>0</td></tr>
+<tr><td>D Damped oscillation</td><td>+</td><td>+</td></tr>
+<tr><td>E Undamped oscillation</td><td>+</td><td>0</td></tr>
+<tr><td>F Divergent oscillation</td><td>+</td><td>−</td></tr>
+</table>
+<p>Damping removes energy. With no damping, oscillations continue (like a car with worn shock absorbers). If energy is added, e.g. a pilot pushing in time with the natural frequency, you get a divergent oscillation: <b>PIO</b>. If natural damping is not enough, artificial damping must be added.</p>
+<div class="box key"><b>Key rule</b>Static stability does <b>not</b> guarantee dynamic stability. But dynamic stability needs static stability: <b>a statically unstable aircraft cannot be dynamically stable</b>.</div>
+<p>Required dynamic stability is often stated as the <b>time to damp to half amplitude</b>.</p>
+</div>
+
+<div class="topic" id="ch10-longdyn"><h3>Longitudinal dynamic modes: phugoid and short period</h3>
+<!--svg:dyn_modes|The two pitch oscillations-->
+<table>
+<tr><th></th><th>Phugoid (long period)</th><th>Short period</th></tr>
+<tr><td>Period</td><td>1–2 minutes</td><td>1–2 seconds or less</td></tr>
+<tr><td>What changes</td><td>Pitch attitude, height, speed (swap of potential and kinetic energy)</td><td><b>Angle of attack (g-load)</b></td></tr>
+<tr><td>What stays constant</td><td>Angle of attack (little g change)</td><td>Speed, height, attitude roughly</td></tr>
+<tr><td>Damping</td><td>Weak, but doesn't matter</td><td>By pitch damping</td></tr>
+<tr><td>Pilot</td><td>Easy to control</td><td>Hard: pilot lag can make it worse (<b>PIO</b>)</td></tr>
+</table>
+<p>The <b>short period</b> is the more important: it can cause damaging g-loads. If it happens, <b>release the controls</b>; the aircraft is designed to damp it. Even trying to hold the controls still can feed it. Large jets have <b>pitch dampers</b>.</p>
+<p>Damping falls at <b>high altitude</b> (high TAS), so dynamic stability is reduced there.</p>
+</div>
+
+<div class="topic" id="ch10-directional"><h3>Directional stability (yaw)</h3>
+<p>"Weathercock" stability: after a yaw/sideslip, the aircraft should yaw its nose back into the relative airflow.</p>
+<ul>
+<li><b>Sideslip angle β</b> = angle between the centre line and the relative airflow. A yaw to the left gives a sideslip to the right. It is the "directional angle of attack".</li>
+<li>Stable if a sideslip from the right creates a yaw to the right (C<sub>n</sub> vs β has a <b>positive</b> slope). Stability is strong at small β, fades at large β, and can become unstable at very large β.</li>
+</ul>
+<h4>Contributions</h4>
+<table>
+<tr><th>Part</th><th>Effect</th></tr>
+<tr><td>Fuselage</td><td><b>Destabilising</b> (its side-force centre is ahead of the CG)</td></tr>
+<tr><td><b>Fin</b></td><td><b>Main source of stability</b>: side force × long arm. More area = more stability (but more drag). Should not stall at expected β (sweep or low AR raise its stall angle). A <b>T-tail</b> acts as an end plate and makes the fin more effective.</td></tr>
+<tr><td>Dorsal / ventral fins</td><td>Very low AR, so weak at small β but <b>don't stall</b>; they take over at large β when the fin stalls. A dorsal fin also lowers the fin's effective AR and greatly increases fuselage stability at large β. Ventral fins may be limited by ground clearance.</td></tr>
+<tr><td>Wing</td><td>Small. Straight wing: negligible. <b>Sweepback: stabilising</b> (the forward wing has more lift and induced drag, yawing the nose back), more so at high C<sub>L</sub>.</td></tr>
+<tr><td>Nacelles on straight wing</td><td>Usually destabilising</td></tr>
+<tr><td>Power</td><td>Destabilising (propeller normal force; <b>spiral slipstream</b> hits the fin from the left with a clockwise propeller). Small for jets.</td></tr>
+<tr><td>CG position</td><td>Negligible effect within the normal limits</td></tr>
+</table>
+<p>Critical conditions: <b>high sideslip, high power at low speed, high angle of attack</b> (fin in the fuselage's thick boundary layer; worst for swept wings) and <b>high Mach number</b>.</p>
+</div>
+
+<div class="topic" id="ch10-lateral"><h3>Lateral stability (roll) and dihedral effect</h3>
+<p>Lateral stability is about rolling moment due to <b>sideslip</b>. When a wing drops, the aircraft slips towards the low wing; a stable aircraft then rolls back towards wings level. (C<sub>l</sub> vs β has a negative slope.)</p>
+<p>It should be positive but <b>light</b>. Too much makes crosswind take-offs/landings hard, causes <b>Dutch roll</b>, and fights roll control with adverse yaw.</p>
+<h4>Contributions ("dihedral effect")</h4>
+<!--svg:dihedral|Geometric dihedral: the wing into the sideslip gets more lift-->
+<ul>
+<li><b>Geometric dihedral</b> (wings angled up): the wing into the sideslip meets the air at a bigger α → more lift → rolls back. Very powerful, so all other effects are called "dihedral effect". Wings angled down = <b>anhedral</b>.</li>
+<li><b>High wing: stabilising</b> (the crossflow round the fuselage raises the into-wind wing's α). <b>Low wing: destabilising</b>. Low wings need noticeable dihedral; high wings often need none. Mid wing ≈ wing alone.</li>
+<li><b>Sweepback: stabilising</b>. The into-wind wing has less effective sweep → more lift. Grows with C<sub>L</sub>, so it's very strong at low speed. Swept wings need less dihedral. (Forward sweep: destabilising.)</li>
+<li><b>Fin:</b> small stabilising effect (side force above the CG). <b>Ventral fin:</b> destabilising (below the CG). That's why dorsal fins are more common.</li>
+<li><b>Partial-span flaps:</b> reduce it (lift moves inboard, shorter arm).</li>
+<li><b>Power</b> (propeller slipstream on inboard wing): reduces it. Worst case: propeller aircraft, power-on approach with flaps.</li>
+</ul>
+<div class="box tip"><b>Design dilemma</b>Sweepback (for speed) adds lots of dihedral effect. A high-mounted swept wing would have far too much, so it is given <b>anhedral</b>.</div>
+</div>
+
+<div class="topic" id="ch10-latdyn"><h3>Dutch roll, spiral divergence and PIO</h3>
+<p>In a sideslip, roll and yaw happen together (coupled). The balance between <b>dihedral effect</b> and <b>directional stability</b> decides what happens.</p>
+<div class="widget" data-w="lateral"></div>
+<h4>Spiral divergence</h4>
+<p>Directional stability <b>much bigger</b> than dihedral effect. The fin turns the nose into the slip, but the weak dihedral effect doesn't level the wings, so a slow spiral develops into a spiral dive. Gentle, easy to correct.</p>
+<h4>Dutch roll</h4>
+<p>Dihedral effect <b>big</b> compared with directional stability. A yaw makes the forward wing rise (more lift); its extra induced drag then yaws the aircraft back the other way, and it repeats. An unpleasant coupled roll-yaw oscillation.</p>
+<ul>
+<li>Fixed by a <b>yaw damper</b> (moves the rudder in proportion to yaw rate).</li>
+<li>If the yaw damper fails, damp with <b>ailerons</b>. Using the rudder causes PIO and the Dutch roll can quickly diverge.</li>
+</ul>
+<p>Dutch roll is objectionable; a slow spiral is tolerable. So designers give <b>strong directional stability</b> and only the <b>minimum dihedral effect</b>; most aircraft have a mild spiral tendency.</p>
+<p>Swept wings: at low C<sub>L</sub> (high speed) the spiral tendency may show; at high C<sub>L</sub> (low speed) the Dutch roll tendency increases.</p>
+<h4>Pilot induced oscillation (PIO)</h4>
+<p>Pilot reaction lag plus control system lag can add energy to an oscillation instead of removing it. Most dangerous with the fast <b>short period</b> pitch mode: loads can get dangerous in a very short time. Cure: <b>release the controls</b> immediately.</p>
+</div>
+
+<div class="topic" id="ch10-mach"><h3>High altitude, high Mach: damping and Mach tuck</h3>
+<ul>
+<li>Damping comes from angle of attack changes as the aircraft rotates. High TAS makes them smaller. Damping ∝ √(relative density): at 40 000 ft it is about <b>half</b> of sea level.</li>
+</ul>
+<h4>Mach tuck</h4>
+<p>Above M<sub>CRIT</sub>, shock waves at the root of a swept wing <b>reduce lift ahead of the CG</b> and <b>reduce downwash at the tail</b>. Both give <b>nose-down</b>. Then: more speed → more nose-down → more speed. Instead of a push force needed to go faster, a <b>pull</b> is needed to stop accelerating: speed instability. Called <b>Mach tuck / high speed tuck / tuck under</b>.</p>
+<p>A <b>Mach trim</b> system (works only at high Mach) fixes this by moving the elevator up, reducing tailplane incidence, or moving fuel aft, by <b>more</b> than just needed to trim. This keeps the correct stick force gradient.</p>
+</div>
+
+<div class="topic" id="ch10-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Static = first tendency; dynamic = motion over time. Statically unstable → can't be dynamically stable.</li>
+<li>Wing alone unstable; tailplane makes the aircraft stable. Forward CG = more stable, heavier controls.</li>
+<li>Neutral point = CG for neutral stability. Static margin = CG ahead of NP. Aft limit: minimum stability. Forward limit: minimum control.</li>
+<li>Stable: C<sub>M</sub>–C<sub>L</sub> slope negative. Weakest stability at high power, high C<sub>L</sub>, low speed, with flaps (go-around).</li>
+<li>Push to go faster, pull to go slower. Bobweight improves both speed and per-g feel; down spring only speed feel.</li>
+<li>Phugoid: slow, height/speed, easy. Short period: fast, α/g, dangerous, release controls.</li>
+<li>Directional: fin main, fuselage destabilising, dorsal fin helps at large β. Lateral: dihedral, high wing, sweepback stabilising; low wing, ventral fin, flaps, power destabilising.</li>
+<li>Strong dihedral effect → Dutch roll (yaw damper; ailerons if it fails). Strong directional stability → spiral divergence (mild, OK).</li>
+<li>Damping halves at 40 000 ft. Mach tuck → Mach trim.</li>
+</ul></div>
+</div>
+</section>

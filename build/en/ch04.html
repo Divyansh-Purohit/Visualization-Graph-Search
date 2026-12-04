@@ -1,0 +1,132 @@
+<section class="chapter" id="ch4">
+<h2>Subsonic Airflow</h2>
+<p class="intro">The names of the parts of a wing section, and what happens to the air around it at different angles of attack and speeds.</p>
+
+<div class="topic" id="ch4-terms"><h3>Aerofoil words</h3>
+<!--svg:aerofoil_terms|The parts of an aerofoil section-->
+<table>
+<tr><th>Word</th><th>Simple meaning</th></tr>
+<tr><td>Aerofoil</td><td>A shape that makes lift efficiently.</td></tr>
+<tr><td>Leading edge (LE) / Trailing edge (TE)</td><td>The front edge / the back edge.</td></tr>
+<tr><td>Chord line</td><td>A <b>straight</b> line from the leading edge to the trailing edge.</td></tr>
+<tr><td>Chord</td><td>The <b>length</b> of that line.</td></tr>
+<tr><td>Mean camber line</td><td>A line halfway between the top and bottom surfaces.</td></tr>
+<tr><td>Camber</td><td>How curved the aerofoil is: the biggest gap between the camber line and the chord line (as a % of chord). Camber line above chord = positive camber. A <b>symmetrical</b> aerofoil has <b>no camber</b> (the two lines are the same).</td></tr>
+<tr><td>Thickness/chord ratio (t/c)</td><td>Maximum thickness as a % of chord. Thickness and where it is have a big effect on the airflow.</td></tr>
+<tr><td>Leading edge radius</td><td>How round the nose is. It strongly affects how the air starts to flow around the wing.</td></tr>
+<tr><td>Angle of incidence</td><td>The fixed angle between the wing root chord and the aircraft's <b>longitudinal axis</b> (built in; the tailplane's may be adjustable).</td></tr>
+</table>
+<div class="widget" data-w="aerofoilparts"></div>
+</div>
+
+<div class="topic" id="ch4-relative"><h3>Relative airflow, angle of attack, lift and drag</h3>
+<!--svg:aoa_forces|Angle of attack is between the chord line and the relative airflow. Lift is at 90° to the airflow, drag is along it.-->
+<h4>Relative airflow has three qualities</h4>
+<ul>
+<li><b>Direction:</b> parallel and opposite to the flight path (the path of the CG). Where the nose points does <b>not</b> matter.</li>
+<li><b>Condition:</b> it is air near the aeroplane but <b>not yet disturbed</b> by it.</li>
+<li><b>Size (magnitude):</b> equal to the TAS.</li>
+</ul>
+<p>Air that does not have all three qualities is called <b>effective airflow</b>.</p>
+<table>
+<tr><th>Word</th><th>Meaning</th></tr>
+<tr><td><b>Angle of attack (α)</b></td><td>The angle between the <b>chord line</b> and the <b>relative airflow</b>. (Angle to the effective airflow = effective angle of attack.)</td></tr>
+<tr><td><b>Lift</b></td><td>The part of the air force at <b>90° to the relative airflow</b>.</td></tr>
+<tr><td><b>Drag</b></td><td>The part of the air force <b>parallel to the relative airflow</b> (opposite to the flight path).</td></tr>
+<tr><td><b>Total reaction</b></td><td>All the air forces on the aerofoil added together. Lift and drag are its two parts.</td></tr>
+<tr><td><b>Centre of pressure (CP)</b></td><td>The point on the chord where the lift can be thought to act.</td></tr>
+</table>
+<div class="box warn"><b>Don't mix them up</b>Angle of <b>attack</b> = chord vs airflow (changes all the time). Angle of <b>incidence</b> = chord vs aircraft body (fixed by the builder).</div>
+</div>
+
+<div class="topic" id="ch4-2d"><h3>Two-dimensional airflow, upwash and downwash</h3>
+<p>It does not matter whether the aeroplane moves through still air or air blows over a still aeroplane (wind tunnel). Only the <b>relative speed</b> counts.</p>
+<ul>
+<li><b>3-D flow</b> is the real flow around a real wing (with air also moving sideways along the span). Covered later.</li>
+<li><b>2-D flow</b> is a simplified idea: an endless wing with the same section everywhere, no sideways flow. Used to learn the basics.</li>
+</ul>
+<p>As air approaches the wing, it bends <b>up</b> towards the low pressure on top: this is <b>upwash</b>. After the wing, it bends <b>down</b>: <b>downwash</b>. Then it returns to its original state.</p>
+<div class="widget" data-w="flowfield"></div>
+</div>
+
+<div class="topic" id="ch4-pressure"><h3>How speed and angle of attack change the pressure</h3>
+<h4>Effect of dynamic pressure (IAS)</h4>
+<p>If the pressure on one side of a body drops more than on the other, there is a pressure difference. At the same angle of attack, <b>more IAS → bigger pressure difference → more lift</b>.</p>
+<h4>Effect of angle of attack</h4>
+<p>At the same IAS, increasing the angle of attack (up to about 16°) also increases the pressure difference and changes its pattern.</p>
+<ul>
+<li>The highest pressure is at the <b>stagnation point</b> near the leading edge, where the air stops (pressure = static + dynamic). As α increases from −4°, the stagnation point moves from the top, around the nose, to the <b>underside</b>.</li>
+<li>Air over the top <b>speeds up a lot around the nose</b>, making a big pressure drop (the "suction peak"). Then it slows down again and pressure recovers near the trailing edge.</li>
+<li>Below about 8°, the air under the wing speeds up only a little (small pressure drop there).</li>
+<li>The high pressure at the front and lower pressure at the back create a backward force: <b>form (pressure) drag</b>.</li>
+</ul>
+<table>
+<tr><th>Angle of attack</th><th>What happens</th></tr>
+<tr><td>About −4°</td><td>Pressure drop above = below. <b>No lift</b> (the "zero-lift angle" of a cambered aerofoil).</td></tr>
+<tr><td>0° to 8°</td><td>Bigger pressure drop on top than underneath. A cambered aerofoil gives some lift even at slightly negative angles.</td></tr>
+<tr><td>0° to 16°</td><td>More α = air on top speeds up more = more lift. The suction peak <b>moves forward</b>. The <b>top surface gives most of the lift</b>.</td></tr>
+<tr><td>Above about 16°</td><td>The air can no longer follow the top surface. It <b>separates</b>, the low pressure on top collapses: the <b>stall</b> (Chapter 7).</td></tr>
+</table>
+<div class="widget" data-w="aoa"></div>
+<div class="box warn"><b>Keep the nose clean</b>Ice, frost, snow, dirt or dents on the front part of the wing can badly disturb the fast-accelerating air there and reduce lift.</div>
+</div>
+
+<div class="topic" id="ch4-gradient"><h3>Pressure gradient</h3>
+<p>A pressure gradient is how quickly pressure changes over a distance.</p>
+<ul>
+<li><b>Favourable gradient:</b> pressure <b>falling</b> in the direction of flow. Air likes this (it is "downhill").</li>
+<li><b>Adverse gradient:</b> pressure <b>rising</b> in the direction of flow, for example from the suction peak to the trailing edge. Air must "climb uphill".</li>
+</ul>
+<p>Higher angle of attack = steeper adverse gradient. Above about 16° it is too steep: the air cannot follow the surface and separates (stall).</p>
+<div class="analogy">Rolling a ball uphill: a gentle slope is fine, but too steep and the ball stops and rolls back. Air in the boundary layer does the same.</div>
+</div>
+
+<div class="topic" id="ch4-cp"><h3>Centre of pressure (CP) and how it moves</h3>
+<p>The whole wing surface makes lift, but we pretend it all acts at one point: the <b>CP</b>. Its position depends on camber and angle of attack.</p>
+<ul>
+<li>As α increases from 0° to about 16°, the suction peak moves forward, so <b>the CP moves forward</b> and lift increases.</li>
+<li>The CP is at its <b>most forward point just before the stall</b> (at C<sub>L MAX</sub>).</li>
+<li>At the stall, lift drops suddenly and the CP generally <b>moves back</b>.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch4-coeff"><h3>Lift and drag coefficients (C<sub>L</sub>, C<sub>D</sub>)</h3>
+<p>A coefficient is a number with no units. It lets us compare all aircraft, whatever their size, weight or speed.</p>
+<div class="eq">C<sub>L</sub> = (Lift ÷ wing area) ÷ dynamic pressure</div>
+<div class="eq">C<sub>D</sub> = (Drag ÷ wing area) ÷ dynamic pressure</div>
+<p>A coefficient:</p>
+<ul>
+<li>does <b>not</b> depend on area, density or speed;</li>
+<li>depends <b>only on the shape</b> of the surface and the <b>angle of attack</b> (because these decide the pressure pattern).</li>
+</ul>
+<div class="analogy">C<sub>L</sub> is like a "lift score" for the wing's shape and angle. Real lift = score × dynamic pressure × area.</div>
+</div>
+
+<div class="topic" id="ch4-ac"><h3>Aerodynamic centre (AC) and pitching moment</h3>
+<!--svg:ac_moment|As lift grows the CP moves towards the AC, so the moment about the AC stays the same-->
+<p>The pressure on the wing also tries to <b>pitch</b> it (rotate nose up or down). There are two ways to describe this:</p>
+<ol>
+<li>Changing lift acting through a <b>moving</b> CP, or more simply</li>
+<li>Changing lift acting through a <b>fixed</b> point: the <b>aerodynamic centre (AC)</b>.</li>
+</ol>
+<p>The AC is the point where <b>all changes in lift happen</b>, and about which the <b>pitching moment stays constant</b> at normal angles of attack.</p>
+<p>Why constant? As α goes up, lift gets bigger, but the CP moves closer to the AC (shorter lever arm). The two effects cancel, so the nose-down moment about the AC stays the same.</p>
+<div class="box key"><b>Where is it?</b>Below M 0.4, the AC is at <b>25% of the chord</b> (the "quarter chord") for <b>any</b> aerofoil. It is used for longitudinal stability (Chapter 10).</div>
+<h4>Symmetrical aerofoils</h4>
+<p>A symmetrical aerofoil at zero α has equal forces top and bottom at the same point. As α increases, the top force grows and the bottom one shrinks, but the <b>CP does not move</b>. So the pitching moment about the AC is <b>zero</b> at normal angles. This is a big advantage of symmetrical aerofoils.</p>
+</div>
+
+<div class="topic" id="ch4-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>The airflow pattern (and so lift and drag) depends on: <b>angle of attack</b>, <b>aerofoil shape</b> (thickness, camber), <b>air density</b> and <b>speed</b>.</li>
+<li>Lift comes from the pressure difference between top and bottom; the <b>top surface gives most of it</b>.</li>
+<li>Anything that spoils the shape of the front top surface (ice, frost, snow, dirt, dents, even water drops) reduces lift.</li>
+<li>More IAS → more lift. More α (0° to 16°) → more lift.</li>
+<li>CP of a cambered aerofoil moves <b>forward</b> as α increases. CP of a symmetrical aerofoil does not move (normal range).</li>
+<li>Pitching moment about the AC is constant in the normal range. AC = 25% chord below M 0.4.</li>
+<li>Stagnation point moves from the top to the bottom of the nose as α increases from −4°. It has the highest pressure.</li>
+<li>Form drag comes from the pressure difference between front and back; more IAS → more form drag.</li>
+</ul></div>
+</div>
+</section>

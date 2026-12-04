@@ -1,0 +1,16 @@
+<svg viewBox="0 0 560 220" width="560" xmlns="http://www.w3.org/2000/svg">
+  <text x="160" y="20" class="tm" font-size="12">Aeroplane seen from behind</text>
+  <line x1="80" y1="110" x2="480" y2="110" class="sk thick"/>
+  <ellipse cx="280" cy="110" rx="22" ry="22" class="fl sk"/>
+  <text x="300" y="70" class="tr" font-size="12">top: LOW pressure</text>
+  <text x="300" y="160" class="tb" font-size="12">bottom: HIGH pressure</text>
+  <path d="M470,125 C510,125 510,80 470,85" class="nf sk sb" marker-end="url(#aB)"/>
+  <path d="M90,125 C50,125 50,80 90,85" class="nf sk sb" marker-end="url(#aB)"/>
+  <circle cx="500" cy="105" r="30" class="nf sk sr dash"/><circle cx="60" cy="105" r="30" class="nf sk sr dash"/>
+  <text x="440" y="195" class="t" font-size="11">right tip: anticlockwise</text>
+  <text x="20" y="195" class="t" font-size="11">left tip: clockwise</text>
+  <line x1="200" y1="125" x2="200" y2="170" class="sk sg" marker-end="url(#aG)"/><line x1="360" y1="125" x2="360" y2="170" class="sk sg" marker-end="url(#aG)"/>
+  <text x="205" y="185" class="tg" font-size="11">downwash behind the wing</text>
+  <line x1="220" y1="95" x2="160" y2="95" class="sk thin" marker-end="url(#aK)"/><line x1="340" y1="95" x2="400" y2="95" class="sk thin" marker-start="url(#aK)" marker-end="none"/>
+  <text x="130" y="40" class="t" font-size="11">air leaks round the tips from high to low pressure</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg viewBox="0 0 520 300" width="520" xmlns="http://www.w3.org/2000/svg">
+  <!-- simple side-view aeroplane -->
+  <path d="M120 150 Q130 132 170 130 L380 130 Q420 132 430 150 Q420 166 380 168 L170 168 Q130 166 120 150 Z" class="fl sk"/>
+  <path d="M175 130 L150 85 L190 85 L225 130 Z" class="fl sk"/>
+  <path d="M240 152 L330 152 L300 188 L260 188 Z" class="fl sk thin"/>
+  <path d="M410 140 L445 140 L450 132 L415 132 Z" class="fl sk thin"/>
+  <circle cx="275" cy="150" r="6" class="fk"/>
+  <text x="286" y="146" class="t" font-size="12">CG</text>
+  <!-- lift -->
+  <line x1="275" y1="140" x2="275" y2="30" class="sk sb thick" marker-end="url(#aB)"/>
+  <text x="285" y="40" class="tb" font-weight="700">LIFT</text>
+  <!-- weight -->
+  <line x1="275" y1="160" x2="275" y2="275" class="sk sr thick" marker-end="url(#aR)"/>
+  <text x="285" y="272" class="tr" font-weight="700">WEIGHT</text>
+  <!-- thrust -->
+  <line x1="435" y1="150" x2="510" y2="150" class="sk sg thick" marker-end="url(#aG)"/>
+  <text x="452" y="180" class="tg" font-weight="700">THRUST</text>
+  <!-- drag -->
+  <line x1="120" y1="150" x2="20" y2="150" class="sk so thick" marker-end="url(#aO)"/>
+  <text x="30" y="180" class="to" font-weight="700">DRAG</text>
+  <text x="380" y="290" class="tm" font-size="12">direction of flight →</text>
+</svg>

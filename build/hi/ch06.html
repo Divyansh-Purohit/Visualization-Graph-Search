@@ -1,0 +1,154 @@
+<section class="chapter" id="ch6">
+<h2>Drag</h2>
+<p class="intro">Drag woh force hai jo aeroplane ko peeche rokta hai. Is chapter mein drag ki do badi families (parasite aur induced), har ek speed ke saath kaise badalta hai, aur bahut important total drag curve.</p>
+
+<div class="topic" id="ch6-types"><h3>Drag ke types</h3>
+<p>Drag relative airflow ke parallel, flight path ke ulta act karta hai. Airflow mein aeroplane ka har part isme jodta hai.</p>
+<!--svg:drag_tree|Drag ka family tree-->
+<ul>
+<li><b>Parasite drag</b>: lift banane se koi lena-dena nahi. Ismein <b>skin friction</b>, <b>form (pressure) drag</b> aur <b>interference drag</b>. (Skin friction + form drag = <b>profile drag</b>.)</li>
+<li><b>Induced drag</b>: lift banane ka side-effect.</li>
+</ul>
+<p>Agar aeroplane zero-lift angle pe ude, toh sirf parasite drag hoga.</p>
+</div>
+
+<div class="topic" id="ch6-friction"><h3>Skin friction aur boundary layer</h3>
+<p>Skin ko chhoone wali hawa aeroplane ki speed se ghaseeti jaati hai. Uske upar wali layer thodi kam, aur aage aise hi. Skin se lekar jahan tak hawa affect hoti hai, us patli layer ko <b>boundary layer</b> kehte hain (leading edge pe ~2 mm, trailing edge pe ~20 mm).</p>
+<p>Boundary layer C<sub>L MAX</sub>, stall kaise hota hai, form drag, aur kuch high-speed behaviour decide karti hai.</p>
+<!--svg:boundary_layer|Laminar → transition → turbulent → separation-->
+<table>
+<tr><th></th><th>Laminar boundary layer</th><th>Turbulent boundary layer</th></tr>
+<tr><td>Kahan</td><td>Surface ke aage</td><td>Transition point ke peeche</td></tr>
+<tr><td>Skin friction</td><td><b>Kam</b></td><td><b>Zyada</b></td></tr>
+<tr><td>Energy</td><td>Kam</td><td><b>Zyada</b> (separation ko better rokti hai)</td></tr>
+</table>
+<p>Jahan laminar turbulent ban jaata hai, woh <b>transition point</b> hai. Yeh aage khiske toh zyada surface turbulent → zyada skin friction. Aage khiskta hai in wajah se:</p>
+<ul>
+<li><b>Surface roughness:</b> laminar layer bahut sensitive hai. Aage koi bhi roughness use wahin se turbulent kar deti hai, jo peeche pankhe ki tarah phailti hai.</li>
+<li><b>Adverse pressure gradient:</b> badhte pressure mein laminar flow tik nahi paata. Aerofoil pe transition aksar <b>maximum thickness</b> ke paas hota hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-form"><h3>Form (pressure) drag aur separation</h3>
+<p>Form drag tab hota hai jab body ke aage pressure peeche se zyada ho.</p>
+<p>Hawa surface pe peeche jaate hue friction boundary layer ki energy leta rehta hai. Sabse mote point ke peeche pressure badh raha hai (adverse gradient), jo aur energy leta hai. Boundary layer ki energy khatam ho jaaye toh uska neeche wala hissa ruk jaata hai, ulta bhi behne lagta hai. Flow surface se <b>separate</b> ho jaata hai. Separation point ke peeche pressure kam, toh body peeche "kheenchi" jaati hai: <b>form drag</b>.</p>
+<p>Energy loss aur separation badhte hain jab:</p>
+<ul>
+<li><b>Angle of attack badhe:</b> transition aur separation aage aate hain. Aakhir mein separation itna aage ki wing kaafi lift nahi bana paata: <b>stall</b>.</li>
+<li>Upar <b>shock wave bane</b> (high speed pe): uske through pressure ka uchhaal theek peeche separation kar sakta hai (Chapter 13).</li>
+</ul>
+<div class="box key"><b>Laminar vs turbulent</b><b>Turbulent</b> boundary layer: <b>separation ko better rokti hai</b>. <b>Laminar</b>: <b>kam drag</b>.</div>
+<h4>Streamlining</h4>
+<p>Form drag kam karne ke liye flow ko jitna peeche tak ho sake chipkaye rakho. Streamlining body ko uski motaai ke hisaab se lamba banati hai, surfaces halke mudte hain aur adverse gradient kamzor hota hai. Best <b>fineness ratio</b> (lambai : motaai) lagbhag <b>3 : 1</b>. Fairings aur fillets lagana bhi streamlining hai.</p>
+</div>
+
+<div class="topic" id="ch6-interference"><h3>Interference drag aur parasite drag ke factors</h3>
+<p>Poore aeroplane ka parasite drag uske parts ke total se zyada hota hai. Extra drag jodon pe boundary layers ke <b>interfere</b> karne se aata hai (wing/fuselage, wing/engine pod). <b>Fillets</b> isse kam karte hain.</p>
+<div class="eq">D<sub>P</sub> = ½ ρ V² C<sub>Dp</sub> S</div>
+<table>
+<tr><th>Factor</th><th>Parasite drag pe asar</th></tr>
+<tr><td><b>IAS</b></td><td><b>IAS²</b> ke saath. IAS double → <b>4×</b> parasite drag. IAS aadha → ¼.</td></tr>
+<tr><td><b>Configuration</b></td><td>Flaps, gear, speed brakes, spoilers "parasite area" badhate hain. Gear + flaps ~80% tak jod sakte hain.</td></tr>
+<tr><td><b>Contamination</b></td><td>Ice, frost, snow, mud, slush C<sub>Dp</sub> badhate hain (aur kharab ice mein area bhi).</td></tr>
+<tr><td><b>Altitude (constant IAS pe)</b></td><td>Koi badlaav nahi (same dynamic pressure).</td></tr>
+</table>
+<p>Stall ke paas parasite drag total ka sirf ~25% ho sakta hai. Maximum level speed pe lagbhag 100%. Isliye tez aeroplanes bahut "clean" hone chahiye.</p>
+</div>
+
+<div class="topic" id="ch6-induced"><h3>Induced drag</h3>
+<p>Induced drag lift ka anchaaha side-effect hai. Tip vortices upwash aur downwash badhate hain, jo lift ko peeche jhukaate hain. Peeche wala hissa induced drag hai (Chapter 5 dekho).</p>
+<ul>
+<li>Kam IAS → zyada angle of attack → strong vortices → zyada induced drag.</li>
+</ul>
+<h4>Induced drag kya badalta hai</h4>
+<table>
+<tr><th>Factor</th><th>Asar</th></tr>
+<tr><td><b>Chahiye wali lift (weight, load factor)</b></td><td>Zyada lift → zyada induced drag. <b>Lift²</b> ke saath badhta hai. Bhaari aircraft aur turns (lift &gt; weight) = zyada induced drag.</td></tr>
+<tr><td><b>Speed</b></td><td>Tez → kam induced drag. <b>1/IAS²</b> ke saath.</td></tr>
+<tr><td><b>Aspect ratio</b></td><td>Zyada AR → tip vortices span ke kam hisse ko affect karte hain → <b>kam induced drag</b>.</td></tr>
+</table>
+<div class="eq">C<sub>Di</sub> ∝ C<sub>L</sub>² ÷ AR</div>
+<h4>Speed badhane pe induced drag kyun girta hai</h4>
+<p>Speed double (80 → 160 kt): dynamic pressure × 4 → C<sub>L</sub> ¼ hona chahiye → C<sub>Di</sub> = (¼)² = <b>1/16</b> → induced drag = 4 × 1/16 = <b>¼</b>.</p>
+<p>Speed aadhi: C<sub>L</sub> × 4 → C<sub>Di</sub> × 16 → induced drag <b>× 4</b>.</p>
+<div class="widget" data-w="aspect"></div>
+<h4>Aspect ratio ka curves pe asar</h4>
+<p>Zyada AR wala wing diya C<sub>L</sub> <b>kam angle of attack</b> pe deta hai (steep lift curve) aur har C<sub>L</sub> pe kam C<sub>D</sub>. Pitching moment ka behaviour lagbhag same. Lekin bahut zyada AR se:</p>
+<ul>
+<li><b>Bada wing bending moment</b> (wings mein fuel rakhne aur engines neeche latkaane se madad).</li>
+<li><b>Slow roll rate</b>, khaaskar low speed pe: neeche jaati wing zyada effective angle pe hawa se milti hai, jo roll ko rokta hai (<b>aerodynamic damping</b>). Lambi wings = tip tez hilti hai = zyada damping.</li>
+<li>Take-off aur landing pe bank karne pe <b>kam ground clearance</b>.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-reduce"><h3>Induced drag kam karne ke tareeke</h3>
+<p>Low speed pe induced drag total ka <b>aadhe se zyada</b> hota hai. AR ki practical limit hai, toh designers tip vortices ko aur tareekon se kamzor karte hain:</p>
+<ul>
+<li><b>Wing end plates:</b> bada AR jaisa effect bina bending load ke, lekin parasite drag badhta hai (high speed pe shayad fayda nahi).</li>
+<li><b>Tip tanks:</b> similar effect, aur wing-root bending bhi kam.</li>
+<li><b>Winglets:</b> tip pe chhote khade wings, ghoomti hawa ke angle pe set, jo thoda <b>aage</b> ka force banate hain. Tip ke around leak hoti hawa ko rokte hain, aur unka chhota vortex main vortex ko kamzor karta hai.</li>
+<li><b>Wing tip shape:</b> upar ya neeche mude tips.</li>
+<li>Aur: tapered wings with <b>twist (washout)</b> aur span ke along badalta camber.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-total"><h3>Total drag curve aur V<sub>MD</sub></h3>
+<div class="eq">Total drag = Parasite drag + Induced drag</div>
+<ul>
+<li>Parasite drag speed ke saath <b>badhta</b> hai (∝ IAS²).</li>
+<li>Induced drag speed ke saath <b>girta</b> hai (∝ 1/IAS²).</li>
+<li>Total drag <b>sabse kam wahan jahan dono barabar</b>. Woh IAS <b>V<sub>MD</sub></b> (minimum drag speed) hai, L/D<sub>MAX</sub> angle (~4°) pe.</li>
+</ul>
+<div class="widget" data-w="drag"></div>
+<p>V<sub>MD</sub> range, endurance, climb, glide, manoeuvre, take-off aur landing performance ka key reference hai.</p>
+<p>Parasite drag ka kuch hissa asal mein lift ke saath bhi badhta hai, lekin use induced drag ke saath gin lete hain. Total C<sub>D</sub> = C<sub>Dp min</sub> + C<sub>Di</sub>.</p>
+<h4>Drag polar</h4>
+<!--svg:polar|C<sub>L</sub> vs C<sub>D</sub>. Origin se tangent L/D<sub>MAX</sub> pe chhoota hai-->
+<p>L/D dikhane ka ek aur common tareeka: C<sub>L</sub> vs C<sub>D</sub> plot karo. Origin se seedhi line jo curve ko bas chhoo le, woh <b>L/D<sub>MAX</sub></b> hai.</p>
+<h4>Curve ko kya khiskata hai</h4>
+<table>
+<tr><th>Badlaav</th><th>Total drag</th><th>V<sub>MD</sub></th></tr>
+<tr><td>Kam weight (fuel jala)</td><td>Kam (kam induced)</td><td><b>Kam</b></td></tr>
+<tr><td>Zyada weight ya zyada load factor</td><td>Zyada (zyada induced)</td><td><b>Zyada</b></td></tr>
+<tr><td>Gear / flaps / speed brakes bahar</td><td>Zyada (zyada parasite)</td><td><b>Kam</b></td></tr>
+<tr><td>Constant IAS pe zyada altitude</td><td>Same</td><td>Same IAS (zyada TAS)</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch6-speedstab"><h3>Speed stability</h3>
+<p>Steady flight mein thrust = drag, toh "drag" aur "<b>thrust required</b>" ek hi baat. Throttle fixed ho (fixed "<b>thrust available</b>"), toh chhote speed change ke baad kya hota hai?</p>
+<ul>
+<li><b>V<sub>MD</sub> se tez (front side):</b> thoda tez → drag badha → thrust kam pada → wapas slow. Thoda slow → drag ghata → extra thrust → wapas tez. <b>Speed stable.</b></li>
+<li><b>V<sub>MD</sub> se slow (back side):</b> thoda slow → drag <b>badhta</b> hai → aur slow. Thoda tez → drag ghata → tez hota jaata hai. <b>Speed unstable.</b></li>
+<li><b>V<sub>MD</sub> ke paas:</b> neutral, koi saaf tendency nahi.</li>
+</ul>
+<div class="box warn"><b>Approach pe</b>Approach speeds aksar V<sub>MD</sub> ke paas ya neeche hoti hain. IAS dhyaan se dekho, aur aircraft slow hone lage toh turant <b>achha khaasa</b> thrust do.</div>
+<p>Gear ya flaps neeche karne se parasite drag badhta hai, jo <b>V<sub>MD</sub> ko kam</b> karta hai. Stable region kam speeds ki taraf khisakta hai aur approach pe speed stability improve ho sakti hai.</p>
+</div>
+
+<div class="topic" id="ch6-power"><h3>Power required</h3>
+<p>Thrust ek force hai; power matlab work kitni jaldi ho raha hai.</p>
+<div class="eq">Power required = Drag × TAS</div>
+<ul>
+<li>Constant IAS pe climb: drag same lekin TAS badhti hai → <b>power required badhta hai</b>.</li>
+<li><b>Minimum power required</b> wali speed <b>V<sub>MP</sub></b> hai. Yeh IAS hai aur <b>V<sub>MD</sub> se slow</b> hai.</li>
+<li>"Power" ko "<b>rate</b>" se jodo: glide mein minimum <b>rate</b> of descent V<sub>MP</sub> pe.</li>
+<li>Altitude pe power required badhta hai (zyada TAS), lekin V<sub>MP</sub> V<sub>MD</sub> se slow hi rehta hai. Best TAS-to-power ratio V<sub>MD</sub> pe (≈ 1.32 V<sub>MP</sub>).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch6-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Parasite = skin friction + form + interference. <b>IAS²</b> ke saath badalta hai.</li>
+<li>Designers parasite drag streamlining, filleting aur laminar-flow wings se kam karte hain. Crew wing ko ice, snow, mud, slush se saaf rakhe.</li>
+<li>Induced drag: zyada C<sub>L</sub> (kam IAS) → strong vortices → zyada downwash → lift aur peeche jhukti hai. <b>1/IAS²</b> ke saath.</li>
+<li>Speed aadhi → C<sub>Di</sub> × 16, D<sub>i</sub> × 4. Speed double → C<sub>Di</sub> ÷ 16, D<sub>i</sub> ÷ 4.</li>
+<li>Induced drag kam karo: high AR, taper, twist, end plates, tip tanks, winglets, tip shapes.</li>
+<li>Total drag minimum jab parasite = induced, <b>V<sub>MD</sub></b> pe. Kam IAS: induced haavi. Zyada IAS: parasite haavi.</li>
+<li>Kam weight → kam V<sub>MD</sub>. Gear/flaps → zyada drag, kam V<sub>MD</sub>. Constant IAS: altitude drag nahi badalti.</li>
+<li>V<sub>MD</sub> se upar: speed stable. V<sub>MD</sub> pe ya neeche: aksar speed unstable.</li>
+<li>V<sub>MP</sub>, V<sub>MD</sub> se slow hai.</li>
+</ul></div>
+</div>
+</section>

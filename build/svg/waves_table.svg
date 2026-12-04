@@ -1,0 +1,9 @@
+<svg viewBox="0 0 520 170" width="520" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <path d="M20,140 L150,140 L250,100" class="nf sk thick"/><line x1="150" y1="140" x2="210" y2="40" class="sk sr thick"/>
+  <line x1="20" y1="120" x2="120" y2="120" class="sk sb" marker-end="url(#aB)"/><line x1="200" y1="100" x2="250" y2="82" class="sk sb" marker-end="url(#aB)"/>
+  <text x="20" y="30" class="tr">oblique shock (concave corner)</text><text x="20" y="160" class="tm">slower, still supersonic; p, ρ, T up</text>
+  <path d="M280,100 L390,100 L500,140" class="nf sk thick"/>
+  <line x1="390" y1="100" x2="360" y2="30" class="sk sg thin"/><line x1="390" y1="100" x2="390" y2="30" class="sk sg thin"/><line x1="390" y1="100" x2="420" y2="32" class="sk sg thin"/>
+  <line x1="290" y1="80" x2="370" y2="80" class="sk sb" marker-end="url(#aB)"/><line x1="420" y1="100" x2="480" y2="122" class="sk sb" marker-end="url(#aB)"/>
+  <text x="300" y="20" class="tg">expansion fan (convex corner)</text><text x="290" y="160" class="tm">faster; p, ρ, T down; no energy lost</text>
+</svg>

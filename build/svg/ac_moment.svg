@@ -1,0 +1,11 @@
+<svg viewBox="0 0 560 170" width="560" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="110" x2="520" y2="110" class="sk"/>
+  <circle cx="160" cy="110" r="6" class="fk"/><text x="140" y="140" class="t" font-size="13" font-weight="700">AC (25%)</text>
+  <circle cx="280" cy="110" r="5" class="fg"/>
+  <line x1="280" y1="105" x2="280" y2="50" class="sk sg thick" marker-end="url(#aG)"/><text x="286" y="62" class="tg" font-size="12">small α: small lift, CP far back</text>
+  <circle cx="215" cy="110" r="5" class="fb"/>
+  <line x1="215" y1="105" x2="215" y2="15" class="sk sb thick" marker-end="url(#aB)"/><text x="222" y="22" class="tb" font-size="12">bigger α: bigger lift, CP closer to AC</text>
+  <path d="M130,80 A40,40 0 0,0 130,140" class="nf sk sr" marker-end="url(#aR)"/>
+  <text x="20" y="70" class="tr" font-size="12">nose-down moment</text><text x="20" y="85" class="tr" font-size="12">about AC stays the same</text>
+  <text x="350" y="140" class="t" font-size="12">Lift × arm = constant moment</text>
+</svg>

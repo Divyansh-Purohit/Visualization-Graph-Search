@@ -1,0 +1,114 @@
+{
+"1":[
+{"q":"Steady, straight aur level flight mein kya sach hai?","o":["Lift = weight aur thrust = drag","Lift weight se zyada","Thrust drag se zyada","Chaaron forces zero"],"e":"Steady (bina acceleration) flight = equilibrium: forces jodiyon mein balance. Thrust drag se zyada hota toh aircraft accelerate karta (Newton ke 1st aur 2nd law)."},
+{"q":"Chaand pe aircraft ka mass hoga…","o":["Earth jitna hi","Earth ka 1/6","Zero","Earth se zyada"],"e":"Mass matter ki quantity hai, badalti nahi. Weight = mass × g, toh chaand pe sirf weight kam hoga."},
+{"q":"Newton ke third law ka example kaunsa hai?","o":["Wing hawa ko neeche dhakelti hai, toh hawa wing ko upar dhakelti hai","Bhaari aircraft ko accelerate karne ke liye zyada force chahiye","Net force zero ho toh speed constant","Height ke saath pressure girta hai"],"e":"Third law: har action ka barabar aur ulta reaction. Hawa neeche phenko toh upar ka reaction (lift). Doosra option 2nd law hai, teesra 1st law."},
+{"q":"Lift kis direction mein act karti hai?","o":["Relative airflow (flight path) se 90° pe","Hamesha seedha upar","Chord line ke along","Hamesha CG se"],"e":"Lift relative airflow ke perpendicular define hoti hai. Climb, descent ya turn mein vertical nahi hoti, isliye force diagrams badalte hain."},
+{"q":"Power kya hai?","o":["Kaam karne ki rate (work ÷ time)","Force × distance","Mass × acceleration","Force ÷ area"],"e":"Work = force × distance; power = har second ka work (= force × speed). Mass × acceleration force hai; force ÷ area pressure hai."}
+],
+"2":[
+{"q":"ISA sea level temperature aur pressure kya hain?","o":["15 °C aur 1013.25 hPa","0 °C aur 1013.25 hPa","15 °C aur 1000 hPa","20 °C aur 1013.25 hPa"],"e":"ISA sea level: 15 °C, 1013.25 hPa, density 1.225 kg/m³."},
+{"q":"ISA troposphere mein temperature lagbhag kitna girta hai?","o":["2 °C har 1000 ft","1 °C har 1000 ft","3 °C har 1000 ft","0 °C: constant rehta"],"e":"ISA lapse rate 6.5 °C per km ≈ 1.98 °C har 1000 ft, tropopause (36 089 ft) tak; wahan −56.5 °C pe constant."},
+{"q":"Constant pressure pe air density kab badhti hai?","o":["Jab temperature girta hai","Jab temperature badhta hai","Jab humidity badhti hai","Jab aircraft climb karta hai"],"e":"ρ ∝ p/T. Thandi hawa zyada dense. Humid hawa kam dense, aur climb pe pressure aur density dono girte hain."},
+{"q":"Same density pe TAS double ho toh dynamic pressure (q = ½ρV²)…","o":["4 guna","Double","Same","Aadha"],"e":"q V² pe depend: 2 × speed = 4 × dynamic pressure, aur same α pe 4 × aerodynamic forces."},
+{"q":"Constant IAS pe climb karte hue TAS…","o":["Badhta hai","Ghatta hai","Same rehta","Tropopause pe zero"],"e":"Height ke saath density girti hai, toh same dynamic pressure (IAS ≈ EAS) ke liye zyada TAS chahiye. TAS = EAS ÷ √σ."}
+],
+"3":[
+{"q":"Venturi (incompressible) mein patle throat pe speed…","o":["Badhti hai","Ghatti hai","Same rehti","Zero ho jaati"],"e":"Continuity: mass flow constant, toh area × speed constant. Kam area = zyada speed."},
+{"q":"Bernoulli ke hisaab se jahan flow tez hota hai, static pressure…","o":["Ghatta hai","Badhta hai","Same rehta","Dynamic pressure ke barabar ho jaata"],"e":"Streamline pe total pressure (static + dynamic) constant. Zyada dynamic = kam static."},
+{"q":"Ideal streamline flow mein static + dynamic pressure…","o":["Constant rehta hai","Hamesha badhta hai","Hamesha zero","Density ke barabar"],"e":"Yeh total (stagnation) pressure hai, jo steady ideal flow mein constant rehta hai. Yahi Bernoulli theorem hai."},
+{"q":"Streamlines paas aa jaayein toh hawa…","o":["Tez ho rahi hai, static pressure kam","Slow ho rahi hai, pressure zyada","Ruk rahi hai","Shock wave ban rahi hai"],"e":"Paas streamlines = patli streamtube → continuity se hawa tez → Bernoulli se pressure kam."},
+{"q":"Wing ki curved upper surface kuch aisi hai jaise…","o":["Aadha venturi: hawa tez, pressure kam","Brake jo hawa ko slow kare","Pitot tube","Static vent"],"e":"Upar ki hawa venturi throat ki tarah dabti aur tez hoti hai, toh upar static pressure kam."}
+],
+"4":[
+{"q":"Angle of attack kin do ke beech ka angle hai?","o":["Chord line aur relative airflow","Chord line aur longitudinal axis","Longitudinal axis aur horizon","Flight path aur horizon"],"e":"Chord vs axis = angle of incidence (fixed). Axis vs horizon = pitch attitude. Path vs horizon = climb/descent angle."},
+{"q":"Cambered aerofoil pe α badhne (stall se pehle) pe centre of pressure…","o":["Aage jaata hai","Peeche jaata hai","Fixed rehta","Trailing edge pe jaata"],"e":"Zyada α pe lift ka zyada hissa wing ke aage se aata hai, toh CP aage (stall pe phir peeche)."},
+{"q":"Aerodynamic centre woh point hai jahan…","o":["α badalne pe pitching moment coefficient constant rehta","Har α pe saari lift act karti","Hawa pehle wing se milti","CG hona hi chahiye"],"e":"Subsonic pe AC lagbhag 25% chord pe. Lift ke changes wahin act karte hain, toh uske around moment α se nahi badalta."},
+{"q":"Symmetrical aerofoil 0° α pe kitni lift deta hai?","o":["Zero","Maximum","Negative","Weight ke barabar"],"e":"Upar neeche same shape, toh 0° pe pressures barabar. Cambered section 0° pe bhi lift deta hai (uska zero-lift α negative)."},
+{"q":"Hawa kam pressure se zyada pressure ki taraf jaaye toh woh hai…","o":["Adverse pressure gradient: boundary layer separate ho sakti","Favourable gradient","Shock-free expansion","Stagnation point"],"e":"Suction peak ke peeche pressure trailing edge tak badhta hai. Slow boundary layer energy kho ke separate ho sakti: stall ki shuruaat."}
+],
+"5":[
+{"q":"Lift constant rakhni ho aur IAS aadhi ho jaaye, toh C_L…","o":["4 guna","Double","Aadha","Same"],"e":"L = ½ρV²SC_L. V aadha → dynamic pressure ¼, toh C_L (α) ×4. Isliye slow flight mein zyada α."},
+{"q":"Same wing area pe aspect ratio badhane se…","o":["Induced drag kam","Induced drag zyada","Drag pe koi asar nahi","Stall speed badhti"],"e":"Lambi patli wing ke tip vortices relatively kamzor aur kam downwash, toh kam induced drag. Lift curve bhi steep."},
+{"q":"Wake vortices sabse tez kis aircraft ke peeche?","o":["Bhaari, clean aur slow","Halka, clean aur tez","Halka, flaps neeche","Bhaari, tez, flaps neeche"],"e":"Vortex strength lift aur α pe depend. Bhaari + slow = zyada α; clean = vortex phailane ko flaps nahi. Take-off ke baad typical."},
+{"q":"Ground effect mein aane pe…","o":["Induced drag kam, aircraft float karta","Induced drag zyada","Lift tezi se girti","Stall speed bahut badhti"],"e":"Zameen downwash rokti aur tip vortices kamzor karti hai, toh induced drag kam aur same α pe lift zyada. Flare mein float."},
+{"q":"Aerofoil mein camber jodne se…","o":["C_LMAX badhta, zero-lift angle negative","C_LMAX ghatta","Wing symmetrical","Induced drag khatam"],"e":"Camber lift curve ko upar-left khiskata hai: 0° pe lift aur zyada maximum C_L (flaps jaise)."}
+],
+"6":[
+{"q":"Parasite drag speed ke saath kaise badalta hai?","o":["V² ke saath badhta","V² ke saath ghatta","Nahi badalta","Stall pe sabse zyada"],"e":"Parasite (zero-lift) drag ∝ V². Induced drag ∝ 1/V², toh low speed pe sabse zyada."},
+{"q":"V_MD (minimum drag speed) pe…","o":["Induced = parasite drag aur L/D maximum","Parasite drag zero","Induced drag maximum","Power required minimum"],"e":"Dono curves jahan milti hain wahan total drag sabse kam: best L/D aur best glide. Minimum power V_MP pe (slow)."},
+{"q":"V_MD ke neeche thodi speed girne se…","o":["Drag badhta, aur slow ho jaata (speed unstable)","Drag ghatta, speed recover","Koi asar nahi","Aircraft climb karta"],"e":"Drag curve ke back side pe slow = zyada (induced) drag, toh speed girti rehti jab tak pilot thrust na de. Speed instability."},
+{"q":"Kaunsa change induced drag kam karta hai?","o":["Zyada aspect ratio, kam weight ya zyada speed","Kam aspect ratio","Zyada weight","Slow udna"],"e":"Induced drag lift se aata hai. Kam lift chahiye (kam weight), kam α (zyada speed), kamzor tips (zyada AR, winglets)."},
+{"q":"Minimum power speed V_MP hai…","o":["V_MD se slow","V_MD se tez","V_MD ke barabar","V_NE ke barabar"],"e":"Power = drag × TAS. Kam speed se power ghatti hai thode zyada drag ke bawajood: V_MP ≈ 0.76 V_MD. Glide mein minimum rate of descent."}
+],
+"7":[
+{"q":"Wing stall kab hoti hai?","o":["Jab critical (stalling) angle of attack cross ho, kisi bhi speed pe","Jab speed ek fixed value se kam ho","Jab engine band ho","V_NE pe"],"e":"Stall α se hota hai. Stall speed weight, g, configuration se badalti hai, stall angle nahi."},
+{"q":"60° bank level turn mein stall speed lagbhag kitne guna badhti hai?","o":["1.41 (√2)","2","1.15","4"],"e":"n = 1/cos 60° = 2, stall speed ∝ √n → ×1.41."},
+{"q":"Swept-back wing pehle kahan stall hoti hai?","o":["Tips pe → pitch-up","Root pe → nose-down","Sab jagah ek saath","Sirf high Mach pe"],"e":"Spanwise flow tips ki taraf boundary layer mota karta hai. Tip stall lift ko aage khiskata hai (aur aileron power jaati hai) → nose upar."},
+{"q":"Deep (super) stall ka risk mainly kis aircraft mein?","o":["T-tail aur rear-mounted engines","Low tail aur wing engines","Straight wings","Sirf canard"],"e":"Bahut zyada α pe stalled wing aur nacelles ka wake high tail ko dhak sakta hai, elevator nose neeche nahi kar paata."},
+{"q":"Standard spin recovery mein kya hai?","o":["Power idle, ailerons neutral, full opposite rudder, phir stick aage","Full power aur full back stick","Spin ke ulta aileron","Flaps neeche karke slow"],"e":"Rudder rotation rokta, stick aage wing ko unstall karta. Aileron kuch spins ko aur bigaad sakta."}
+],
+"8":[
+{"q":"Trailing-edge flaps neeche karne se…","o":["C_LMAX badhta par stalling α ghatta","C_LMAX aur stalling α dono badhte","C_LMAX ghatta","Drag pe asar nahi"],"e":"Zyada camber lift curve upar khiskata: zyada max C_L, par stall thode kam α pe."},
+{"q":"Leading-edge slats mainly kya karte hain?","o":["Stalling angle (aur C_LMAX) badhate","Stalling angle ghatate","Sirf drag","Wing area kam"],"e":"Slot upar ki boundary layer ko energy deta, toh wing zyada α tak bina separate hue jaati. Lift curve lambi hoti."},
+{"q":"Fowler flap bahut effective kyun hai?","o":["Camber aur wing area dono badhata","Sirf camber","Sirf drag","Camber kam karta"],"e":"Peeche aur neeche slide karta: extra area + camber + slot, simple types mein sabse bada C_LMAX gain."},
+{"q":"Bahut kam speed pe bina α badhaye flaps retract karo toh aircraft…","o":["Sink karega","Balloon karega","Turant tez hoga","Koi asar nahi"],"e":"Retract se same α pe C_L ghatta → lift kam. Pehle accelerate, phir α badhate hue retract taaki C_L constant rahe."},
+{"q":"Flaps neeche, same airspeed pe nose attitude aksar…","o":["Neeche","Upar","Same","Vertical"],"e":"Flaps zaroori C_L kam α pe dete hain, toh fuselage zyada nose-down. Approach pe better view."}
+],
+"9":[
+{"q":"Upper wing pe frost ki patli layer…","o":["C_LMAX bahut kam aur stall speed zyada kar sakti, hatani hi hai","Patli hai toh farak nahi","Surface rough karke lift badhati","Sirf high altitude pe matter"],"e":"Upar ke aage wale hisse pe halki roughness bhi boundary layer bigaadti: jaldi separation, kam lift, zyada drag. Sirf clean wing ke saath take-off."},
+{"q":"Wing pe ice stall warning ko unreliable kyun bana sakti hai?","o":["Wing warning ke set α se kam α pe stall ho sakti","Ice se wing zyada α pe stall","Stall warning weight naapta","Ice stall speed kam karti"],"e":"Stall warning α se trigger hoti. Contaminated wing kam α (zyada speed) pe stall, toh warning se pehle ya bina warning stall."},
+{"q":"Wing pe heavy rain…","o":["Drag badhata, C_LMAX ghatata","Drag ghatata","C_LMAX badhata","Koi aerodynamic asar nahi"],"e":"Paani ki film surface rough karti aur boondein takrati hain: zyada drag, kam max lift."},
+{"q":"Ice pehle kahan jamti hai?","o":["Patle, chhote radius wale parts jaise tailplane leading edge, antennas","Moti wing root","Fuselage ka top","Trailing edges"],"e":"Chhote radius wali cheezein paani ki boondein zyada pakadti hain, toh tailplane aksar wing se pehle ice hoti."},
+{"q":"Flaps neeche karne pe iced tailplane khatarnak kyun?","o":["Tailplane stall ho sakti, nose neeche girta","Wing symmetrical ho jaati","Engines power khote","Pitch-up hota"],"e":"Flaps downwash aur tail ka negative α badhate. Iced tail stall ho ke down-load kho sakti, nose tezi se neeche."}
+],
+"10":[
+{"q":"Positive static stability ka matlab: disturbance ke baad aircraft…","o":["Shuru mein wapas original state ki taraf jaane ki koshish","Door jaata rehta","Naye attitude mein rehta","Hamesha oscillate"],"e":"Static stability = initial tendency. Asal mein settle hoga ya nahi, yeh dynamic stability (damping) batati."},
+{"q":"CG peeche khiskane se (NP ke aage rehte hue)…","o":["Static stability aur stick force per g kam","Static stability zyada","Stability pe asar nahi","Stick force per g zyada"],"e":"Static margin (CG se NP) chhota → kam restoring moment, halke controls. NP pe neutral, peeche unstable."},
+{"q":"Dutch roll kab likely hai?","o":["Lateral stability (dihedral effect) directional stability se zyada strong","Directional stability bahut zyada","Dihedral nahi","CG bahut aage"],"e":"Tez roll response + kamzor yaw stiffness = yaw-roll oscillation. Ulta balance spiral instability deta. Yaw damper madad karta."},
+{"q":"Phugoid kya hai?","o":["Speed aur height ka lamba-period oscillation, α lagbhag constant","1-2 second ka tez α oscillation","Rolling oscillation","Spin mode"],"e":"Phugoid height aur speed dheere-dheere badalta, pilot aasani se control karta. Short period tez, achhe se damped α oscillation hai."},
+{"q":"Forward CG limit aksar kya tay karta hai?","o":["Nose uthane ke liye kaafi elevator authority, jaise landing flare","Stall warning","Fuel capacity","Engine thrust"],"e":"Forward CG = bada nose-down moment aur bhaari forces; elevator ko flare karna aana chahiye (flaps aur ground effect ke saath bhi)."}
+],
+"11":[
+{"q":"Aileron se right roll karte hue adverse yaw nose ko kidhar yaw karata hai?","o":["Left (turn se door)","Right (turn mein)","Neeche","Upar"],"e":"Left wing ka neeche aileron zyada lift aur zyada induced drag deta, wing peeche kheenchti → nose left."},
+{"q":"Adverse yaw kaun kam karta hai?","o":["Differential ya Frise ailerons (aur roll spoilers)","Bade trim tabs","CG peeche","Bade flaps"],"e":"Differential: upar zyada, neeche kam. Frise: upar jaate aileron ki nose hawa mein, drag. Spoilers neeche jaati wing pe drag."},
+{"q":"Servo tab kaise kaam karta hai?","o":["Pilot tab hilata, tab ka air load control surface hilata","Surface ki direction mein hilke feel deta","Surface ko fix karta","Sirf drag"],"e":"Pilot ke controls sirf tab se jude. Tab chahi gayi surface movement ke ulta deflect hota, air load surface ko chalata."},
+{"q":"Balance tab kaise hilta hai?","o":["Control surface ke ulta, stick force kam karta","Surface ki taraf, stick force zyada","Sirf trim pe","Sirf high speed pe"],"e":"Surface ke ulta geared, surface ko hilne mein madad. Anti-balance tab same taraf hilta, feel badhane ke liye."},
+{"q":"Trim tab ka kaam kya hai?","o":["Current condition ke liye stick force zero karna","Control surface range badhana","Flutter rokna","Roll rate badhana"],"e":"Trim elevator ko zaroori position mein bina pilot force ke rakhta. Aircraft ki stability nahi badalta."}
+],
+"12":[
+{"q":"Steady climb mein…","o":["Lift weight se kam, thrust drag se zyada","Lift weight se zyada","Thrust = drag","Lift = weight exactly"],"e":"L = W cos γ (W se kam), T = D + W sin γ (D se zyada). Weight ka ek hissa path ke peeche act karta."},
+{"q":"Still air mein diye height se glide distance kis pe depend?","o":["Sirf lift/drag ratio","Weight","Engine power","Sirf wind"],"e":"Distance = height × L/D. Best glide L/D_MAX (V_MD) pe. Wind ground distance badalti, air distance L/D pe."},
+{"q":"Bhaari aircraft best L/D speed pe glide kare toh…","o":["Same distance, tez, zyada rate of descent","Zyada door","Kam door","Slow"],"e":"L/D_MAX weight pe depend nahi, toh angle aur distance same, par V_MD zyada, toh jaldi pahunchta."},
+{"q":"Constant bank pe TAS double karne se turn radius…","o":["4 guna, rate of turn aadha","Double","Aadha","Same"],"e":"r = V²/(g tan φ), rate = g tan φ / V. Weight kahin nahi aata."},
+{"q":"Dono propellers clockwise (peeche se) wale twin pe critical engine?","o":["Left engine","Right engine","Koi nahi","Jo clean ho"],"e":"P-factor har engine ki thrust line right khiskata, toh right engine ka arm lamba. Left gaya toh bada yaw: left critical."}
+],
+"13":[
+{"q":"Speed of sound kis pe depend karti hai?","o":["Sirf air temperature","Sirf pressure","Sirf density","Aircraft speed"],"e":"a = √(γRT): 15 °C pe lagbhag 661 kt, thandi hawa mein kam."},
+{"q":"Constant IAS pe climb karte hue Mach number…","o":["Badhta hai","Ghatta hai","Constant","Zero"],"e":"TAS badhta aur speed of sound girti (thanda), toh M = TAS/a badhta. Isliye climb mein constant Mach pe switch karte hain."},
+{"q":"Critical Mach number woh free-stream Mach hai jis pe…","o":["Kahin local flow pehli baar M 1.0 pahunchta","Shock stall hota","Aircraft M 1.0 pahunchta","Drag pehli baar aata"],"e":"M_CRIT pe abhi shock nahi. Shocks thoda upar bante hain, phir drag divergence."},
+{"q":"Normal shock wave ke across…","o":["Speed subsonic; pressure, density, temperature badhte","Speed badhti","Pressure girta","Kuch nahi badalta"],"e":"Normal shock achanak compression hai, badi energy loss (wave drag). Expansion wave ulta, bina loss."},
+{"q":"Sweepback ka main purpose?","o":["Critical Mach number badhana","C_LMAX badhana","Weight kam","Low-speed stall improve"],"e":"Sirf leading edge ke across wala velocity component pressures tay karta, toh M_CRIT badhta. Sweep ke zyaadatar baaki effects nuksaan hain."}
+],
+"14":[
+{"q":"Aircraft structures pe factor of safety?","o":["1.5","1.0","2.5","3.8"],"e":"Ultimate load = 1.5 × limit load. Limit aur ultimate ke beech permanent deformation possible."},
+{"q":"Aircraft halka ho toh design manoeuvring speed V_A…","o":["Ghatti hai","Badhti hai","Same","V_NE ban jaati"],"e":"V_A = V_S √n, aur stall speed weight ke saath girti, toh V_A girti (∝ √W). Kam weight pe overstress ke liye kam g chahiye."},
+{"q":"Bade jet transport (flaps up) ka positive limit load factor?","o":["+2.5 g","+3.8 g","+4.4 g","+6 g"],"e":"Normal category: kam se kam 2.5 (3.8 se zyada zaroori nahi). Jets 2.5. Flaps neeche +2.0. Utility 4.4, aerobatic 6."},
+{"q":"V_LO aksar V_LE se kam kyun?","o":["Extension/retraction mein gear doors khulte aur kamzor hain","Hilta gear bhaari","Wheels ghoomte","Flaps hamesha neeche"],"e":"Gear neeche lock hone ke baad doors band, toh gear zyada V_LE pe udaya ja sakta."},
+{"q":"Control surface flutter mainly kaise rokte hain?","o":["Mass balance taaki surface ka CG hinge pe ya aage ho","Aircraft ka CG peeche","Trim tabs jodke","Tez udke"],"e":"Surface ka CG hinge ke peeche ho toh wing ke motion se peeche reh ke energy deta. Mass balance (ya irreversible powered controls) rokta."}
+],
+"15":[
+{"q":"Approach pe achanak headwind badhne se…","o":["IAS badhti aur aircraft glide slope se upar balloon","IAS girti aur sink","Koi change nahi","Turant stall"],"e":"Inertia ground speed rakhti, toh airspeed jump: energy gain. Thunderstorm ke paas microburst ki shuruaat ho sakti."},
+{"q":"Kaunsa change 'energy loss' (khatarnak) hai?","o":["Achanak tailwind badhna","Achanak headwind badhna","Achanak tailwind ghatna","Updraught"],"e":"Headwind khona, tailwind milna ya downdraught: sab airspeed ya flight path kaatte hain."},
+{"q":"Recommended windshear recovery?","o":["Maximum thrust, ~15° pitch hold, sirf stick shaker pe dheela","Speed ke liye nose neeche","Overspeed se bachne ke liye power kam","Pitch se airspeed ke peeche bhaago"],"e":"Airspeed ke peeche mat bhaago. Full power ke saath high attitude hold karo, stick shaker limit; speed ko height mein badlo."},
+{"q":"Typical microburst downdraught lagbhag kitna tez ho sakta hai?","o":["6000 ft/min","600 ft/min","60 ft/min","60 000 ft/min"],"e":"1 mile se kam chauda, 6000 fpm tak neeche, har taraf 45 kt outflow (90 kt shear), aksar 15 min se kam."},
+{"q":"Approach pe thunderstorm ke paas achanak airspeed gain ko kya samjho?","o":["Microburst ki warning: go around","Chhoti landing ka bonus","Turbulence, ignore","Thrust kam karne ka reason"],"e":"Pehle headwind, phir downdraught aur tailwind. Extra energy se turant go-around shuru karo."}
+],
+"16":[
+{"q":"Fixed-pitch propeller constant RPM pe, TAS badhne se blade α…","o":["Ghatta hai","Badhta hai","Same","90° ho jaata"],"e":"Forward speed se helix angle badhta, toh α = blade angle − helix angle girta. Thrust aur efficiency aakhir zero."},
+{"q":"TAS badhne pe constant speed unit…","o":["RPM hold karne ke liye pitch coarse (blade angle zyada) karta","Pitch fine karta","Propeller rokta","RPM badhata"],"e":"Kam α → kam torque → RPM badhna chahti; CSU blade angle badhata taaki α aur RPM constant rahein."},
+{"q":"Propeller feather karne se…","o":["Blades edge-on, propeller ruk jaata, minimum drag","Zyada thrust ke liye fine pitch","Thrust reverse","Windmilling badhti"],"e":"Dead engine ka propeller windmill karna band: kam drag, kam yaw, kam V_MC, better single-engine climb."},
+{"q":"Blade pe centrifugal twisting moment…","o":["Blade ko fine pitch ki taraf ghumaata","Coarse ki taraf ghumaata","Blade aage modta","Propeller rokta"],"e":"CTM (dominant) fine ki taraf. Aerodynamic twisting moment coarse ki taraf, windmilling ke alawa."},
+{"q":"Clockwise propeller (peeche se), nose-up pitch karne pe gyroscopic effect…","o":["Right yaw","Left yaw","Pitch down","Left roll"],"e":"Pitch-up = disc ke bottom pe aage ka push. Rotation ki direction mein 90° aage, left side pe act karta → nose right yaw."}
+]
+}

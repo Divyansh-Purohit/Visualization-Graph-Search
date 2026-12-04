@@ -1,0 +1,114 @@
+<section class="chapter" id="ch16">
+<h2>Propellers</h2>
+<p class="intro">Propeller engine ki shaft power ko hawa ko peeche phenk kar thrust mein badalta hai. Thrust = hawa ka mass × usko di gayi acceleration. Is chapter mein: blade ka angle of attack kaise set hota hai, fixed vs constant-speed propellers, windmilling aur feathering, aur propeller se aane wale yawing aur rolling moments.</p>
+
+<div class="topic" id="ch16-defs"><h3>Definitions</h3>
+<p>Blade ek chhoti ghoomti wing hai: chord, camber, t/c aur aspect ratio ka matlab wing jaisa hi.</p>
+<ul>
+<li><b>Blade angle (pitch):</b> blade chord aur <b>plane of rotation</b> ke beech ka angle. Root se blade length ke <b>75%</b> pe naapa jaata hai.</li>
+<li><b>Blade twist:</b> tip har chakkar mein zyada door (tez) chalta hai, toh blade angle <b>tip ki taraf kam</b> hota hai. Isse poore blade pe geometric pitch same rehti hai.</li>
+<li><b>Geometric pitch:</b> agar propeller apne blade angle pe chale toh ek chakkar mein kitna aage jaayega (screw thread jaisa). Chhota blade angle = <b>fine pitch</b>; bada = <b>coarse pitch</b>.</li>
+<li><b>Effective pitch:</b> har chakkar mein <b>asal mein</b> kitna aage jaata hai (forward speed pe depend).</li>
+<li><b>Slip</b> = geometric pitch − effective pitch.</li>
+<li><b>Helix angle:</b> blade ke asli raaste aur plane of rotation ke beech ka angle.</li>
+<li><b>Angle of attack (α):</b> blade chord aur relative airflow ke beech. <b>RPM</b> aur <b>TAS</b> se set hota hai: α = blade angle − helix angle.</li>
+</ul>
+<!--svg:prop_pitch|Geometric pitch, effective pitch aur slip-->
+</div>
+
+<div class="topic" id="ch16-aoa"><h3>Angle of attack, thrust aur torque</h3>
+<ul>
+<li><b>Fixed pitch, constant RPM:</b> zyada TAS → <b>kam α</b>.</li>
+<li><b>Fixed pitch, constant TAS:</b> zyada RPM → <b>zyada α</b>.</li>
+</ul>
+<div class="widget" data-w="prop"></div>
+<p>Blade ka total reaction do hisson mein:</p>
+<ul>
+<li><b>Thrust:</b> plane of rotation se 90° pe. Tip ke paas (pressures barabar) aur root ke paas (slow) kam. Blade tips ko <b>aage</b> modta hai.</li>
+<li><b>Propeller torque:</b> plane of rotation mein, rotation ka virodh. Blades ko rotation ke ulta modta hai aur aircraft ko ulti taraf roll karwata hai.</li>
+<li><b>Thrust face</b> (zyada pressure) forward thrust dete waqt peeche wala flat face hai.</li>
+</ul>
+<h4>Blade pe twisting moments</h4>
+<ul>
+<li><b>Centrifugal twisting moment (CTM):</b> blade ko <b>fine</b> ki taraf ghumaata hai. Yahi dominant hai.</li>
+<li><b>Aerodynamic twisting moment (ATM):</b> blade ka CP pitch-change axis ke aage hai, toh blade ko <b>coarse</b> ki taraf ghumaata hai, CTM ko thoda cancel karta hai. <b>Windmilling</b> mein ATM <b>CTM ki taraf hi</b> (fine) kaam karta hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-eff"><h3>Propeller efficiency</h3>
+<div class="eq">Efficiency = Thrust power (Thrust × TAS) ÷ Shaft power (Torque × RPM)</div>
+<ul>
+<li>Kisi high speed pe fixed-pitch blade zero-lift α pe pahunchta hai: thrust 0, toh efficiency 0.</li>
+<li>Bahut kam TAS pe (jaise brakes pe full power) thrust bada hai, lekin TAS ≈ 0, toh efficiency ≈ 0.</li>
+<li><b>Fixed-pitch</b> propeller ki sirf <b>ek</b> speed pe maximum efficiency. Blade angle badal sako toh efficiency <b>wide</b> range pe zyada rehti hai (low speed pe fine, high speed pe coarse).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-types"><h3>Variable pitch aur constant speed unit</h3>
+<table>
+<tr><th>Type</th><th>Kaise kaam karta hai</th></tr>
+<tr><td>Adjustable pitch</td><td>Sirf zameen pe set; flight mein fixed pitch.</td></tr>
+<tr><td>Two pitch</td><td>Flight mein fine (take-off, climb, landing) ya coarse (cruise) chun sakte ho; aksar feather bhi.</td></tr>
+<tr><td><b>Constant speed</b></td><td>Prop lever se <b>chuni hui RPM</b> hold karne ke liye blade angle automatically badalta hai. Wide TAS range pe efficient: better take-off, climb aur cruise fuel consumption.</td></tr>
+</table>
+<ul>
+<li>Controls (chhota piston aircraft): throttle, prop (RPM) lever, mixture. Take-off ke liye sab aage. Prop lever <b>aage = zyada RPM</b> ("1st gear"), <b>peeche = kam RPM</b> ("5th gear").</li>
+<li><b>Take-off roll:</b> max RPM, kam TAS, fine pitch, α best. TAS badhe toh α girta → kam torque → RPM badhna chahti hai → CSU pitch <b>coarse</b> karta hai taaki α aur RPM constant rahein.</li>
+<li><b>Cruise:</b> settings Flight Manual se. Pehle <b>throttle kam, phir RPM</b>. Climb, descent aur turns mein CSU RPM hold karne ke liye pitch adjust karta rehta hai (apni range mein).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-windmill"><h3>Windmilling aur feathering</h3>
+<ul>
+<li><b>Windmilling:</b> engine fail ya throttle band. CSU RPM hold karne ke liye blades <b>fine</b> karta hai. Ab airflow blade ke <b>aage</b> lagta hai, <b>drag</b> aur negative torque deta hai. Propeller engine ko chalata hai. <b>Windmilling drag bahut zyada hai.</b></li>
+<li><b>Feathering</b> (twins): blades zero-lift α pe (edge-on). Koi torque nahi, propeller <b>ruk jaata</b>, drag minimum. Matlab: better single-engine climb (zyada excess thrust), kam yawing moment, <b>kam V<sub>MC</sub></b>, aur kharab engine ghoomta nahi rehta (seizure ya fire se bachaav).</li>
+<li><b>CSU wala single engine</b> (feather nahi): engine fail hone pe drag kam karne ke liye prop lever <b>fully coarse</b> tak kheencho. Glide mein coarse pitch → better L/D → <b>kam rate of descent</b> aur kam RPM. Fine pitch ulta karti hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-power"><h3>Power absorption aur solidity</h3>
+<p>Propeller ko engine ki saari power efficiently absorb karni chahiye. Limit hai <b>tip speed</b>: speed of sound ke paas compressibility thrust kam karti hai, drag badhati hai aur bahut shor karti hai. Isse diameter, RPM aur TAS limited hote hain.</p>
+<ul>
+<li>Bada diameter ko ground clearance chahiye aur twin pe engines bahar jaate hain (bada thrust arm → zyada V<sub>MC</sub>). Preferred nahi.</li>
+<li><b>Solidity</b> = blades ka total frontal area ÷ disc area. Badhane ke tareeke:
+<ul><li><b>Chauda chord:</b> kaam karta hai, par blade aspect ratio kam, toh kam efficient.</li>
+<li><b>Zyada blades:</b> bina tip speed badhaye ya AR ghataye zyada absorption. Par lagbhag 5–6 blades ke baad efficiency girti hai (disc bahut solid, kam hawa guzarti hai).</li></ul></li>
+<li><b>Contra-rotating propellers</b> (ek shaft pe do, ulti directions mein) efficiently blades jodte hain.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-moments"><h3>Propeller se moments</h3>
+<p>Zyaadatar propellers <b>peeche se dekhne pe clockwise</b> ghoomte hain ("right-hand"). Chhote twins mein aksar right engine anti-clockwise ghoomta hai taaki critical engine na rahe (Chapter 12).</p>
+<table>
+<tr><th>Effect</th><th>Kaaran</th><th>Result (clockwise prop)</th><th>Kab sabse bura / ilaaj</th></tr>
+<tr><td><b>Torque reaction</b></td><td>Propeller ghumaane ka barabar aur ulta reaction</td><td><b>Left</b> roll; take-off pe left wheel pe zyada load → <b>left yaw</b></td><td>High power, kam IAS. Ilaaj: contra-rotating props. Co-rotating props wale twin pe ek engine fail hone pe dikhta hai (left turn); counter-rotating props kam karte hain.</td></tr>
+<tr><td><b>Gyroscopic precession</b></td><td>Ghoomte disc pe force rotation ki direction mein 90° baad act karta hai</td><td>Pitch up → right yaw; pitch down → left yaw; left yaw → pitch up; right yaw → pitch down</td><td>Sirf pitching ya yawing ke dauraan. Contra-rotating props cancel karte hain.</td></tr>
+<tr><td><b>Spiral slipstream</b></td><td>Slipstream fuselage ke around spiral mein ghoomta hai aur fin ko left se maarta hai</td><td><b>Left</b> yaw</td><td>Throttle aur RPM ke saath zyada. Ilaaj: contra ya counter-rotating props, fixed rudder tab, thrust line thoda right, offset fin.</td></tr>
+<tr><td><b>Asymmetric blade effect</b> (P-factor)</td><td>High α pe neeche jaate (right) blade ka α aur thrust zyada</td><td><b>Left</b> yaw</td><td>Full power, kam speed (high α).</td></tr>
+</table>
+<div class="widget" data-w="gyro"></div>
+</div>
+
+<div class="topic" id="ch16-atmos"><h3>Air density ka asar</h3>
+<p>Zyada density <b>engine power</b> aur <b>propeller drag</b> dono badhati hai, lekin engine power zyada badalti hai.</p>
+<ul>
+<li><b>Engine + fixed-pitch propeller:</b> density upar → <b>RPM upar</b>; density neeche → RPM neeche.</li>
+<li>Fixed RPM pe <b>propeller ghumaane ke liye zaroori power</b>: density upar → <b>zyada power chahiye</b>; neeche → kam.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch16-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Blade angle 75% radius pe; tip tak ghatta hai (twist). Fine = chhota angle, coarse = bada. Slip = geometric − effective pitch.</li>
+<li>α = blade angle − helix angle. Fixed pitch: TAS upar → α neeche; RPM upar → α upar.</li>
+<li>CTM → fine (dominant); ATM → coarse (windmilling mein fine ki taraf).</li>
+<li>Efficiency = thrust × TAS ÷ shaft power. Fixed pitch: ek best speed. CSU: wide range pe zyada.</li>
+<li>TAS badhne pe CSU coarse karta hai. Cruise: pehle throttle, phir RPM.</li>
+<li>Windmilling = zyada drag. Feather (twin) ya fully coarse (single).</li>
+<li>Solidity: chauda chord nahi, zyada blades; contra-rotation.</li>
+<li>Clockwise prop: torque → left roll; slipstream aur P-factor → left yaw; gyro: pitch up → right yaw.</li>
+<li>Fixed pitch: density upar → RPM upar.</li>
+</ul></div>
+</div>
+</section>

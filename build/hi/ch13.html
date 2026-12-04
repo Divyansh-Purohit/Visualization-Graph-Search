@@ -1,0 +1,185 @@
+<section class="chapter" id="ch13">
+<h2>High Speed Flight</h2>
+<p class="intro">Low speed pe hum maante hain ki hawa daba (compress) nahi hoti. Speed of sound ke paas hoti hai, aur isse lift, drag, stability aur control sab badal jaate hain. Is chapter mein: Mach number, shock waves, buffet aur coffin corner, aur design ke tareeke jo in problems ko zyada speed tak dhakelte hain.</p>
+
+<div class="topic" id="ch13-sound"><h3>Speed of sound aur Mach number</h3>
+<p>Aircraft har taraf chhoti pressure waves bhejta hai. Aage wali waves hawa ko "warning" deti hain ki side ho jao (upwash). Yeh waves <b>speed of sound</b> pe chalti hain.</p>
+<div class="eq">a = √(γ R T) &nbsp;&nbsp;→&nbsp;&nbsp; a ∝ √T &nbsp;&nbsp; (SIRF temperature)</div>
+<ul>
+<li>15 °C pe: <b>340 m/s ≈ 661 kt</b>. Thanda → slow.</li>
+<li>ISA mein tropopause (36 089 ft, −56.5 °C) tak height ke saath girti hai, phir constant.</li>
+</ul>
+<div class="eq">Mach number M = TAS ÷ a (local speed of sound)</div>
+<p>Mach number batata hai ki aapke around ka flow kitna "compressible" hai.</p>
+<ul>
+<li><b>Constant IAS pe climb:</b> TAS badhta, a ghatta → <b>Mach badhta</b>. Toh constant-IAS climb mein M<sub>MO</sub> cross ho sakta hai. Kisi <b>changeover altitude</b> pe constant Mach pe switch karte ho (thandi hawa → kam changeover altitude).</li>
+<li><b>Constant Mach:</b> descent → TAS badhta (garam hawa) aur IAS badhta. Climb → tropopause tak TAS ghatta.</li>
+<li><b>Constant TAS climb:</b> tropopause tak Mach badhta, phir constant.</li>
+<li><b>Fixed flight level aur IAS</b> pe Mach temperature pe depend <b>nahi</b> karta (TAS aur a dono √T ke saath badalte hain).</li>
+</ul>
+<div class="widget" data-w="machcalc"></div>
+</div>
+
+<div class="topic" id="ch13-regimes"><h3>Speed ranges</h3>
+<ul>
+<li><b>M<sub>FS</sub></b> (free stream Mach) = aircraft ka Mach number, Machmeter pe dikhta hai.</li>
+<li><b>M<sub>L</sub></b> (local Mach) = aircraft pe kisi jagah flow ki speed. Wing ke upar hawa tez hoti hai, toh M<sub>L</sub> M<sub>FS</sub> se zyada ho sakta hai.</li>
+</ul>
+<table>
+<tr><th>Range</th><th>Lagbhag Mach</th><th>Local flow</th></tr>
+<tr><td>Subsonic</td><td>~0.75 ke neeche (M<sub>CRIT</sub> ke neeche)</td><td>saare M<sub>L</sub> &lt; 1</td></tr>
+<tr><td>Transonic</td><td>~0.75 se ~1.2</td><td>kuch subsonic, kuch supersonic</td></tr>
+<tr><td>Supersonic</td><td>~1.2 ke upar</td><td>saare M<sub>L</sub> &gt; 1</td></tr>
+</table>
+<p>Compressibility lagbhag M 0.4 se matter karne lagti hai.</p>
+</div>
+
+<div class="topic" id="ch13-waves"><h3>Pressure waves, shock waves, Mach cone</h3>
+<p>Object jitna tez, hawa ko utni kam warning. Upwash steep hota hai aur aage hawa jama hoti hai. M 1.0 pe object apni hi waves ke saath chalta hai: koi warning nahi. Aage ki hawa ek patli line pe achanak pressure, density aur temperature mein jump karti hai: <b>shock wave</b>. Supersonic pe upwash ya downwash nahi hota.</p>
+<div class="widget" data-w="machcone"></div>
+<h4>Mach angle aur Mach cone</h4>
+<div class="eq">sin μ = a ÷ TAS = 1 ÷ M</div>
+<ul>
+<li>M 1.0 pe μ = 90°. Zyada Mach → <b>chhota</b> μ (patla cone).</li>
+<li>3-D mein waves <b>Mach cone</b> banati hain. Uske andar <b>zone of influence</b>. Bahar ki hawa ko koi warning nahi.</li>
+<li>Asli aircraft ka aage wala shock oblique shock hota hai, jiska angle μ se thoda <b>zyada</b>.</li>
+<li><b>Sonic bang:</b> shock waves zameen tak pahunchti hain aur aircraft ki ground speed se chalti hain.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-mcrit"><h3>Critical Mach number aur wing pe shocks</h3>
+<p>Wing upar hawa tez karke lift banati hai. M<sub>FS</sub> 0.84 pe sabse tez local flow M 1.05 bhi ho sakta hai.</p>
+<div class="box key"><b>Critical Mach number (M<sub>CRIT</sub>)</b>Woh free stream Mach jis pe <b>kahin</b> local flow pehli baar M 1.0 pahunchta hai. Sabse zyada speed jahan kahin supersonic flow nahi, toh M<sub>CRIT</sub> pe <b>abhi shock wave nahi</b>. Mota wing ya zyada α → <b>kam</b> M<sub>CRIT</sub>.</div>
+<ul>
+<li>M<sub>CRIT</sub> ke thoda upar: upar supersonic flow ka chhota pocket, jo <b>normal shock wave</b> pe khatam hota hai (shock supersonic area ke peeche).</li>
+<li>Aur tez: pocket bada, shock peeche. Neeche ki surface ka shock baad mein banta hai (kam curvature) lekin trailing edge pe pehle pahunchta hai.</li>
+<li>M 1.0 pe dono shocks trailing edge pe. M 1.0 ke thoda upar aage <b>bow wave</b> banti hai. Pehle detached, phir paas aati hai. Sharp leading edge pe attach ho jaati hai (chhote edge angle pe jaldi).</li>
+</ul>
+<div class="widget" data-w="transonic"></div>
+<h4>Transonic region mein lift aur drag ka kya hota hai (fixed α)</h4>
+<table>
+<tr><th>M</th><th>Picture</th><th>C<sub>L</sub></th><th>C<sub>D</sub></th></tr>
+<tr><td>0.75</td><td>subsonic, CP kaafi aage</td><td>achha, badh raha</td><td>badhna shuru</td></tr>
+<tr><td>0.81</td><td>upar shock aaya, CP thoda peeche</td><td>achha (peak)</td><td>tezi se badh raha</td></tr>
+<tr><td>0.89</td><td>shock upar ka suction kharab karta, peeche lift negative, CP phir aage</td><td><b>girta</b> (shock stall)</td><td>abhi bhi badh raha</td></tr>
+<tr><td>0.98</td><td>shocks trailing edge pe, flow lagbhag poora supersonic, CP peeche</td><td>wapas badhta</td><td>lagbhag maximum</td></tr>
+<tr><td>1.4</td><td>bow wave, upar neeche pressure similar</td><td>girta</td><td>girta</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch13-shocktypes"><h3>Normal, oblique aur expansion waves</h3>
+<p><b>Normal</b> shock flow se 90° pe hota hai. Hawa bina mude seedhi guzarti hai. Normal shocks aircraft ke M 1.0 pahunchne se <b>pehle</b> bhi ban sakte hain: jab bhi supersonic flow bina direction badle subsonic ho.</p>
+<!--svg:waves_table|Oblique shock (flow apne andar mudta) vs expansion fan (flow door mudta)-->
+<table>
+<tr><th></th><th>Oblique shock</th><th>Normal shock</th><th>Expansion wave</th></tr>
+<tr><td>Flow direction</td><td>flow ki taraf <b>andar</b> mudta</td><td>koi change nahi</td><td><b>door</b> mudta</td></tr>
+<tr><td>Peeche speed</td><td>kam, <b>abhi bhi supersonic</b></td><td><b>subsonic</b> (aage ke 1/M jitna: 1.25 → 0.8)</td><td>zyada supersonic</td></tr>
+<tr><td>Pressure, density</td><td>badhte</td><td>bahut badhte</td><td>ghatte</td></tr>
+<tr><td>Temperature</td><td>badhta</td><td>badhta</td><td>ghatta</td></tr>
+<tr><td>Energy (total pressure)</td><td>ghatti</td><td>bahut ghatti</td><td>koi change nahi (shock nahi)</td></tr>
+</table>
+<ul>
+<li>Normal shock mein sabse kam energy waste tab, jab aage ka flow <b>bas thoda</b> supersonic ho.</li>
+<li>Body se door weak oblique shock <b>Mach line</b> ban jaata hai.</li>
+<li>Subsonic hawa sharp convex corner nahi mud sakti (separate ho jaati hai). Supersonic hawa <b>mud sakti hai</b>, <b>expansion waves</b> se expand hokar.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-effects"><h3>Shock waves ke effects</h3>
+<p>Shock pe pressure jump boundary layer ko mota karta hai aur aksar <b>separate</b> karta hai. Zyaadatar bure effects isi <b>shock-induced separation</b> se aate hain.</p>
+<h4>Lift</h4>
+<ul>
+<li>Lagbhag M 0.4 se M<sub>CRIT</sub> tak fixed α pe C<sub>L</sub> <b>badhta</b> hai. Streamlines nose ke paas der se aur tezi se mudti hain, zyada suction. Lift curve steep hoti hai.</li>
+<li>Lekin M 0.4 ke upar <b>C<sub>LMAX</sub> aur stalling angle girte hain</b>, kyunki separation jaldi aata hai. Isliye high altitude pe stall speed (EAS) badhti hai.</li>
+<li><b>Shock stall:</b> shock ke peeche separation → lift loss aur buffet. Mote, cambered, straight wings pe sabse bura; patle, swept wings pe kaafi halka. Airliners transonic ke neeche wale hisse mein cruise karte hain, upar ek chhote shock ke saath.</li>
+</ul>
+<h4>Drag</h4>
+<ul>
+<li>M<sub>CRIT</sub> ke upar <b>wave drag</b> judta hai: <b>energy drag</b> (shock pe energy heat ban jaati hai) aur <b>separation</b>.</li>
+<li><b>Drag divergence Mach number:</b> jahan drag tezi se badhna shuru hota hai. M<sub>CRIT</sub> ke paas aur hamesha uske <b>upar</b>.</li>
+<li>M 0.89 se 1.2 ka drag "hump" trailing-edge shocks, separation aur bow wave se aata hai. Transonic mein L/D<sub>MAX</sub> girta hai.</li>
+</ul>
+<h4>Centre of pressure aur Mach tuck</h4>
+<ul>
+<li>Overall CP <b>peeche</b> jaata hai (supersonic pe <b>50% chord</b> tak), raaste mein irregular.</li>
+<li>Root (mota, kam M<sub>CRIT</sub>) pe shock pehle aata hai, toh root lift girti hai. CP tip ki taraf jaata hai, jo swept wing pe <b>peeche</b> bhi hai.</li>
+<li>Kam root lift → tail pe kam downwash → tail zyada lift karti hai.</li>
+<li>Result: nose-down pitch, jise <b>Mach tuck / high-speed tuck / tuck under</b> kehte hain. Stick force gradient unstable: speed badhne pe kam push (ya pull bhi) chahiye.</li>
+</ul>
+<h4>Controls</h4>
+<ul>
+<li>Deflect kiya control M<sub>CRIT</sub> kam karta hai. Uske aage shock ho toh uske upar separation hota hai, aur shock ke aage ka pressure woh badal nahi sakta. Toh <b>effectiveness girti hai</b>.</li>
+<li>Ilaaj: <b>all-moving (slab) tailplane</b>, <b>roll spoilers</b>, vortex generators, Mach-sensitive artificial feel, fully powered controls.</li>
+<li><b>Control buzz:</b> hinge ke paas shock aage-peeche koodta hai → tez hinge-moment changes → oscillation. Ilaaj: trailing-edge strips, dampers, stiff control circuit.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-buffet"><h3>Buffet, aerodynamic ceiling, coffin corner</h3>
+<p>Shock-induced separation aircraft ko hilata hai (<b>high-speed buffet</b>). Dynamic pressure zyada hai, toh structure ko nuksaan ho sakta hai. Isse poori tarah bachna hai, safety margin ke saath.</p>
+<ul>
+<li><b>Low-speed side:</b> constant EAS pe climb se Mach badhta, C<sub>LMAX</sub> girta, toh altitude ke saath <b>1g stall speed badhti</b> (pehle constant, phir badhti).</li>
+<li><b>High-speed side:</b> ek Mach hai jahan shock stall shuru hota hai. Altitude ke saath us Mach ka EAS girta hai, toh zaroori C<sub>L</sub> (α) badhta hai, jo buffet Mach ko aur kam karta hai.</li>
+<li>Dono boundaries paas aati hain. Jahan 1g pe sirf ek hi speed possible ho, woh <b>aerodynamic ceiling</b> hai, jise <b>coffin corner</b> bhi kehte hain. Wahan koi bhi speed change, bank ya gust se stall ya buffet hoga.</li>
+<li><b>Buffet margin:</b> regulations kam se kam <b>0.3g</b> maangte hain ("1.3g altitude" ke neeche udo). 1.3g ≈ 40° bank.</li>
+<li>Saari boundaries <b>kharab</b> hoti hain: zyada <b>weight</b>, zyada <b>load factor</b> (bank, gust), zyada <b>altitude</b>, <b>forward CG</b>.</li>
+</ul>
+<div class="widget" data-w="buffet"></div>
+<div class="box tip"><b>Buffet onset chart</b>Load factor (1.3g) → weight → CG → Mach se 1.3g altitude padho. Ya 1g aur flight level se low- aur high-speed buffet Mach padho. Book ka example: 110 t, CG 30%, M 0.8 → 1.3g altitude FL405; FL350 pe low-speed buffet M 0.555, aur M<sub>MO</sub> 0.84 ke neeche koi high-speed limit nahi; M 0.8 pe 54° bank (1.7g) pe buffet.</div>
+</div>
+
+<div class="topic" id="ch13-delay"><h3>Compressibility delay karna: design methods</h3>
+<p>Goal hai <b>M<sub>CRIT</sub> badhana</b> (aur uske upar ke effects naram karna).</p>
+<h4>Thin wing</h4>
+<p>Kam acceleration → zyada M<sub>CRIT</sub> (jaise 15% t/c ≈ M 0.75 vs 5% t/c ≈ M 0.85). Nuksaan: kam lift (zyada take-off aur landing speeds), same strength ke liye bhaari spars, fuel, flaps aur landing gear ke liye kam jagah.</p>
+<h4>Sweepback</h4>
+<!--svg:sweep|Pressure pattern sirf leading edge ke across wale speed component se banta hai-->
+<ul>
+<li>Sirf leading edge se 90° wala velocity component (<b>V cos Λ</b>) pressures banata hai. Yeh free stream se slow hai → <b>zyada M<sub>CRIT</sub></b>.</li>
+<li>Ya aise socho: hawa same thickness pe lamba raasta chalti hai, toh wing <b>effectively patla</b> hai.</li>
+<li>Thin wing jaisa, par strength aur fuel space khoye bina. Bonus: <b>flat lift curve</b> → gusts ke liye kam sensitive (kam g change).</li>
+<li>Nuksaan: zyada α pe kam C<sub>LMAX</sub> (lamba run, tail strike risk, kharab view), <b>tip stall → pitch-up → deep stall</b> (stick pusher chahiye), swept hinge lines se controls aur flaps kam effective (complex high-lift devices chahiye), zyada Mach tuck.</li>
+</ul>
+<h4>Vortex generators</h4>
+<p>Chhote vanes jo tip vortices banate hain. Yeh tez free-stream hawa ko boundary layer mein milate hain aur use energy dete hain, taaki woh shock ke pressure rise se kam separation ke saath guzar sake. Aksar control surfaces ke aage lagaye jaate hain.</p>
+<h4>Area rule</h4>
+<p>Transonic drag ka bada hissa interference drag hai. Length ke along cross-sectional area <b>smooth</b> rakho, bina humps ke: jahan wing aur tail judte hain, wahan fuselage ko "kamar" jaisa patla karo.</p>
+<h4>Mach trim</h4>
+<p>Stable stick force gradient rakhne ke liye Mach tuck ka ilaaj. Sirf high Mach pe kaam karta hai: automatically elevator upar, trimming tailplane ki incidence kam, ya CG peeche (fuel tail tank mein), trim change cancel karne se <b>zyada</b>. T-tail (downwash se bahar) bhi madad karti hai, par deep stall ka risk laati hai.</p>
+<h4>Supercritical aerofoil</h4>
+<!--svg:supercritical|Conventional vs supercritical section-->
+<p>Blunt nose, mota, flat top, S-shaped camber line, mota trailing edge. Flat top hawa kam tez karta hai, toh shocks der se bante hain aur <b>chhote aur weak</b> hote hain, loading zyada even.</p>
+<ul>
+<li><b>Fayde:</b> kam sweep chahiye; mota = stiff, strong aur halka, toh zyada aspect ratio; zyada fuel space. Zyada payload (same speed, kam fuel) ya zyada speed (same drag) ke liye use karo.</li>
+<li><b>Nuksaan:</b> low speed pe kharab (kam C<sub>LMAX</sub>, complex leading-edge devices chahiye); aft loading se bada nose-down pitching moment → trim drag; shock buffet se severe oscillation ho sakta hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-heat"><h3>Aerodynamic heating</h3>
+<p>Hawa compress hone (stagnation point, shock waves) ya ragadne (boundary layer friction) se garam hoti hai. Skin <b>M 1.0 pe lagbhag 40 °C</b> garam hoti hai. Yeh sirf <b>M 2.0</b> ke aas-paas matter karta hai, jo aluminium alloys ki practical limit hai (heat treatment aur fatigue life kharab). Usse tez ke liye titanium ya stainless steel.</p>
+</div>
+
+<div class="topic" id="ch13-sweepfacts"><h3>Sweepback fact sheet</h3>
+<ul>
+<li><b>Sweep angle:</b> 25% chord line aur root chord ke perpendicular ke beech.</li>
+<li><b>Purpose:</b> M<sub>CRIT</sub> badhana. Baaki lagbhag sab side effects hain, zyaadatar bure.</li>
+<li>Tip stall (wing fences, vortilons, saw-tooth leading edges se kam karo) → pitch-up → super stall → stick pusher chahiye. Stall ke paas aileron aur coordinated rudder se wings level rakho (sirf rudder bahut roll deta hai).</li>
+<li>Kam efficient: diye α pe kam C<sub>L</sub>; zyada α pe kam C<sub>LMAX</sub>; flat lift curve. Isliye: complex high-lift devices (inboard pe sabse kam efficient leading-edge device, taaki root pehle stall ho) aur swept fin (fin stall delay karne ke liye).</li>
+<li>Zyada α pe udna padta hai (low speed pe sabse zyada dikhta hai). Gusts ke liye kam sensitive.</li>
+<li>Directional stability mein chhota <b>+</b>; lateral stability mein bada <b>+</b>.</li>
+<li>M<sub>CRIT</sub> ke upar Mach tuck → Mach trim chahiye. Hinge lines flow se 90° pe nahi → controls kam effective.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch13-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Speed of sound sirf √T pe; 15 °C pe 661 kt. M = TAS/a. Constant-IAS climb → Mach badhta.</li>
+<li>M<sub>CRIT</sub>: pehla local M 1.0, abhi shock nahi. Mota ya zyada α → kam. Drag divergence M<sub>CRIT</sub> ke thoda upar.</li>
+<li>Normal shock: peeche subsonic, pressure, temperature aur density ka bada jump, badi energy loss. Oblique: flow mudta, supersonic reh sakta. Expansion: tez, p/ρ/T kam, koi loss nahi.</li>
+<li>sin μ = 1/M.</li>
+<li>Shock stall → buffet, lift loss. CP peeche → Mach tuck → Mach trim.</li>
+<li>Coffin corner: low-speed aur high-speed buffet milte hain. 0.3g margin rakho. Weight, g, altitude aur forward CG ise kharab karte hain.</li>
+<li>M<sub>CRIT</sub> badhao: thin wing, sweepback, supercritical section. Saath mein vortex generators, area rule.</li>
+</ul></div>
+</div>
+</section>

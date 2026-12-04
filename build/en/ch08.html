@@ -1,0 +1,128 @@
+<section class="chapter" id="ch8">
+<h2>High Lift Devices</h2>
+<p class="intro">Flaps, slats and slots: how they raise C<sub>L MAX</sub> so the aeroplane can take off and land slower, and how pilots should use them.</p>
+
+<div class="topic" id="ch8-why"><h3>Why we need them</h3>
+<p>High lift devices make take-off and landing distances shorter. That means heavier take-offs from a given runway, and more payload.</p>
+<ul>
+<li>Take-off and landing speeds must keep a safe margin above the stall (for example 1.2 V<sub>S1</sub> for take-off, 1.3 V<sub>S0</sub> for landing).</li>
+<li>Stall speed depends on C<sub>L MAX</sub>. Higher C<sub>L MAX</sub> → lower stall speed → lower take-off/landing speeds → shorter distances.</li>
+<li>Camber raises C<sub>L MAX</sub>, but a highly cambered wing has high drag and needs a very nose-down attitude in the cruise.</li>
+</ul>
+<div class="box key"><b>The idea</b>Use a low-camber wing for an efficient cruise. Add camber only for take-off and landing with hinged parts: <b>flaps</b>.</div>
+<p>A flap is a hinged part of the trailing or leading edge that can be deflected down to add camber. Slow aeroplanes usually have only trailing edge flaps; fast ones usually have both.</p>
+</div>
+
+<div class="topic" id="ch8-te"><h3>Trailing edge flaps</h3>
+<!--svg:flap_types|The four common trailing edge flaps-->
+<table>
+<tr><th>Type</th><th>How it works</th><th>Lift</th><th>Drag</th></tr>
+<tr><td><b>Plain</b></td><td>Rear of the wing simply hinges down.</td><td>Good increase</td><td>Fairly high. Used on slow aircraft.</td></tr>
+<tr><td><b>Split</b></td><td>Only the lower surface hinges down; the top stays put.</td><td>Like plain; slightly more at high α (top camber unchanged, so separation is delayed)</td><td><b>Highest</b> (deep wake)</td></tr>
+<tr><td><b>Slotted</b></td><td>A gap opens between wing and flap. High-pressure air from below flows over the flap and <b>re-energises</b> the boundary layer.</td><td>Bigger than plain/split</td><td>Much less. More complex.</td></tr>
+<tr><td><b>Fowler</b></td><td>Slides <b>back</b> first (more wing area), then down (more camber). Can be slotted, even triple-slotted.</td><td><b>Greatest</b></td><td><b>Least</b></td></tr>
+</table>
+<p>Fowler flap downside: biggest change in pitching moment (the chord grows backwards).</p>
+<div class="widget" data-w="flaps"></div>
+<h4>More flap = less benefit, more drag</h4>
+<p>Each extra degree of flap gives <b>less extra lift</b> and <b>more extra drag</b> than the one before. <b>Any</b> amount of flap adds drag.</p>
+</div>
+
+<div class="topic" id="ch8-effects"><h3>What trailing edge flaps change</h3>
+<h4>C<sub>L MAX</sub> and stall angle</h4>
+<p>With flap down, <b>C<sub>L MAX</sub> goes up</b> but the <b>stall angle goes down</b>. Why? Lowering the flap tilts the effective chord line, so the <b>effective</b> angle of attack is bigger than the angle we plot (we always plot α of the basic, flap-up section).</p>
+<h4>Drag</h4>
+<p>Split flap gives the most drag, Fowler the least. For <b>take-off</b> you want little drag (better acceleration). For <b>landing</b> drag helps you slow down, and it also improves speed stability on the approach.</p>
+<h4>Lift / drag ratio</h4>
+<p>Flaps add lift and drag, but drag goes up by a bigger <b>proportion</b>, so <b>L/D<sub>MAX</sub> falls</b>. With flaps down: shorter range, <b>smaller climb angle</b>, <b>steeper glide</b>.</p>
+<h4>Pitching moment</h4>
+<p>Two effects fight each other:</p>
+<ul>
+<li><b>CP moves back</b> (more lift near the flap) → <b>nose-down</b>. Fowler: even more.</li>
+<li><b>More downwash</b> on the tailplane → tail angle of attack smaller → <b>nose-up</b>.</li>
+</ul>
+<p>The result depends on flap type, wing position and tail position: nose-up, nose-down or almost nothing. A <b>T-tail</b> feels less of the downwash change, so it usually gets a <b>nose-down</b> change.</p>
+<h4>Attitude</h4>
+<p>At the same speed, flap gives more lift, so the angle of attack must be reduced: the aeroplane flies <b>more nose-down</b>. Nice on the approach: better view of the runway.</p>
+</div>
+
+<div class="topic" id="ch8-le"><h3>Leading edge devices</h3>
+<!--svg:le_devices|Krueger flap and leading edge slat-->
+<p>Fast wings have a thin, sharp, low-camber leading edge. At quite low α the flow can separate just behind it. Leading edge devices fix this.</p>
+<h4>Leading edge flaps</h4>
+<ul>
+<li><b>Krueger flap:</b> part of the lower surface that hinges forward and down. Less efficient, so used <b>inboard</b> on swept wings to make the <b>root stall first</b>.</li>
+<li><b>Variable camber flap:</b> changes shape as it extends, giving a better leading edge. More efficient.</li>
+<li>Leading edge flaps are usually only <b>fully out or fully in</b>.</li>
+</ul>
+<p>Main effect: delay separation → <b>higher stall angle and higher C<sub>L MAX</sub></b>. A little more lift at lower α too (more camber).</p>
+<h4>Slots and slats</h4>
+<p>A <b>slot</b> is a gap from the lower to the upper surface near the leading edge. A <b>slat</b> is a small extra aerofoil that moves forward to create the slot.</p>
+<ul>
+<li>High-pressure air from below rushes through the narrowing gap and adds <b>energy to the boundary layer</b> on top.</li>
+<li>Separation is delayed to about <b>25°</b>. The lift curve is <b>extended</b> to a higher stall angle and higher C<sub>L MAX</sub>.</li>
+<li>The slat flattens the sharp low-pressure peak on the nose into a gentler one, so the boundary layer doesn't thicken suddenly. The total suction stays the same or more, and the peak doesn't move forward, so the <b>pitching moment barely changes</b>.</li>
+<li>A fixed slot adds drag at high speed, so most slats open and close, usually with the trailing edge flap lever.</li>
+</ul>
+<h4>Automatic slots</h4>
+<p>On some small aircraft, slats move by themselves. At low α, high pressure at the stagnation point holds them shut. At high α, suction on top pulls them forward. Used as stall protection.</p>
+<h4>Downside of slots</h4>
+<p>A slot gives a C<sub>L MAX</sub> increase like a flap, but only at a <b>much higher angle of attack</b>. The aeroplane is very <b>nose-high</b> at low speed, which can block the view on the approach.</p>
+<p>Leading edge devices change drag and pitching moment much less than trailing edge flaps.</p>
+</div>
+
+<div class="topic" id="ch8-combined"><h3>Using both, and operating them</h3>
+<p>Big airliners use <b>both</b>. Trailing edge flaps shift the lift curve up (more C<sub>L</sub> at each α); slats extend it to a higher α. Together they give the highest C<sub>L MAX</sub>.</p>
+<h4>Sequence</h4>
+<p>A trailing edge flap increases <b>upwash</b> at the leading edge too. On a thin high-speed wing already at a fairly high α, that could stall it. So:</p>
+<div class="box key"><b>Order</b>Extending: <b>leading edge first</b>, then trailing edge.<br>Retracting: <b>trailing edge first</b>, then leading edge.</div>
+<h4>Asymmetry</h4>
+<p>If one side's flaps move and the other's don't, the lift difference gives <b>roll</b> (fight with aileron) and the drag difference gives <b>yaw</b> (fight with rudder). Many systems compare both sides and stop movement if one side fails.</p>
+<h4>Flap load relief</h4>
+<p>On big jets, flaps won't extend if the speed is above <b>V<sub>FE</sub></b>. Once the speed drops, they extend automatically.</p>
+</div>
+
+<div class="topic" id="ch8-choice"><h3>Choosing the flap setting</h3>
+<table>
+<tr><th>Phase</th><th>What matters</th><th>Choice</th></tr>
+<tr><td><b>Take-off</b></td><td>Low lift-off speed (needs high C<sub>L MAX</sub>) <b>and</b> good acceleration (needs low drag)</td><td>An <b>optimum medium</b> setting. Leading edge devices are used (more C<sub>L MAX</sub> with little drag).</td></tr>
+<tr><td><b>Climb</b></td><td>A minimum climb gradient is required; flap reduces it</td><td>If climb is limiting, use <b>less flap</b>, even if the take-off run is longer.</td></tr>
+<tr><td><b>Landing</b></td><td>Low touchdown speed and good deceleration</td><td><b>Large flap</b> (high C<sub>L MAX</sub> and helpful drag) plus leading edge devices.</td></tr>
+</table>
+</div>
+
+<div class="topic" id="ch8-manage"><h3>Managing flaps: retraction and extension</h3>
+<div class="widget" data-w="flapseq"></div>
+<h4>Retracting after take-off</h4>
+<ol>
+<li>Accelerate first (A → B on the flap-down curve).</li>
+<li>Then retract while raising α to keep C<sub>L</sub> the same (B → C on the flap-up curve).</li>
+</ol>
+<p>If you retract with no change in α or speed, C<sub>L</sub> drops and the aircraft <b>sinks</b>. Don't retract until the IAS is high enough. During retraction:</p>
+<ul>
+<li>The pitch change depends on which wins: wing pressure change (nose-up) or less downwash on the tail (nose-down).</li>
+<li>Drag falls, so acceleration improves.</li>
+<li>Flaps retract in stages over some time. If acceleration is poor (heavy, hot and high), you need a noticeable α increase to stop sinking. Most modern jets accelerate well, so little α change is needed.</li>
+</ul>
+<h4>Extending before landing</h4>
+<ol>
+<li>Extend while lowering α to keep C<sub>L</sub> the same (A → B).</li>
+<li>Then slow down (B → C).</li>
+</ol>
+<p>If you extend without lowering α, C<sub>L</sub> jumps and the aircraft <b>balloons</b> (climbs).</p>
+</div>
+
+<div class="topic" id="ch8-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>High lift devices raise C<sub>L MAX</sub> → lower stall speed → shorter take-off and landing.</li>
+<li>Trailing edge flaps: more C<sub>L</sub> at every α, higher C<sub>L MAX</sub>, <b>lower stall angle</b>, more drag, lower L/D<sub>MAX</sub>, flatter (nose-down) attitude.</li>
+<li>Lift: Fowler &gt; slotted &gt; split ≈ plain. Drag: split &gt; plain &gt; slotted &gt; Fowler.</li>
+<li>Slats/slots: re-energise the boundary layer, <b>higher stall angle</b> (~25°) and C<sub>L MAX</sub>, nose-high attitude, little pitch change.</li>
+<li>Krueger flaps inboard help the root stall first.</li>
+<li>Leading edge out first, in last.</li>
+<li>Take-off: medium flap. Climb-limited: less flap. Landing: full flap.</li>
+<li>Retract: accelerate, then retract while raising α. Extend: lower α while extending, then slow down.</li>
+</ul></div>
+</div>
+</section>

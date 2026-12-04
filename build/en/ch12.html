@@ -1,0 +1,165 @@
+<section class="chapter" id="ch12">
+<h2>Flight Mechanics</h2>
+<p class="intro">How the four forces balance in level flight, climbs, descents, glides and turns, and what happens when one engine fails on a twin (V<sub>MC</sub>, critical engine).</p>
+
+<div class="topic" id="ch12-level"><h3>Straight and level flight</h3>
+<p>Steady (unaccelerated) flight = <b>equilibrium</b>: up forces = down forces, forward = backward, and all moments = 0.</p>
+<ul>
+<li><b>Weight</b> acts through the CG, straight down.</li>
+<li><b>Lift</b> acts through the CP, at 90° to the flight path.</li>
+<li><b>Thrust</b> and <b>drag</b>: here taken as parallel to the flight path.</li>
+</ul>
+<p>Level flight: <b>L = W</b> (by trim) and <b>T = D</b> (by throttle). L/D is typically 10–20.</p>
+<h4>The tailplane's job</h4>
+<p>CP and CG rarely coincide. The CP moves forward as α increases (low speed) and the CG moves as fuel burns. Usually the CP is <b>ahead</b> of the CG at low speed (nose-up moment) and <b>behind</b> it at high speed (nose-down). The tailplane balances this:</p>
+<ul>
+<li>Down load: <b>Lift − tail force = Weight</b> (wing must lift more).</li>
+<li>Up load: <b>Lift + tail force = Weight</b>.</li>
+</ul>
+<p>For constant lift, each IAS has its own α (α falls as speed rises). To fly faster (above V<sub>MD</sub>), more thrust is needed. With full throttle, where thrust meets drag is the <b>maximum level speed</b>.</p>
+</div>
+
+<div class="topic" id="ch12-climb"><h3>Climbing</h3>
+<!--svg:climb_glide|Forces in a steady climb and a glide-->
+<p>In a steady climb at angle γ, weight splits into W cos γ (against lift) and W sin γ (backwards, with drag).</p>
+<div class="eq">L = W cos γ &nbsp;&nbsp;&nbsp; T = D + W sin γ &nbsp;&nbsp;&nbsp; sin γ = (T − D) ÷ W</div>
+<ul>
+<li>In a climb, <b>lift is less than weight</b>, and <b>thrust is more than drag</b>. (In a vertical climb, lift = 0 and thrust holds all the weight.)</li>
+<li>Climb angle depends on <b>excess thrust (T − D)</b> and weight.</li>
+<li>Best climb <b>angle</b> speed <b>V<sub>X</sub></b>: where T − D is biggest. Jet (thrust nearly constant): V<sub>X</sub> ≈ V<sub>MD</sub>. Propeller (thrust falls with speed): V<sub>X</sub> below V<sub>MD</sub>.</li>
+<li>Climb angle <b>falls</b> with: more weight, more drag (flaps, gear), higher altitude and temperature (less thrust). Drag at a given IAS doesn't change with altitude.</li>
+</ul>
+<div class="widget" data-w="climb"></div>
+</div>
+
+<div class="topic" id="ch12-descent"><h3>Descending and the emergency descent</h3>
+<ul>
+<li>Power-on descent: W sin γ acts <b>forward</b>, adding to thrust. <b>Lift &lt; weight</b>, <b>thrust &lt; drag</b>.</li>
+<li>Lower the nose at constant thrust → speed rises until drag balances again. Close the throttle → lower the nose more to keep the same IAS.</li>
+</ul>
+<h4>Emergency descent (e.g. pressurisation failure)</h4>
+<p>Increase the rate of descent by: closing throttles, adding drag (speed brakes, gear at/below V<sub>LO</sub>), and lowering the nose to go faster (up to M<sub>MO</sub>/V<sub>MO</sub>, or V<sub>LE</sub> with gear down).</p>
+<ul>
+<li>Gear down gives the highest <b>overall</b> rate, but if V<sub>LO</sub> is well below cruise speed you must first slow down, wasting time at high altitude.</li>
+<li>Usually better: idle, speed brakes, nose down, accelerate straight away to M<sub>MO</sub>. As you descend at M<sub>MO</sub>, IAS rises; when it reaches V<sub>MO</sub>, raise the nose to stay at V<sub>MO</sub>.</li>
+<li>Reduce the rate of descent gradually approaching the level-off altitude.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-glide"><h3>Gliding</h3>
+<p>Only three forces: lift, weight, drag. The forward part of weight (W sin γ) balances drag.</p>
+<ul>
+<li><b>Glide angle depends ONLY on L/D.</b> Best (flattest) glide at <b>L/D<sub>MAX</sub></b>, flown at <b>V<sub>MD</sub></b>. Faster or slower = steeper.</li>
+<li><b>Glide distance = height × L/D</b> (still air).</li>
+<li><b>Weight:</b> L/D<sub>MAX</sub> doesn't change, so the <b>same glide distance</b>; but V<sub>MD</sub> is higher, so the glide is <b>faster</b> with a <b>higher rate of descent</b>.</li>
+<li><b>Wind:</b> headwind reduces ground distance, tailwind increases it. Wind has no effect on rate of descent.</li>
+<li><b>Configuration:</b> flaps, spoilers, gear lower L/D → steeper glide, shorter range.</li>
+<li><b>Minimum rate of descent</b> (longest time in the air) at <b>V<sub>MP</sub></b>, slower than V<sub>MD</sub>. (V<sub>MD</sub> ≈ 1.32 V<sub>MP</sub>.)</li>
+</ul>
+<div class="widget" data-w="glide"></div>
+</div>
+
+<div class="topic" id="ch12-turn"><h3>Turning</h3>
+<p>To turn, a force towards the centre is needed: the <b>centripetal force</b>. Banking tilts the lift; its <b>horizontal part</b> turns the aircraft. Its vertical part must still equal weight, so α (and total lift) must increase.</p>
+<div class="eq">L cos φ = W &nbsp;&nbsp; L sin φ = W V² ÷ (g r) &nbsp;&nbsp; tan φ = V² ÷ (g r)</div>
+<div class="eq">Radius r = V² ÷ (g tan φ) &nbsp;&nbsp;&nbsp; Rate = V ÷ r = g tan φ ÷ V</div>
+<div class="widget" data-w="turn"></div>
+<ul>
+<li><b>Rate 1</b> = 180°/min = 3°/s (2 minutes for 360°). Rate 2 = 6°/s.</li>
+<li>Constant TAS, more bank → smaller radius, faster rate (but more g).</li>
+<li>Constant bank, more speed → bigger radius, slower rate. <b>Double the speed → 4× radius, ½ rate.</b></li>
+<li>Slower speed → smaller radius and faster rate without more g.</li>
+<li>For a constant rate of turn, the bank angle depends on TAS.</li>
+<li>A given TAS and bank give the same rate and radius in <b>any</b> aircraft, at any weight. Weight doesn't change the bank angle (lift and centripetal force both scale with weight).</li>
+</ul>
+<h4>Load factor in a turn</h4>
+<div class="eq">n = L ÷ W = 1 ÷ cos φ</div>
+<p>Depends <b>only on bank angle</b>, rising faster and faster. 60° = 2g. A jet's 2.5g limit is reached at about <b>67°</b>.</p>
+<h4>Limits on turning</h4>
+<ul>
+<li><b>Strength (g) limit:</b> limit load factor sets a maximum bank, so a minimum radius at each TAS.</li>
+<li><b>Stall limit:</b> at a given speed, more bank needs more α, until the stall angle. Depends on weight.</li>
+<li><b>Thrust limit:</b> more lift → more induced drag → more thrust needed, until full throttle.</li>
+<li>Minimum radius (with enough thrust) is where the stall and strength limits meet: at <b>V<sub>A</sub></b>. Heavier → bigger minimum radius.</li>
+</ul>
+<h4>Coordination</h4>
+<!--svg:slip_skid|The inclinometer ball in a right turn-->
+<p>Adverse yaw, torque, gyroscopic effects, asymmetric thrust and slipstream can make the aircraft slip or skid. The ball shows it; the miniature aircraft shows rate of turn. <b>"Step on the ball"</b>: press the rudder on the side the ball has moved to.</p>
+<ul>
+<li><b>Slipping turn:</b> slipping towards the inside, ball to the inside.</li>
+<li><b>Skidding turn:</b> sliding towards the outside, ball to the outside.</li>
+</ul>
+<div class="widget" data-w="bankdrag"></div>
+</div>
+
+<div class="topic" id="ch12-asym"><h3>Asymmetric thrust: engine failure on a twin</h3>
+<p>When an engine fails: speed decays, the nose drops, and most importantly the aircraft <b>yaws towards the dead engine</b>. First action: <b>STOP THE YAW</b> (with rudder).</p>
+<ul>
+<li>Yawing moment = live engine thrust × thrust arm + dead engine drag × its arm.</li>
+<li>Rudder moment = rudder force × rudder arm (fin CP to CG). Rudder force depends on deflection and <b>IAS²</b>.</li>
+</ul>
+<p>With full rudder, there's a speed where the rudder moment just equals the yawing moment. Below it, the aircraft yaws, then rolls (faster outer wing), into an uncontrollable spiral. Near the ground the <b>only</b> fix is to <b>close the live engine's throttle</b>. That speed is <b>V<sub>MC</sub></b> (minimum control speed).</p>
+<div class="widget" data-w="asym"></div>
+<h4>Critical engine</h4>
+<p>On propeller aircraft, at positive α the down-going blade makes more thrust (<b>P-factor</b>), moving the thrust line right of the centre line (clockwise props, viewed from behind). With both turning clockwise, the <b>right</b> engine has the longer arm. So losing the <b>left</b> engine is worse: the left is the <b>critical engine</b>. Counter-rotating propellers remove this. On a four-engined jet, either <b>outboard</b> engine is critical.</p>
+<h4>Balancing the side force</h4>
+<p>The rudder balances the moments, but its side force makes the aircraft drift. Two ways to balance it:</p>
+<table>
+<tr><th></th><th>Wings level</th><th>Bank ≤ 5° towards live engine (preferred)</th></tr>
+<tr><td>How</td><td>Aircraft sideslips; sideslip force on the keel opposes rudder force</td><td>Lift's sideways component opposes rudder force</td></tr>
+<tr><td>Instruments</td><td>Ball and turn needle centred (the exception to "ball centred = coordinated")</td><td>Turn needle centred, ball <b>half a diameter</b> towards the live engine, but <b>no</b> sideslip</td></tr>
+<tr><td>Drag/climb</td><td>High drag, poor climb; fin may stall</td><td><b>Least drag, best climb</b>, lower V<sub>MC</sub></td></tr>
+</table>
+<h4>What affects the moments</h4>
+<ul>
+<li><b>Live engine thrust:</b> more thrust (full throttle, low speed) and further out on the wing → bigger yaw. Worst at <b>low density altitude</b> (cold day, sea level).</li>
+<li><b>Dead engine drag:</b> windmilling propeller (most), stopped (less), <b>feathered (least)</b>. Close the cowl flap. (Not relevant to jets.)</li>
+<li><b>P-factor</b> (critical engine), <b>torque reaction</b> (rolls left on clockwise props).</li>
+<li><b>Slipstream lift loss</b> on the dead side → roll towards the dead engine; worse with flap.</li>
+<li><b>Sideslip</b> (wings-level method): dihedral raises the dead-side wing a bit.</li>
+<li><b>CG:</b> doesn't change the yawing moment but changes the rudder arm. <b>Aft CG = shortest arm = worst</b>.</li>
+<li><b>Weight:</b> higher α → more P-factor, fin more blanked.</li>
+<li><b>IAS:</b> the vital factor; more IAS → more rudder power.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-vmc"><h3>V<sub>MCA</sub>, V<sub>MCG</sub>, V<sub>MCL</sub></h3>
+<table>
+<tr><th>Speed</th><th>Meaning</th><th>Key conditions</th></tr>
+<tr><td><b>V<sub>MCA</sub></b> (airborne)</td><td>CAS at which, with the critical engine suddenly failed, control can be kept with ≤ 5° bank</td><td>Not more than 1.13 V<sub>SR</sub>; max take-off thrust; take-off trim; worst CG; max sea-level take-off weight; critical take-off config (gear up); out of ground effect; propeller windmilling (or feathered if auto-feather). Rudder ≤ 150 lb; no need to reduce thrust. <b>Control only, no performance.</b></td></tr>
+<tr><td><b>V<sub>MCG</sub></b> (ground)</td><td>CAS on the take-off run at which control can be kept using the <b>rudder only</b> (no nose wheel steering)</td><td>Rudder ≤ 150 lb; deviation ≤ <b>30 ft</b> from the centre line. Nose wheel steering is excluded because it's useless on slippery runways (hydroplaning from 70–90 kt). On the ground the aircraft pivots about the main gear (shorter rudder arm), so V<sub>MCG</sub> is usually higher than V<sub>MCA</sub>.</td></tr>
+<tr><td><b>V<sub>MCL</sub></b> (landing)</td><td>Same idea on the approach with all engines operating, then one fails</td><td>Go-around thrust; ≤ 5° bank; rudder ≤ 150 lb; must also <b>roll 20° away from the dead engine within 5 s</b> (a roll requirement).</td></tr>
+</table>
+<h4>Factors affecting V<sub>MCA</sub></h4>
+<ul>
+<li><b>Bank:</b> up to 5° towards the live engine lowers it (more is not allowed: too much vertical lift loss).</li>
+<li><b>Aft CG</b> raises it. <b>Aileron:</b> at low IAS, big aileron inputs add drag and can stall the wing, so V<sub>MCA</sub> must be high enough.</li>
+<li><b>Flap:</b> no direct effect, but with propellers increases the slipstream lift difference (indirectly raises it). <b>Gear:</b> slightly raises it.</li>
+<li><b>Altitude/temperature:</b> less thrust → <b>lower V<sub>MC</sub></b>.</li>
+<li>Above about 3000 ft, V<sub>S</sub> may be <b>higher</b> than V<sub>MCA</sub>: slowing down with full power could <b>stall</b> before losing directional control.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-oei"><h3>Performance with one engine out</h3>
+<p>Losing one of two engines halves thrust, but <b>excess</b> thrust falls by much more than half: climb may drop by up to <b>80%</b>.</p>
+<ul>
+<li>Best single-engine <b>angle</b>: <b>V<sub>XSE</sub></b> (max excess thrust, below V<sub>MD</sub>).</li>
+<li>Best single-engine <b>rate</b>: <b>V<sub>YSE</sub></b> (max excess <b>power</b> = thrust × TAS). Called "<b>blue line</b>" speed on small twins.</li>
+<li>V<sub>Y</sub> and V<sub>YSE</sub> are higher than V<sub>X</sub>/V<sub>XSE</sub>, with more margin above stall and V<sub>MCA</sub>: usually the best speeds to use.</li>
+</ul>
+<div class="box key"><b>After an engine failure</b>Reduce drag: feather the dead propeller, gear up, flaps up carefully, cowl flap closed, bank ≤ 5° towards the live engine. Fly V<sub>YSE</sub> with max continuous thrust. No turns until well clear of the ground.</div>
+</div>
+
+<div class="topic" id="ch12-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>Level: L = W, T = D. Climb: L = W cos γ, T = D + W sin γ, sin γ = (T − D)/W. Descent: L &lt; W, T &lt; D.</li>
+<li>Glide angle depends only on L/D. Distance = height × L/D. Weight: same distance, faster, higher ROD. Min ROD at V<sub>MP</sub>.</li>
+<li>Turn radius = V²/(g tan φ). Rate 1 = 3°/s. Double speed → 4× radius, ½ rate. n = 1/cos φ, depends only on bank.</li>
+<li>Step on the ball.</li>
+<li>Engine failure: stop the yaw. Critical engine: left (clockwise props). Bank ≤ 5° towards the live engine.</li>
+<li>V<sub>MC</sub> up with: more thrust, aft CG, windmilling prop. Down with: altitude/temperature, bank towards live engine.</li>
+<li>V<sub>MCG</sub>: rudder only, 30 ft. V<sub>MCL</sub>: includes a 20°-in-5 s roll. Blue line = V<sub>YSE</sub>.</li>
+</ul></div>
+</div>
+</section>

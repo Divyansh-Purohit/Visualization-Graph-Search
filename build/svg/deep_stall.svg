@@ -1,0 +1,14 @@
+<svg viewBox="0 0 560 190" width="560" xmlns="http://www.w3.org/2000/svg">
+  <g transform="rotate(-22 260 100)">
+    <rect x="150" y="90" width="230" height="26" rx="13" class="fl sk"/>
+    <path d="M200,103 L300,103" class="sk thick"/>
+    <path d="M360,90 L372,40 L392,40 L385,92" class="fl sk"/>
+    <line x1="360" y1="40" x2="400" y2="40" class="sk thick"/>
+  </g>
+  <path d="M230,70 q20,-25 45,-12 q20,10 40,-6 q22,-14 40,2 q18,14 40,-4 q15,-12 30,2" class="nf sk sr"/>
+  <path d="M240,90 q25,-20 50,-8 q25,12 50,-4 q25,-14 50,4 q15,10 30,-2" class="nf sk sr dash"/>
+  <text x="360" y="22" class="tr" font-size="12">tail (T-tail) sits in dead, turbulent air</text>
+  <line x1="60" y1="40" x2="200" y2="170" class="sk sb dash" marker-end="url(#aB)"/>
+  <text x="20" y="180" class="tb" font-size="12">flight path going DOWN, nose high</text>
+  <text x="20" y="30" class="t" font-size="12">very high α</text>
+</svg>

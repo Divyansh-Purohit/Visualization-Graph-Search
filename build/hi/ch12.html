@@ -1,0 +1,165 @@
+<section class="chapter" id="ch12">
+<h2>Flight Mechanics</h2>
+<p class="intro">Level flight, climb, descent, glide aur turns mein chaar forces kaise balance hote hain, aur twin pe ek engine fail ho toh kya hota hai (V<sub>MC</sub>, critical engine).</p>
+
+<div class="topic" id="ch12-level"><h3>Straight and level flight</h3>
+<p>Steady (bina acceleration) flight = <b>equilibrium</b>: upar ke forces = neeche ke, aage = peeche, aur saare moments = 0.</p>
+<ul>
+<li><b>Weight</b> CG se seedha neeche.</li>
+<li><b>Lift</b> CP se, flight path se 90° pe.</li>
+<li><b>Thrust</b> aur <b>drag</b>: yahan flight path ke parallel maante hain.</li>
+</ul>
+<p>Level flight: <b>L = W</b> (trim se) aur <b>T = D</b> (throttle se). L/D aksar 10–20.</p>
+<h4>Tailplane ka kaam</h4>
+<p>CP aur CG kam hi ek jagah hote hain. α badhne (low speed) pe CP aage aata hai aur fuel jalne se CG khiskta hai. Aksar low speed pe CP CG ke <b>aage</b> (nose-up moment) aur high speed pe <b>peeche</b> (nose-down). Tailplane ise balance karta hai:</p>
+<ul>
+<li>Down load: <b>Lift − tail force = Weight</b> (wing ko zyada lift).</li>
+<li>Up load: <b>Lift + tail force = Weight</b>.</li>
+</ul>
+<p>Constant lift ke liye har IAS ka apna α (speed badhe toh α ghate). Tez udne (V<sub>MD</sub> ke upar) ke liye zyada thrust. Full throttle pe jahan thrust drag se milta hai, woh <b>maximum level speed</b>.</p>
+</div>
+
+<div class="topic" id="ch12-climb"><h3>Climb</h3>
+<!--svg:climb_glide|Steady climb aur glide mein forces-->
+<p>γ angle pe steady climb mein weight do hisson mein: W cos γ (lift ke against) aur W sin γ (peeche, drag ke saath).</p>
+<div class="eq">L = W cos γ &nbsp;&nbsp;&nbsp; T = D + W sin γ &nbsp;&nbsp;&nbsp; sin γ = (T − D) ÷ W</div>
+<ul>
+<li>Climb mein <b>lift weight se kam</b>, aur <b>thrust drag se zyada</b>. (Vertical climb mein lift = 0, thrust poora weight uthata hai.)</li>
+<li>Climb angle <b>excess thrust (T − D)</b> aur weight pe depend.</li>
+<li>Best climb <b>angle</b> speed <b>V<sub>X</sub></b>: jahan T − D sabse zyada. Jet (thrust lagbhag constant): V<sub>X</sub> ≈ V<sub>MD</sub>. Propeller (speed ke saath thrust girta): V<sub>X</sub> V<sub>MD</sub> se neeche.</li>
+<li>Climb angle <b>girta</b> hai: zyada weight, zyada drag (flaps, gear), zyada altitude aur temperature (kam thrust). Diye IAS pe drag altitude se nahi badalta.</li>
+</ul>
+<div class="widget" data-w="climb"></div>
+</div>
+
+<div class="topic" id="ch12-descent"><h3>Descent aur emergency descent</h3>
+<ul>
+<li>Power-on descent: W sin γ <b>aage</b> act karta hai, thrust mein judta hai. <b>Lift &lt; weight</b>, <b>thrust &lt; drag</b>.</li>
+<li>Constant thrust pe nose neeche → speed badhti hai jab tak drag phir balance na kare. Throttle band → same IAS ke liye nose aur neeche.</li>
+</ul>
+<h4>Emergency descent (jaise pressurisation failure)</h4>
+<p>Rate of descent badhao: throttles band, drag jodo (speed brakes, V<sub>LO</sub> pe ya neeche gear), aur nose neeche karke tez jao (M<sub>MO</sub>/V<sub>MO</sub> tak, gear neeche ho toh V<sub>LE</sub>).</p>
+<ul>
+<li>Gear neeche = sabse zyada <b>overall</b> rate, lekin V<sub>LO</sub> cruise speed se kaafi kam ho toh pehle slow karna padega, oonchai pe time barbaad.</li>
+<li>Aksar better: idle, speed brakes, nose neeche, turant M<sub>MO</sub> tak accelerate. M<sub>MO</sub> pe neeche aate hue IAS badhti hai; V<sub>MO</sub> pe pahunche toh nose uthao taaki V<sub>MO</sub> pe raho.</li>
+<li>Level-off altitude ke paas rate of descent dheere dheere kam karo.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-glide"><h3>Glide</h3>
+<p>Sirf teen forces: lift, weight, drag. Weight ka aage wala hissa (W sin γ) drag balance karta hai.</p>
+<ul>
+<li><b>Glide angle SIRF L/D pe depend.</b> Best (sabse flat) glide <b>L/D<sub>MAX</sub></b> pe, <b>V<sub>MD</sub></b> pe udke. Tez ya slow = steep.</li>
+<li><b>Glide distance = height × L/D</b> (still air).</li>
+<li><b>Weight:</b> L/D<sub>MAX</sub> nahi badalta, toh <b>same glide distance</b>; lekin V<sub>MD</sub> zyada, toh glide <b>tez</b> aur <b>zyada rate of descent</b>.</li>
+<li><b>Wind:</b> headwind ground distance kam, tailwind zyada. Rate of descent pe wind ka asar nahi.</li>
+<li><b>Configuration:</b> flaps, spoilers, gear L/D kam karte hain → steep glide, kam range.</li>
+<li><b>Minimum rate of descent</b> (sabse lamba time hawa mein) <b>V<sub>MP</sub></b> pe, V<sub>MD</sub> se slow. (V<sub>MD</sub> ≈ 1.32 V<sub>MP</sub>.)</li>
+</ul>
+<div class="widget" data-w="glide"></div>
+</div>
+
+<div class="topic" id="ch12-turn"><h3>Turning</h3>
+<p>Turn ke liye centre ki taraf force chahiye: <b>centripetal force</b>. Bank karne se lift jhukti hai; uska <b>horizontal hissa</b> aircraft ko ghumaata hai. Vertical hissa abhi bhi weight ke barabar ho, toh α (aur total lift) badhana padega.</p>
+<div class="eq">L cos φ = W &nbsp;&nbsp; L sin φ = W V² ÷ (g r) &nbsp;&nbsp; tan φ = V² ÷ (g r)</div>
+<div class="eq">Radius r = V² ÷ (g tan φ) &nbsp;&nbsp;&nbsp; Rate = V ÷ r = g tan φ ÷ V</div>
+<div class="widget" data-w="turn"></div>
+<ul>
+<li><b>Rate 1</b> = 180°/min = 3°/s (360° mein 2 minute). Rate 2 = 6°/s.</li>
+<li>Constant TAS, zyada bank → chhota radius, tez rate (par zyada g).</li>
+<li>Constant bank, zyada speed → bada radius, slow rate. <b>Speed double → radius 4×, rate ½.</b></li>
+<li>Kam speed → chhota radius aur tez rate bina zyada g ke.</li>
+<li>Constant rate of turn ke liye bank angle TAS pe depend.</li>
+<li>Diya TAS aur bank <b>kisi bhi</b> aircraft mein, kisi bhi weight pe same rate aur radius dete hain. Weight bank angle nahi badalta (lift aur centripetal force dono weight ke saath badhte hain).</li>
+</ul>
+<h4>Turn mein load factor</h4>
+<div class="eq">n = L ÷ W = 1 ÷ cos φ</div>
+<p><b>Sirf bank angle</b> pe depend, tezi se aur tezi se badhta hai. 60° = 2g. Jet ki 2.5g limit lagbhag <b>67°</b> pe.</p>
+<h4>Turning ki limits</h4>
+<ul>
+<li><b>Strength (g) limit:</b> limit load factor maximum bank set karta hai, toh har TAS pe minimum radius.</li>
+<li><b>Stall limit:</b> diye speed pe zyada bank ko zyada α chahiye, stall angle tak. Weight pe depend.</li>
+<li><b>Thrust limit:</b> zyada lift → zyada induced drag → zyada thrust, full throttle tak.</li>
+<li>Minimum radius (kaafi thrust ho toh) wahan jahan stall aur strength limits milte hain: <b>V<sub>A</sub></b> pe. Bhaari → bada minimum radius.</li>
+</ul>
+<h4>Coordination</h4>
+<!--svg:slip_skid|Right turn mein inclinometer ki ball-->
+<p>Adverse yaw, torque, gyroscopic effects, asymmetric thrust aur slipstream aircraft ko slip ya skid karwa sakte hain. Ball yeh dikhati hai; chhota aeroplane rate of turn. <b>"Step on the ball"</b>: jis taraf ball gayi, us taraf ka rudder dabao.</p>
+<ul>
+<li><b>Slipping turn:</b> andar ki taraf slip, ball andar.</li>
+<li><b>Skidding turn:</b> bahar ki taraf fisalna, ball bahar.</li>
+</ul>
+<div class="widget" data-w="bankdrag"></div>
+</div>
+
+<div class="topic" id="ch12-asym"><h3>Asymmetric thrust: twin pe engine failure</h3>
+<p>Engine fail ho toh: speed girti, nose neeche, aur sabse important aircraft <b>dead engine ki taraf yaw</b> karta hai. Pehla kaam: <b>YAW ROKO</b> (rudder se).</p>
+<ul>
+<li>Yawing moment = live engine thrust × thrust arm + dead engine drag × uska arm.</li>
+<li>Rudder moment = rudder force × rudder arm (fin CP se CG). Rudder force deflection aur <b>IAS²</b> pe.</li>
+</ul>
+<p>Full rudder ke saath ek speed hai jahan rudder moment bas yawing moment ke barabar. Uske neeche aircraft yaw, phir roll (bahar wali wing tez), uncontrollable spiral mein. Zameen ke paas <b>ek hi</b> ilaaj: <b>live engine ka throttle band karo</b>. Woh speed <b>V<sub>MC</sub></b> (minimum control speed) hai.</p>
+<div class="widget" data-w="asym"></div>
+<h4>Critical engine</h4>
+<p>Propeller aircraft pe positive α pe neeche jaata blade zyada thrust deta hai (<b>P-factor</b>), thrust line centre line ke right khisakti hai (clockwise props, peeche se dekhe). Dono clockwise ho toh <b>right</b> engine ka arm lamba. Toh <b>left</b> engine fail hona zyada bura: left <b>critical engine</b> hai. Counter-rotating propellers isse khatam karte hain. Chaar engine wale jet pe koi bhi <b>outboard</b> engine critical.</p>
+<h4>Side force balance karna</h4>
+<p>Rudder moments balance karta hai, lekin uska side force aircraft ko drift karwata hai. Balance karne ke do tareeke:</p>
+<table>
+<tr><th></th><th>Wings level</th><th>Live engine ki taraf ≤ 5° bank (preferred)</th></tr>
+<tr><td>Kaise</td><td>Aircraft sideslip karta hai; keel pe sideslip force rudder force ka ulta</td><td>Lift ka side wala hissa rudder force ka ulta</td></tr>
+<tr><td>Instruments</td><td>Ball aur turn needle centre (exception: "ball centre = coordinated" yahan nahi)</td><td>Turn needle centre, ball live engine ki taraf <b>aadha diameter</b>, lekin sideslip <b>nahi</b></td></tr>
+<tr><td>Drag/climb</td><td>Zyada drag, kharab climb; fin stall ho sakta</td><td><b>Sabse kam drag, best climb</b>, kam V<sub>MC</sub></td></tr>
+</table>
+<h4>Moments ko kya affect karta hai</h4>
+<ul>
+<li><b>Live engine thrust:</b> zyada thrust (full throttle, low speed) aur wing pe zyada bahar → bada yaw. Sabse kharab <b>low density altitude</b> (thanda din, sea level).</li>
+<li><b>Dead engine drag:</b> windmilling propeller (sabse zyada), ruka hua (kam), <b>feathered (sabse kam)</b>. Cowl flap band. (Jets pe nahi.)</li>
+<li><b>P-factor</b> (critical engine), <b>torque reaction</b> (clockwise props pe left roll).</li>
+<li>Dead side pe <b>slipstream lift loss</b> → dead engine ki taraf roll; flap ke saath zyada.</li>
+<li><b>Sideslip</b> (wings-level method): dihedral dead-side wing ko thoda uthata hai.</li>
+<li><b>CG:</b> yawing moment nahi badalta, rudder arm badalta hai. <b>Aft CG = sabse chhota arm = sabse kharab</b>.</li>
+<li><b>Weight:</b> zyada α → zyada P-factor, fin zyada dhaka hua.</li>
+<li><b>IAS:</b> sabse zaroori; zyada IAS → zyada rudder power.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-vmc"><h3>V<sub>MCA</sub>, V<sub>MCG</sub>, V<sub>MCL</sub></h3>
+<table>
+<tr><th>Speed</th><th>Matlab</th><th>Key conditions</th></tr>
+<tr><td><b>V<sub>MCA</sub></b> (airborne)</td><td>CAS jahan critical engine achanak fail hone pe ≤ 5° bank ke saath control rakh sako</td><td>1.13 V<sub>SR</sub> se zyada nahi; max take-off thrust; take-off trim; sabse kharab CG; max sea-level take-off weight; critical take-off config (gear up); ground effect ke bahar; propeller windmilling (ya auto-feather ho toh feathered). Rudder ≤ 150 lb; thrust kam karna zaroori na ho. <b>Sirf control, performance nahi.</b></td></tr>
+<tr><td><b>V<sub>MCG</sub></b> (ground)</td><td>Take-off run pe CAS jahan <b>sirf rudder</b> se control rakh sako (nose wheel steering nahi)</td><td>Rudder ≤ 150 lb; centre line se ≤ <b>30 ft</b> deviation. Nose wheel steering isliye bahar kyunki slippery runway pe bekaar (70–90 kt se hydroplaning). Zameen pe aircraft main gear ke around ghoomta hai (chhota rudder arm), toh V<sub>MCG</sub> aksar V<sub>MCA</sub> se zyada.</td></tr>
+<tr><td><b>V<sub>MCL</sub></b> (landing)</td><td>Same idea approach pe, saare engines chalte hue, phir ek fail</td><td>Go-around thrust; ≤ 5° bank; rudder ≤ 150 lb; <b>dead engine se door 20° roll 5 s mein</b> bhi karna hai (roll requirement).</td></tr>
+</table>
+<h4>V<sub>MCA</sub> ko affect karne wale factors</h4>
+<ul>
+<li><b>Bank:</b> live engine ki taraf 5° tak use kam karta hai (zyada allowed nahi: vertical lift bahut kam).</li>
+<li><b>Aft CG</b> badhata hai. <b>Aileron:</b> low IAS pe bade aileron inputs drag jodte hain aur wing stall kar sakte hain, toh V<sub>MCA</sub> kaafi zyada ho.</li>
+<li><b>Flap:</b> direct asar nahi, lekin propellers ke saath slipstream lift difference badhata hai (indirectly badhata hai). <b>Gear:</b> thoda badhata hai.</li>
+<li><b>Altitude/temperature:</b> kam thrust → <b>kam V<sub>MC</sub></b>.</li>
+<li>Lagbhag 3000 ft ke upar V<sub>S</sub> V<sub>MCA</sub> se <b>zyada</b> ho sakti hai: full power ke saath slow karne pe directional control khone se pehle <b>stall</b> ho sakta hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch12-oei"><h3>Ek engine band ke saath performance</h3>
+<p>Do mein se ek engine gaya toh thrust aadha, lekin <b>excess</b> thrust aadhe se bahut zyada girta hai: climb <b>80%</b> tak kam ho sakta hai.</p>
+<ul>
+<li>Best single-engine <b>angle</b>: <b>V<sub>XSE</sub></b> (max excess thrust, V<sub>MD</sub> se neeche).</li>
+<li>Best single-engine <b>rate</b>: <b>V<sub>YSE</sub></b> (max excess <b>power</b> = thrust × TAS). Chhote twins pe "<b>blue line</b>" speed.</li>
+<li>V<sub>Y</sub> aur V<sub>YSE</sub> V<sub>X</sub>/V<sub>XSE</sub> se zyada, stall aur V<sub>MCA</sub> se zyada margin: aksar best speeds.</li>
+</ul>
+<div class="box key"><b>Engine failure ke baad</b>Drag kam karo: dead propeller feather, gear up, flaps dhyaan se up, cowl flap band, live engine ki taraf ≤ 5° bank. Max continuous thrust ke saath V<sub>YSE</sub> udao. Zameen se kaafi door hone tak turns nahi.</div>
+</div>
+
+<div class="topic" id="ch12-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Level: L = W, T = D. Climb: L = W cos γ, T = D + W sin γ, sin γ = (T − D)/W. Descent: L &lt; W, T &lt; D.</li>
+<li>Glide angle sirf L/D pe. Distance = height × L/D. Weight: same distance, tez, zyada ROD. Min ROD V<sub>MP</sub> pe.</li>
+<li>Turn radius = V²/(g tan φ). Rate 1 = 3°/s. Speed double → radius 4×, rate ½. n = 1/cos φ, sirf bank pe.</li>
+<li>Step on the ball.</li>
+<li>Engine failure: yaw roko. Critical engine: left (clockwise props). Live engine ki taraf ≤ 5° bank.</li>
+<li>V<sub>MC</sub> badhta hai: zyada thrust, aft CG, windmilling prop. Ghatta hai: altitude/temperature, live engine ki taraf bank.</li>
+<li>V<sub>MCG</sub>: sirf rudder, 30 ft. V<sub>MCL</sub>: 5 s mein 20° roll bhi. Blue line = V<sub>YSE</sub>.</li>
+</ul></div>
+</div>
+</section>

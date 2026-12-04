@@ -1,0 +1,133 @@
+<section class="chapter" id="ch2">
+<h2>The Atmosphere</h2>
+<p class="intro">The air is what the aeroplane flies in. Its properties (pressure, temperature, density) decide how much lift and drag you get. The most important one is <b>density</b>.</p>
+
+<div class="topic" id="ch2-density-idea"><h3>Why density matters most</h3>
+<p>Density is how "thick" the air is: how much air is packed into a space. The wing makes lift by working on a certain <b>mass of air every second</b> (mass flow).</p>
+<p>If the air gets thinner (less dense), less air flows over the wing each second, so you get less lift. To fix this, the aeroplane must fly <b>faster through the air</b>. Then enough air flows over the wing again.</p>
+<div class="box key"><b>Key fact</b>Thinner air → must fly faster (higher true airspeed) to get the same lift.</div>
+</div>
+
+<div class="topic" id="ch2-air"><h3>What air is like</h3>
+<ul>
+<li><b>Air has mass.</b> Not much, but enough. Air moving at 100 kt has enough energy to badly damage buildings.</li>
+<li><b>Air is compressible.</b> It can be squeezed.</li>
+<li><b>Air flows easily.</b> Even tiny pressure differences make it move. It always moves <b>from high pressure towards low pressure</b>.</li>
+<li><b>Most of the air is low down.</b> Because air can be squeezed, the lower layers are squashed by the air above, so most of the atmosphere's mass is near the ground.</li>
+<li>Going up: <b>pressure keeps falling</b>. <b>Temperature falls until about 36 000 ft</b>, then stays the same.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch2-static"><h3>Static pressure</h3>
+<p>Static pressure (symbol <b>p</b>) is caused by the <b>weight of all the air above</b> pressing down. It pushes equally on every surface of the aeroplane, and it is always there, whether you are moving or not.</p>
+<ul>
+<li>Lower altitude → more air above you → higher static pressure.</li>
+<li>Unit: N/m² = pascal (Pa). Aviation uses <b>hectopascal (hPa)</b>; 1 hPa = 1 millibar.</li>
+<li>Sea level is roughly <b>1000 hPa</b> (about 30 inches of mercury).</li>
+</ul>
+<div class="analogy">Think of being at the bottom of a swimming pool: the deeper you go, the more water is above you, the more it presses on you.</div>
+</div>
+
+<div class="topic" id="ch2-temp"><h3>Temperature</h3>
+<p>Measured in °C or Kelvin (K). 0 °C = 273 K. Temperature drops as you climb, until about 36 000 ft, then it stays constant.</p>
+</div>
+
+<div class="topic" id="ch2-rho"><h3>Air density (ρ)</h3>
+<p>Density (ρ, "rho", kg/m³) = mass per volume = how many air particles are in a space.</p>
+<div class="eq">ρ ∝ Pressure ÷ Temperature</div>
+<table>
+<tr><th>If this happens…</th><th>Density…</th><th>Why</th></tr>
+<tr><td>Pressure goes down</td><td>⬇ decreases</td><td>Air is less squeezed</td></tr>
+<tr><td>Temperature goes up</td><td>⬇ decreases</td><td>Hot air spreads out</td></tr>
+<tr><td>Humidity goes up</td><td>⬇ decreases</td><td>Water vapour is lighter than dry air (about 5/8 as dense)</td></tr>
+</table>
+<p>When you climb, pressure falls (density down) and temperature falls (density up). <b>The pressure effect wins</b>, so density goes down with altitude.</p>
+<div class="box tip"><b>Surprising one</b>Humid (wet) air is <b>less</b> dense than dry air. Humidity matters most for take-off and landing.</div>
+</div>
+
+<div class="topic" id="ch2-isa"><h3>International Standard Atmosphere (ISA)</h3>
+<p>Real air changes every day. To compare aircraft performance and set up instruments, everyone uses one "average" atmosphere: the <b>ISA</b>.</p>
+<table>
+<tr><th>ISA at mean sea level</th><th>Value</th></tr>
+<tr><td>Temperature</td><td><b>15 °C</b></td></tr>
+<tr><td>Pressure</td><td><b>1013.25 hPa</b></td></tr>
+<tr><td>Density</td><td><b>1.225 kg/m³</b></td></tr>
+<tr><td>Temperature drop (lapse rate)</td><td><b>About 2 °C per 1000 ft</b> (1.98 °C) up to 36 090 ft (11 000 m)</td></tr>
+<tr><td>Above 36 090 ft</td><td>Constant <b>−56.5 °C</b></td></tr>
+</table>
+<table>
+<tr><th>Altitude (ft)</th><th>Temp (°C)</th><th>Pressure (hPa)</th><th>Density (kg/m³)</th><th>Relative density σ</th></tr>
+<tr><td>Sea level</td><td>15</td><td>1013.25</td><td>1.225</td><td>1.0</td></tr>
+<tr><td>10 000</td><td>−4.8</td><td>696.8</td><td>0.905</td><td>0.74</td></tr>
+<tr><td>20 000</td><td>−24.6</td><td>465.6</td><td>0.653</td><td>0.53</td></tr>
+<tr><td>30 000</td><td>−44.4</td><td>300.9</td><td>0.458</td><td>0.37</td></tr>
+<tr><td>40 000</td><td>−56.5</td><td>187.6</td><td>0.302</td><td>0.25</td></tr>
+<tr><td>50 000</td><td>−56.5</td><td>116.0</td><td>0.186</td><td>0.15</td></tr>
+</table>
+<p><b>Relative density (σ)</b> = density ÷ sea-level density. At 40 000 ft σ = 0.25, so the air is only one quarter as dense.</p>
+<p><b>High density altitude</b> means the airport's air is as thin as air at a higher altitude in the ISA (for example a hot, high airport). Performance is worse.</p>
+<div class="widget" data-w="isa"></div>
+<div class="widget" data-w="atmoshover"></div>
+</div>
+
+<div class="topic" id="ch2-q"><h3>Dynamic pressure (q)</h3>
+<p>Moving air has kinetic energy, so it pushes on anything in its way. This push is called <b>dynamic pressure</b>, q.</p>
+<div class="eq">q = ½ ρ V²</div>
+<p>(ρ = density, V = true airspeed in m/s.)</p>
+<p>Example: at 100 kt (52 m/s) at sea level: q = 0.5 × 1.225 × 52 × 52 ≈ <b>1656 N/m²</b>. Double the speed (104 m/s) → q ≈ 6625 N/m², <b>four times</b> bigger.</p>
+<div class="box key"><b>Why it is so important</b><b>Every</b> aerodynamic force (lift, drag, control forces) depends on ½ ρ V². It decides the air loads on the aeroplane. If you understand q, you understand most of this subject.</div>
+<p>An aeroplane in moving air feels <b>both</b> static pressure (always) and dynamic pressure (because it is moving).</p>
+<div class="eq">Total (pitot) pressure = Static pressure + Dynamic pressure</div>
+<p>So: <b>Dynamic = Total − Static</b>. We cannot measure dynamic pressure on its own, because static pressure is always there, so we measure total and subtract static.</p>
+</div>
+
+<div class="topic" id="ch2-asi"><h3>The airspeed indicator (ASI)</h3>
+<!--svg:asi|The ASI is just a pressure gauge: pitot pressure on one side, static pressure on the other-->
+<ul>
+<li>A <b>pitot tube</b> faces forward and collects air: it feels static + dynamic pressure.</li>
+<li>A <b>static vent</b> (a hole in a surface parallel to the airflow) feels only static pressure.</li>
+<li>Inside the instrument, pitot pressure goes to one side of a diaphragm and static to the other. The statics cancel, so the diaphragm moves only with <b>dynamic pressure</b>. A needle shows it.</li>
+<li>The scale is marked in knots, worked out using <b>ISA sea-level density</b> (1.225 kg/m³). It only shows the true speed when density is exactly 1.225.</li>
+</ul>
+<div class="box key"><b>The ASI is a pressure gauge.</b>It really shows dynamic pressure, not true speed. That is fine, because the aeroplane's behaviour (lift, stall, loads) depends on dynamic pressure.</div>
+</div>
+
+<div class="topic" id="ch2-speeds"><h3>IAS, CAS, EAS, TAS and Mach</h3>
+<!--svg:airspeeds|From what the needle shows to the real speed through the air-->
+<table>
+<tr><th>Speed</th><th>What it is</th></tr>
+<tr><td><b>IAS</b> Indicated</td><td>What the ASI needle shows.</td></tr>
+<tr><td><b>CAS</b> Calibrated</td><td>IAS corrected for <b>position (pressure) error</b> and instrument error. Accurate dynamic pressure at <b>low speed</b>.</td></tr>
+<tr><td><b>EAS</b> Equivalent</td><td>CAS also corrected for <b>compressibility error</b>. Accurate dynamic pressure at <b>high speed</b>.</td></tr>
+<tr><td><b>TAS</b> True (V)</td><td>The real speed through the air. <b>TAS = EAS ÷ √σ</b></td></tr>
+</table>
+<div class="box key"><b>"There is only one speed"</b>TAS is the only real speed. All the others are really <b>pressures</b> shown as speeds.</div>
+<p>At 40 000 ft σ = 0.25, √σ = 0.5. So to keep the same EAS, the aeroplane must fly <b>twice as fast</b> through the air.</p>
+<h4>The errors</h4>
+<ul>
+<li><b>Instrument error:</b> small manufacturing imperfections. Very small today.</li>
+<li><b>Position (pressure) error:</b> the pitot and static sources sit in air disturbed by the aeroplane. It changes with flaps, gear, ground effect and angle of attack (the pitot may not face straight into the flow). Biggest at low speed / high angle of attack.</li>
+<li><b>Compressibility error:</b> at high speed the air squashed into the pitot tube makes the pressure higher than ½ ρ V², so the ASI <b>over-reads</b>.</li>
+</ul>
+<h4>Speed of sound and Mach number</h4>
+<p>The speed of sound (a) depends only on temperature (it is proportional to √ absolute temperature). Colder → slower. ISA sea level ≈ 340 m/s (660 kt).</p>
+<div class="eq">Mach number M = TAS ÷ a</div>
+<p>M 0.4 means you are flying at four-tenths of the local speed of sound.</p>
+<p><b>Critical Mach number (M<sub>CRIT</sub>):</b> the aeroplane's Mach number when air somewhere on it (usually the thickest part of the wing) first reaches the speed of sound.</p>
+<h4>V speeds</h4>
+<p>V<sub>S</sub>, V<sub>1</sub>, V<sub>R</sub>, V<sub>2</sub>, V<sub>MC</sub> and so on are <b>CAS</b> (they are low speeds). V<sub>MO</sub> (maximum operating speed) is an <b>EAS</b> (high speed). All are given to the pilot in the Flight Manual as <b>IAS</b>.</p>
+</div>
+
+<div class="topic" id="ch2-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Remember these</b>
+<ul>
+<li>q = ½ ρ V². Density changes change q.</li>
+<li>Density goes down if pressure goes down, temperature goes up, or humidity goes up.</li>
+<li>Hot, high, humid airfield → need a <b>higher TAS</b> for the same IAS (same dynamic pressure) → longer take-off run.</li>
+<li>Constant IAS = constant dynamic pressure. Flying a constant IAS automatically takes care of density changes.</li>
+<li>Climbing → density falls → TAS must rise to keep the same IAS.</li>
+<li>TAS is the only real speed. The ASI is a pressure gauge.</li>
+<li>V speeds are CAS (V<sub>MO</sub> is EAS), but you read them as IAS.</li>
+</ul></div>
+</div>
+</section>

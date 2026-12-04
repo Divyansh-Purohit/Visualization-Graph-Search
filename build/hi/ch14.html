@@ -1,0 +1,154 @@
+<section class="chapter" id="ch14">
+<h2>Limitations</h2>
+<p class="intro">Aircraft pe speed aur "g" limits kyun hoti hain: structural strength, stiffness aur control. Is chapter mein: V-n diagram, design speeds, gust loads, rough-air speed, gear aur flap limits, aur aeroelastic problems jaise flutter, divergence aur aileron reversal.</p>
+
+<div class="topic" id="ch14-loads"><h3>Loads aur safety factor</h3>
+<p>Limits teen cheezon se: <b>strength</b> (load utha sakta hai?), <b>stiffness</b> (mudne aur ainthne se bachta hai?) aur <b>control</b>.</p>
+<ul>
+<li><b>Limit load:</b> service mein expected sabse bada load.</li>
+<li><b>Ultimate load:</b> jis load pe structure toot jaata hai.</li>
+<li><b>Factor of safety</b> = ultimate ÷ limit = aircraft ke liye <b>1.5</b>. Baaki engineering se kam, kyunki weight bahut important hai. Isliye limits kabhi cross mat karo.</li>
+</ul>
+<div class="eq">Load factor n = Lift ÷ Weight &nbsp;&nbsp; (level flight: 1g)</div>
+<p>Structure ek fixed <b>load</b> pe toot-ta hai, fixed g pe nahi. Agar woh 10 000 lb pe toot-ta hai, toh 4000 lb ka aircraft 2.5g pe wahan pahunchega, lekin 5000 lb wala sirf 2.0g pe. <b>Bhaari aircraft kam g pe overstress hota hai.</b> Limit load factors <b>maximum weight</b> pe based hain.</p>
+</div>
+
+<div class="topic" id="ch14-vn"><h3>Manoeuvre envelope (V-n diagram)</h3>
+<p>Load factor vs <b>EAS</b> ka graph. Iske andar kahin bhi ud sakte ho.</p>
+<table>
+<tr><th>Category</th><th>Positive limit</th><th>Negative limit</th></tr>
+<tr><td>Normal</td><td>kam se kam 2.5 (3.8 se zyada zaroori nahi). <b>Jet transports: 2.5</b></td><td>−1.0</td></tr>
+<tr><td>Utility</td><td>4.4</td><td>−1.76</td></tr>
+<tr><td>Aerobatic</td><td>6.0</td><td>−3.0</td></tr>
+</table>
+<ul>
+<li><b>Line OA (C<sub>LMAX</sub> boundary):</b> har speed pe wing ki maximum lift. 1g ko <b>V<sub>S</sub></b> pe cross karti hai. Iske left mein limit load se pehle wing stall ho jaati hai.</li>
+<li>Point A ke upar zor se kheenchne pe limit load cross <b>ho sakta</b> hai. Automatically damage nahi, lekin possible hai.</li>
+<li>2.5 aur 3.75g (2.5 × 1.5) ke beech: <b>permanent deformation</b> possible. 3.75g ke upar: failure.</li>
+<li><b>Negative side:</b> line OH negative stall hai (cambered wing pe positive se kam). Bade aircraft ke liye V<sub>C</sub> tak −1g, phir V<sub>D</sub> pe 0 tak linear.</li>
+</ul>
+<div class="widget" data-w="vn"></div>
+</div>
+
+<div class="topic" id="ch14-speeds"><h3>Design speeds V<sub>A</sub>, V<sub>C</sub>, V<sub>D</sub></h3>
+<h4>V<sub>A</sub>: design manoeuvring speed</h4>
+<p>Sabse zyada speed jahan <b>achanak full nose-up elevator</b> dene pe bhi limit load factor cross na ho. Practice mein point A se thoda neeche set hoti hai, tail ko bachane ke liye (sharp pitch-up mein tail pe bada load).</p>
+<div class="eq">V<sub>A</sub> = V<sub>S1g</sub> × √n &nbsp;&nbsp; jaise 60 kt × √2.5 ≈ 95 kt</div>
+<ul>
+<li><b>Kam weight → kam V<sub>A</sub></b> (stall speed kam): V<sub>A</sub> ∝ √weight. Weight −20% → V<sub>A</sub> lagbhag −10% (95 → 85 kt).</li>
+<li><b>High altitude:</b> C<sub>LMAX</sub> pe Mach effect ki wajah se stall speed (EAS) g ke saath tezi se badhti hai, aur structural limit se pehle buffet aa sakta hai. V<sub>A</sub> zyada limiting ho jaati hai.</li>
+</ul>
+<h4>V<sub>C</sub>: design cruising speed</h4>
+<p>Cruise strength check karne ke liye designer chunta hai. V<sub>B</sub> aur V<sub>D</sub> se kaafi door honi chahiye (CS-25: kam se kam V<sub>B</sub> + 43 kt aur 0.8 V<sub>D</sub> se zyada nahi). V<sub>H</sub> (max continuous power pe max level speed) se zyada zaroori nahi.</p>
+<h4>V<sub>D</sub>: design dive speed</h4>
+<p>Sabse zyada speed jiske liye structure design hua: V<sub>C</sub> pe upset se shallow dive, recovery tak. Agar buffet wagairah ki wajah se suitable nahi, toh flight-demonstrated <b>V<sub>DF</sub></b> use hoti hai.</p>
+<p>V<sub>C</sub> aur V<sub>D</sub> Flight Manual mein <b>nahi</b> hote, lekin operating limits inhi pe based hain.</p>
+</div>
+
+<div class="topic" id="ch14-oplimits"><h3>Operating speed limits</h3>
+<table>
+<tr><th>Speed</th><th>Kiske liye</th><th>Matlab</th></tr>
+<tr><td><b>V<sub>MO</sub>/M<sub>MO</sub></b></td><td>Bade aircraft (&gt; 5700 kg MTOM)</td><td>Kisi bhi phase mein jaan bujhkar cross nahi. V<sub>MO</sub> ≤ V<sub>C</sub>, V<sub>D</sub> se kaafi neeche. V<sub>MO</sub> ek IAS hai, toh height ke saath uska Mach badhta hai: lagbhag <b>24 000–29 000 ft</b> pe M<sub>MO</sub> le leta hai.</td></tr>
+<tr><td><b>V<sub>NE</sub></b></td><td>Chhote aircraft</td><td>Never exceed = 0.9 V<sub>D</sub>. ASI pe <b>red radial line</b>.</td></tr>
+<tr><td><b>V<sub>NO</sub></b></td><td>Chhote aircraft</td><td>Max structural cruise speed, V<sub>C</sub> ya 0.89 V<sub>NE</sub> mein jo kam ho usse ≤. <b>Green arc ka top.</b> V<sub>NO</sub> se V<sub>NE</sub> = <b>yellow arc</b>: sirf smooth air mein, dhyaan se.</td></tr>
+</table>
+<ul>
+<li>Constant IAS pe climb mein <b>M<sub>MO</sub></b> cross ho sakta hai. Constant Mach pe descent mein <b>V<sub>MO</sub></b> cross ho sakta hai.</li>
+<li>Do independent overspeed warnings <b>clacker</b> bajati hain. Yeh tabhi rukta hai jab V<sub>MO</sub>/M<sub>MO</sub> ke neeche slow karo.</li>
+</ul>
+<div class="widget" data-w="asidial"></div>
+</div>
+
+<div class="topic" id="ch14-gust"><h3>Gust loads</h3>
+<p>Vertical gust relative airflow ka angle badalta hai, toh <b>α badalta hai</b>, toh lift aur g badalte hain.</p>
+<div class="box tip"><b>Worked example</b>Level flight C<sub>L</sub> 0.42 (1g) pe. Lift curve slope 0.1 per degree. Gust 3° jodta hai → C<sub>L</sub> = 0.42 + 0.3 = 0.72 → n = 0.72/0.42 ≈ <b>1.7g</b>.</div>
+<div class="widget" data-w="gust"></div>
+<ul>
+<li><b>Steep lift curve → zyada g.</b> Low aspect ratio ya <b>sweepback</b> = flat curve = har gust pe kam g.</li>
+<li><b>Zyada wing loading → kam g.</b> Extra lift pehle se maujood (badi) lift ka chhota hissa hai. g increment wing loading ke inversely proportional.</li>
+<li>Diye aircraft ke liye sirf <b>TAS</b> aur <b>gust speed</b> badalte hain.</li>
+<li><b>Gust mein stall:</b> diye gust pe <b>kam TAS</b> pe Δα zyada, aur α pehle se zyada. Toh turbulence mein ek minimum safe speed hai.</li>
+</ul>
+<h4>Design gusts</h4>
+<table>
+<tr><th>Speed</th><th>Vertical gust (EAS)</th></tr>
+<tr><td><b>V<sub>B</sub></b> (max gust intensity ke liye design speed)</td><td><b>66 ft/s</b>. Limit load se pehle aircraft stall: maximum protection.</td></tr>
+<tr><td>V<sub>C</sub></td><td>50 ft/s</td></tr>
+<tr><td>V<sub>D</sub></td><td>25 ft/s</td></tr>
+</table>
+<p>Zyada speeds pe chhote design gusts, kyunki un speeds pe bada gust milne ka chance kam hai. Yeh values 1940s se hain aur flight recorder data abhi bhi inhe confirm karta hai.</p>
+</div>
+
+<div class="topic" id="ch14-vra"><h3>Rough-air speed V<sub>RA</sub>/M<sub>RA</sub></h3>
+<p>Turbulence mein 66 ft/s gust mile toh speed <b>itni zyada ho ki stall na ho</b> aur <b>itni kam ho ki structure overstress na ho</b>.</p>
+<ul>
+<li>V<sub>B</sub> se thoda upar, "66 ft/s gust mein stall" line aur "66 ft/s gust ke liye max strength" line ke beech mein. Isse bahut slow ya bahut fast dhakele jaane, dono se barabar protection.</li>
+<li>Aksar saari altitudes pe ek hi speed (jab tak Mach number na ban jaaye).</li>
+<li><b>Weight</b> dono limits ko lagbhag barabar khiskata hai (halka: stall line neeche, strength line upar), toh V<sub>RA</sub> weight ke saath nahi badalte.</li>
+<li>Lekin <b>maximum altitude</b> weight ke saath kaafi badalti hai. Severe turbulence mein 0.3g buffet margin zyada nahi: zyada protection ke liye, ya zyada weight pe, neeche udo.</li>
+<li>Bade aircraft mein extra allowance: flexibility, cruise aur design speeds ke beech kam margin, gust build-up, baar baar storms, aur slow deceleration.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-gearflap"><h3>Landing gear aur flap limits</h3>
+<ul>
+<li><b>V<sub>LO</sub></b> (landing gear operating): extend ya retract karne ki max speed. Alag ho toh V<sub>LO(EXT)</sub> aur V<sub>LO(RET)</sub>. Cycle mein <b>doors</b> khulte hain jo bade loads ke liye nahi bane, toh V<sub>LO</sub> aksar V<sub>LE</sub> se <b>kam</b>.</li>
+<li><b>V<sub>LE</sub></b> (landing gear extended): gear neeche locked (doors band) ke saath max speed, jaise ferry flight ke liye.</li>
+<li><b>V<sub>FE</sub></b> (flaps extended): diye flap setting ke liye max speed. <b>White arc ka top.</b></li>
+<li>Flaps C<sub>LMAX</sub> badhate hain, toh moderate speed pe gust ya pull <b>zyada</b> load bana sakta hai. Isliye flaps ke saath limit load factor <b>2.5 se 2.0</b> kiya jaata hai.</li>
+<li>Cruise mein turbulence ke liye flaps mat use karo. Stall margin achha hota hai, par structural margin usse zyada ghat jaata hai.</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-aeroelastic"><h3>Aeroelasticity: divergence aur flutter</h3>
+<p>Air loads structure ko mod aur ainth dete hain. Distortion air loads badalta hai, aur aise hi chalta hai, jab tak settle na ho ya toot na jaaye. Aerodynamic force ∝ V², par stiffness same rehti hai, toh kisi high speed pe hawa jeet jaati hai.</p>
+<table>
+<tr><th>Term</th><th>Matlab</th></tr>
+<tr><td>Elasticity</td><td>Koi structure rigid nahi; halke structures flexible hote hain (aspect ratio, sweep, taper pe depend).</td></tr>
+<tr><td>Backlash</td><td>Pilot ke controls hile bina control surface hil sake (free play).</td></tr>
+<tr><td>Mass distribution</td><td>Surface ka CG uske twisting axis ke relative kahan hai.</td></tr>
+<tr><td>Mass balance</td><td>Us CG ko khiskane ke liye joda gaya weight.</td></tr>
+<tr><td><b>Divergence</b></td><td>Structure tab tak distort hota rehta hai jab tak toot na jaaye.</td></tr>
+<tr><td><b>Flutter</b></td><td>Imbalance se tez, uncontrolled oscillation, aksar catastrophic.</td></tr>
+</table>
+<h4>Divergence</h4>
+<p>Gust <b>AC</b> pe lift jodta hai, jo <b>flexural axis ke aage</b> hai. Isse tip nose-up ainthta hai, α badhta, lift badhti aur aur ainthta hai. Spring ki tarah kaste jao jab tak toot na jaaye. Yeh flexibility, AC se flexural axis ki doori, aur dynamic pressure (IAS) pe depend karta hai. V<sub>D</sub>/M<sub>D</sub> ke upar hi hona chahiye.</p>
+<ul><li>Ilaaj: stiff structure (bhaari), ya better, aage mass rakhkar flexural axis ko AC ke paas lao: <b>leading edge ke aage pylons pe engines</b>.</li></ul>
+<h4>Flutter</h4>
+<p>Flutter mein <b>aerodynamic</b>, <b>inertia</b> aur <b>elastic</b> forces milte hain. Har structure ki natural frequencies hoti hain. Agar forcing (gusts, control inputs) unke paas aaye, toh resonance tezi se badh sakti hai. Natural frequencies aur flutter speeds zyada honi chahiye, V<sub>D</sub>/M<sub>D</sub> ke upar. Kharab maintenance (play, backlash) flutter speed ko <b>V<sub>MO</sub> ke neeche</b> la sakti hai. Wing ke aage podded engines wing flutter ko bhi delay karte hain.</p>
+<h4>Control surface flutter</h4>
+<p>Yeh tab hota hai jab surface ka <b>CG hinge ke peeche</b> ho, toh uski inertia wing ke motion se peeche reh jaati hai.</p>
+<ol>
+<li><b>Torsional aileron flutter:</b> aileron neeche → wing ainthti hai, trailing edge upar → aileron peeche reh jaata (CG aft) → wing ki stiffness twist rokti hai, aileron upar flick → load ulta → wing doosri taraf ainthti. Repeat.</li>
+<li><b>Flexural aileron flutter:</b> same, aileron wing tip ke upar-neeche bending se peeche reh jaata hai.</li>
+</ol>
+<ul>
+<li>Ilaaj: hinge ke aage <b>mass balance</b> (CG hinge line pe ya thoda aage), ya <b>irreversible</b> (fully powered) controls. Tip ke paas mass ho toh kam weight chahiye; aksar leading edge ke along phaila hota hai. Elevators, rudders, tabs pe bhi.</li>
+<li>Har cycle pichhle se bada. Ek-do second mein toot sakta hai. Slow karna hi theoretical ilaaj hai, par aksar bahut slow hota hai madad ke liye.</li>
+</ul>
+<div class="widget" data-w="flutter"></div>
+</div>
+
+<div class="topic" id="ch14-reversal"><h3>Aileron reversal</h3>
+<ul>
+<li><b>Low speed:</b> zyada α pe aileron neeche karne se woh wing <b>stall</b> ho sakti hai, toh upar jaane ke bajaye girti hai.</li>
+<li><b>High speed:</b> neeche aileron ki lift <b>flexural axis ke peeche</b> act karti hai aur wing ko nose-down ainthti hai. Kam α → kam lift. Twist kaafi ho toh khoyi lift mili hui lift se zyada, aur wing ulti taraf jaati hai.</li>
+<li>Ilaaj (V<sub>D</sub>/M<sub>D</sub> ke upar dhakelo): <b>inboard ailerons</b> (wing ka stiff hissa, har speed pe) aur <b>outboard ailerons</b> jo high speed pe (flaps up hone pe) lock out ho jaate hain, aur <b>roll spoilers</b> (aage, stiff area pe, wing ko kam ainthte hain).</li>
+</ul>
+</div>
+
+<div class="topic" id="ch14-summary"><h3>Chapter summary</h3>
+<div class="box key"><b>Yeh yaad rakho</b>
+<ul>
+<li>Safety factor 1.5 (ultimate ÷ limit). Bhaari aircraft kam g pe overstress.</li>
+<li>Limits: normal +2.5/−1 (3.8 tak), utility +4.4/−1.76, aerobatic +6/−3. Flaps: +2.0.</li>
+<li>V<sub>A</sub> = V<sub>S</sub>√n; weight ke saath girti hai (∝ √W).</li>
+<li>V<sub>MO</sub>/M<sub>MO</sub> changeover lagbhag 24–29 000 ft. V<sub>NE</sub> = 0.9 V<sub>D</sub> (red line). V<sub>NO</sub> = green ka top. V<sub>FE</sub> = white ka top.</li>
+<li>Gusts: V<sub>B</sub>/V<sub>C</sub>/V<sub>D</sub> pe 66/50/25 ft/s. Sweep, low AR, zyada wing loading se kam g.</li>
+<li>V<sub>RA</sub>: stall aur strength limits ke beech, weight ke saath nahi badalti.</li>
+<li>V<sub>LO</sub> &lt; V<sub>LE</sub> (doors).</li>
+<li>Divergence aur flutter: AC flexural axis ke aage, CG hinge ke peeche. Ilaaj: stiffness, podded engines, mass balance, powered controls.</li>
+<li>High-speed aileron reversal: wing twist. Ilaaj: inboard ailerons, spoilers.</li>
+</ul></div>
+</div>
+</section>
